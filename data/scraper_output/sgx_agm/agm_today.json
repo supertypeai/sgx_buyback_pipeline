@@ -128,22 +128,6 @@
     "ref_id": "SG261127MEET095Q"
   },
   {
-    "symbol": "QNS",
-    "recording_date": "2026-11-06",
-    "agm_date": "2026-11-26",
-    "meeting_type": "AGM",
-    "agm_time": "10:00:00",
-    "agm_place": "Room 3-2, ISCA House, 60 Cecil Street, Singapore 049709",
-    "agm_place_desc": "Onsite",
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/C69CM72161R71P3K/8a9236f327445ad267bd4075e79a051943fe5d393681e428b16e81a1e37131ec",
-    "ref_id": "SG261106MEETWCY0"
-  },
-  {
     "symbol": "V2Y",
     "recording_date": "2026-11-11",
     "agm_date": "2026-11-27",
@@ -174,37 +158,5 @@
     "qa": null,
     "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/6K42T14W9B6Q4DDP/8c423132907aeea936ad624af5fac0ceb7e14723df9fc1c34976815f701dfd83",
     "ref_id": "SG261110XMETW90V"
-  },
-  {
-    "symbol": "P74",
-    "recording_date": "2026-11-26",
-    "agm_date": "2026-12-16",
-    "meeting_type": "EGM",
-    "agm_time": "10:00:00",
-    "agm_place": "Room 1910, 19/F, Hip Shing Hong Centre, 55 Des Voeux Road Central, Central, Hong Kong.Any shareholder of depositor or proxy who wishes to take part in the Special General Meeting from Singapore, may attend via video conference which to be held at Room 508, Level 5, RELC International Hotel, 30 Orange Grove Road, Singapore 258352.",
-    "agm_place_desc": "Onsite",
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/NNZN2J1E7HOET4WO/6a232134bdb771a71e1ae5fcccac699f81a734a4920f1200dc71613f38d8dc5d",
-    "ref_id": "SG261126XMETNENS"
-  },
-  {
-    "symbol": "5VJ",
-    "recording_date": "2026-11-11",
-    "agm_date": "2026-11-26",
-    "meeting_type": "EGM",
-    "agm_time": "15:00:00",
-    "agm_place": "Hope & Faith meeting room, Level 3, YWCA Fort Canning, 6 Fort Canning Road, Singapore 179494",
-    "agm_place_desc": "Onsite",
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/JSO8VO5IRL0AXDT8/6cad38598ec9a97269f07c10ea25d55a05303cecfed10df64a03408b4ab73623",
-    "ref_id": "SG261111XMETFX45"
   }
 ]
