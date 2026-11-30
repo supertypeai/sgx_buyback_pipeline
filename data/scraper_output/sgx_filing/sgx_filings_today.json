@@ -1,1 +1,663 @@
-[]
+[
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/CHEY3ZS07YVDSJ0F/913097__eFORM6V2%20-%20Final%20v2.pdf",
+    "timestamp": "2026-11-27",
+    "transaction_type": "others",
+    "holder_name": "Lendlease Global Commercial Trust Management Pte. Ltd",
+    "transaction_value": 16304163,
+    "share_percentage_transaction": {
+      "total": 0.0083,
+      "deemed": 0.0,
+      "direct": 0.0083
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 76504602,
+          "percentage": 0.0226
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 76504602,
+          "percentage": 0.0226
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 47652925,
+          "percentage": 0.0143
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 47652925,
+          "percentage": 0.0143
+        }
+      }
+    },
+    "symbol": "JYEU.SI",
+    "price_per_share": [
+      {
+        "price": 0.5651,
+        "amount": 28851677
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Lendlease Global Commercial Trust Management Pte. Ltd receives 28.9M Lendlease Global Commercial REIT units as management fees",
+    "body": "Lendlease Global Commercial Trust Management Pte. Ltd received 28,851,677 units of Lendlease Global Commercial REIT as payment of management fees, valued at S$0.5651 per unit, or S$16,304,163 in total. Total interest rises from 47,652,925 units (1.43%) to 76,504,602 units (2.26%).",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [
+      "management-fees"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "The Manager has announced the issuance of an aggregate of 35,128,754 new Units (\"New Units\") on 27 November 2026 for the payment of management fees, property management fees and divestment fees. The New Units comprise: 1. an aggregate of 24,519,344 New Units as payment of management fees in respect of LREIT; 2. an aggregate of 6,277,077 New Units as payment of property management fees; 3. an aggregate of 4,332,333 New Units as payment of divestment fees. Each of the Manager and Lendlease Retail Pte. Ltd. (\"Property Manager\") have nominated Lendlease GCR Investment Holding Pte. Ltd. (\"LGCRIH\") to receive the New Units issued as payment of management fees and property management fees respectively. The percentage of unitholding \"immediately before the transaction\" is computed based on 3,343,178,931 Units as at 26 November 2026. The percentage of unitholding \"immediately after the transaction\" is computed based on 3,378,307,685 Units as at 27 November 2026.",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": "Securities as part of management",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Lendlease Global Commercial REIT",
+    "transaction_reference": "155849346452741"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/CHEY3ZS07YVDSJ0F/913097__eFORM6V2%20-%20Final%20v2.pdf",
+    "timestamp": "2026-11-27",
+    "transaction_type": "others",
+    "holder_name": "Lendlease Global Commercial Trust Management Pte. Ltd",
+    "transaction_value": 13994163,
+    "share_percentage_transaction": {
+      "total": 0.0072,
+      "deemed": 0.0,
+      "direct": 0.0072
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 51985258,
+          "percentage": 0.0154
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 51985258,
+          "percentage": 0.0154
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 76504602,
+          "percentage": 0.0226
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 76504602,
+          "percentage": 0.0226
+        }
+      }
+    },
+    "symbol": "JYEU.SI",
+    "price_per_share": [
+      {
+        "price": 0.5707,
+        "amount": 24519344
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Lendlease Global Commercial Trust Management Pte. Ltd passes on 24.5M Lendlease Global Commercial REIT units received as management fees",
+    "body": "Lendlease Global Commercial Trust Management Pte. Ltd passed on 24,519,344 units of Lendlease Global Commercial REIT received as management fees, valued at S$0.5707 per unit, or S$13,994,163 in total. Total interest falls from 76,504,602 units (2.26%) to 51,985,258 units (1.54%).",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [
+      "management-fees"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "The Manager has announced the issuance of an aggregate of 35,128,754 new Units (\"New Units\") on 27 November 2026 for the payment of management fees, property management fees and divestment fees. The New Units comprise: 1. an aggregate of 24,519,344 New Units as payment of management fees in respect of LREIT; 2. an aggregate of 6,277,077 New Units as payment of property management fees; 3. an aggregate of 4,332,333 New Units as payment of divestment fees. Each of the Manager and Lendlease Retail Pte. Ltd. (\"Property Manager\") have nominated Lendlease GCR Investment Holding Pte. Ltd. (\"LGCRIH\") to receive the New Units issued as payment of management fees and property management fees respectively. The percentage of unitholding \"immediately before the transaction\" and \"immediately after the transaction\" is computed based on 3,378,307,685 Units as at 27 November 2026",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the Manager's nomination of another party to receive Units payable as management fees",
+    "acting_party": null,
+    "company_name": "Lendlease Global Commercial REIT",
+    "transaction_reference": "722723465100011"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/9U3BBH9HJW12KFOA/913095__eForm%203%20-%20Zhao%20YingYing%20-%2020261125.pdf",
+    "timestamp": "2026-11-25",
+    "transaction_type": "buy",
+    "holder_name": "Zhao YingYing",
+    "transaction_value": 957442,
+    "share_percentage_transaction": {
+      "total": 0.0005,
+      "deemed": 0.0,
+      "direct": 0.0005
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 168508979,
+          "percentage": 0.0504
+        },
+        "deemed": {
+          "amount": 106868695,
+          "percentage": 0.032
+        },
+        "direct": {
+          "amount": 61640284,
+          "percentage": 0.0184
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 166685279,
+          "percentage": 0.0499
+        },
+        "deemed": {
+          "amount": 106868695,
+          "percentage": 0.032
+        },
+        "direct": {
+          "amount": 59816584,
+          "percentage": 0.0179
+        }
+      }
+    },
+    "symbol": "JYEU.SI",
+    "price_per_share": [
+      {
+        "price": 0.525,
+        "amount": 1823700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Zhao YingYing becomes substantial unitholder of Lendlease Global Commercial REIT with 5.04% stake",
+    "body": "Zhao YingYing bought 1,823,700 units of Lendlease Global Commercial REIT in a market transaction at S$0.525 per unit, for a total of S$957,442. Total interest rises from 166,685,279 units (4.99%) to 168,508,979 units (5.04%). With this, the holder becomes a substantial unitholder of Lendlease Global Commercial REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore, Zhao YingYing is deemed interested in the units held by Zhao ZhiChao (her father) as Zhao YingYing has authority (whether formal or informal, or express or implied) to dispose of, or to exercise control over the disposal of, those units.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of unit holding held before and after the transaction are calculated based on the total number of 3,343,178,931 units in Lendlease Global Commercial REIT, and rounded to two (2) decimal places.",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Lendlease Global Commercial REIT",
+    "transaction_reference": "169912346551711"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/OV6DVA4WLQTSV7B7/913093__eForm%203%20-%20Zhao%20ZhiChao%20-%2020261125.pdf",
+    "timestamp": "2026-11-25",
+    "transaction_type": "buy",
+    "holder_name": "Zhao ZhiChao",
+    "transaction_value": 957442,
+    "share_percentage_transaction": {
+      "total": 0.0005,
+      "deemed": 0.0005,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 168508979,
+          "percentage": 0.0504
+        },
+        "deemed": {
+          "amount": 61640284,
+          "percentage": 0.0184
+        },
+        "direct": {
+          "amount": 106868695,
+          "percentage": 0.032
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 166685279,
+          "percentage": 0.0499
+        },
+        "deemed": {
+          "amount": 59816584,
+          "percentage": 0.0179
+        },
+        "direct": {
+          "amount": 106868695,
+          "percentage": 0.032
+        }
+      }
+    },
+    "symbol": "JYEU.SI",
+    "price_per_share": [
+      {
+        "price": 0.525,
+        "amount": 1823700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Zhao ZhiChao becomes substantial unitholder of Lendlease Global Commercial REIT with 5.04% stake",
+    "body": "Zhao ZhiChao's deemed interest in Lendlease Global Commercial REIT rose after Zhao YingYing bought 1,823,700 units in a market transaction at S$0.525 per unit, for a total of S$957,442. The direct holding is unchanged at 106,868,695 units. Total interest rises from 166,685,279 units (4.99%) to 168,508,979 units (5.04%). With this, the holder becomes a substantial unitholder of Lendlease Global Commercial REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore, Zhao ZhiChao is deemed interested in the units held by Zhao YingYing (his daughter) as Zhao ZhiChao has authority (whether formal or informal, or express or implied) to dispose of, or to exercise control over the disposal of, those units.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of unit holding held before and after the transaction are calculated based on the total number of 3,343,178,931 units in Lendlease Global Commercial REIT, and rounded to two (2) decimal places.",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "Zhao YingYing",
+    "company_name": "Lendlease Global Commercial REIT",
+    "transaction_reference": "798912346551120"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/E9QLWCC0PFAUZQ17/913081__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-11-27",
+    "transaction_type": "buy",
+    "holder_name": "Ong Ling Ling",
+    "transaction_value": 61013,
+    "share_percentage_transaction": {
+      "total": 0.0002,
+      "deemed": 0.0,
+      "direct": 0.0002
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 239054198,
+          "percentage": 0.2887
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 1765360,
+          "percentage": 0.00213
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 238884198,
+          "percentage": 0.2885
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 1595360,
+          "percentage": 0.00193
+        }
+      }
+    },
+    "symbol": "M01.SI",
+    "price_per_share": [
+      {
+        "price": 0.3589,
+        "amount": 170000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ong Ling Ling buys S$61,013 of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 170,000 shares of Metro Holdings Ltd in a market transaction at S$0.3589 per share, for a total of S$61,013. Total interest rises from 238,884,198 shares (28.85%) to 239,054,198 shares (28.87%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "retail",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": null,
+    "relationship_text": null,
+    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Metro Holdings Ltd",
+    "transaction_reference": "687312346553178"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/WWSNYVJB0HF2Z07H/913065__WEC%20-%20eFORM1V2%203011%202026.pdf",
+    "timestamp": "2026-11-25",
+    "transaction_type": "buy",
+    "holder_name": "Wee Ee Chao",
+    "transaction_value": 381700,
+    "share_percentage_transaction": {
+      "total": 0.0002,
+      "deemed": 0.0002,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 355766307,
+          "percentage": 0.3615
+        },
+        "deemed": {
+          "amount": 355766307,
+          "percentage": 0.3615
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 355624307,
+          "percentage": 0.3613
+        },
+        "deemed": {
+          "amount": 355624307,
+          "percentage": 0.3613
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "U10.SI",
+    "price_per_share": [
+      {
+        "price": 2.68803,
+        "amount": 142000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Wee Ee Chao's deemed interest in UOB-Kay Hian Holdings Ltd rises after S$382K share purchase",
+    "body": "Wee Ee Chao's deemed interest in UOB-Kay Hian Holdings Ltd rose after a party linked to the holder bought 142,000 shares in a market transaction at S$2.688 per share, for a total of S$381,700. No shares are held directly. Total interest rises from 355,624,307 shares (36.13%) to 355,766,307 shares (36.15%).",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mr Wee Ee Chao is deemed to be interested in 355,766,307 shares held through: 188,192,346 shares - in name of U.I.P. Holdings Limited; and 167,573,961 shares - in name of UOB Kay Hian Private Limited - K.I.P. Inc",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "UOB-Kay Hian Holdings Ltd",
+    "transaction_reference": "962645643191114"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/IT1US678K46R65O3/913063__UIP%20Holdings%20-%20eFORM3V2%203011%202026.pdf",
+    "timestamp": "2026-11-25",
+    "transaction_type": "buy",
+    "holder_name": "U.I.P. Holdings Limited",
+    "transaction_value": 190850,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0,
+      "direct": 0.0001
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 188192346,
+          "percentage": 0.1912
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 188192346,
+          "percentage": 0.1912
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 188121346,
+          "percentage": 0.1911
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 188121346,
+          "percentage": 0.1911
+        }
+      }
+    },
+    "symbol": "U10.SI",
+    "price_per_share": [
+      {
+        "price": 2.68803,
+        "amount": 71000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "U.I.P. Holdings Limited buys S$191K of UOB-Kay Hian Holdings Ltd shares",
+    "body": "U.I.P. Holdings Limited bought 71,000 shares of UOB-Kay Hian Holdings Ltd in a market transaction at S$2.688 per share, for a total of S$190,850. Total interest rises from 188,121,346 shares (19.11%) to 188,192,346 shares (19.12%).",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": null,
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "UOB-Kay Hian Holdings Ltd",
+    "transaction_reference": "807755643114965"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/J4PD7JO66JW7H4WO/913060__HT_Form%201_26Nov26.pdf",
+    "timestamp": "2026-11-26",
+    "transaction_type": "others",
+    "holder_name": "Dr Henry Tay Yun Chwan",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00025,
+      "deemed": 0.00022,
+      "direct": 3e-05
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 414445937,
+          "percentage": 0.66009
+        },
+        "deemed": {
+          "amount": 377442569,
+          "percentage": 0.60115
+        },
+        "direct": {
+          "amount": 37003368,
+          "percentage": 0.05894
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 414445937,
+          "percentage": 0.65984
+        },
+        "deemed": {
+          "amount": 377442569,
+          "percentage": 0.60093
+        },
+        "direct": {
+          "amount": 37003368,
+          "percentage": 0.05891
+        }
+      }
+    },
+    "symbol": "AGS.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Dr Henry Tay Yun Chwan's stake in The Hour Glass Ltd rises to 66.01% from 65.98% after share buyback",
+    "body": "Dr Henry Tay Yun Chwan's stake in The Hour Glass Ltd moved from 65.98% to 66.01% after the company bought back shares. The number of shares held is unchanged at 414,445,937.",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "luxury-goods",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Dr Henry Tay Yun Chwan's deemed interest arise from his interest in TYC Investment Pte Ltd and AMSTAY Pte Ltd. Please refer to attached Appendix.",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a change in issued ordinary shares following daily share buy back excluding treasury shares",
+    "acting_party": null,
+    "company_name": "The Hour Glass Ltd",
+    "transaction_reference": "449698346343376"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/79Y1S3DHNFLTM618/913057__KIP%20Inc%20-%20eFORM3V2%203011%202026.pdf",
+    "timestamp": "2026-11-25",
+    "transaction_type": "buy",
+    "holder_name": "K.I.P. Inc",
+    "transaction_value": 190850,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 167573961,
+          "percentage": 0.1703
+        },
+        "deemed": {
+          "amount": 167573961,
+          "percentage": 0.1703
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 167502961,
+          "percentage": 0.1702
+        },
+        "deemed": {
+          "amount": 167502961,
+          "percentage": 0.1702
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "U10.SI",
+    "price_per_share": [
+      {
+        "price": 2.68803,
+        "amount": 71000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "K.I.P. Inc's deemed interest in UOB-Kay Hian Holdings Ltd rises after S$191K share purchase",
+    "body": "K.I.P. Inc's deemed interest in UOB-Kay Hian Holdings Ltd rose after a party linked to the holder bought 71,000 shares in a market transaction at S$2.688 per share, for a total of S$190,850. No shares are held directly. Total interest rises from 167,502,961 shares (17.02%) to 167,573,961 shares (17.03%).",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "167,573,961 shares - in name of UOB Kay Hian Private Limited - K.I.P. Inc",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "UOB-Kay Hian Holdings Ltd",
+    "transaction_reference": "650655643115725"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/NSSYMI6WB7F85EL9/913034__eFORM1_ChengWK_301126_Final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "buy",
+    "holder_name": "Cheng Wai Keung",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 489302859,
+          "percentage": 0.6398
+        },
+        "deemed": {
+          "amount": 489088459,
+          "percentage": 0.6395
+        },
+        "direct": {
+          "amount": 214400,
+          "percentage": 0.0003
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 489237859,
+          "percentage": 0.6397
+        },
+        "deemed": {
+          "amount": 489023459,
+          "percentage": 0.6394
+        },
+        "direct": {
+          "amount": 214400,
+          "percentage": 0.0003
+        }
+      }
+    },
+    "symbol": "W05.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 65000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rises after purchase of 65,000 shares",
+    "body": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rose after Chow Helen bought 65,000 shares. The direct holding is unchanged at 214,400 shares. Total interest rises from 489,237,859 shares (63.97%) to 489,302,859 shares (63.98%).",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The increase in deemed interest arises via acquisition of 65,000 WTH shares by Ms Chow Helen, spouse of Mr Cheng Wai Keung.",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the spouse's acquisition of 65,000 WTH shares",
+    "acting_party": "Chow Helen",
+    "company_name": "Wing Tai Holdings Ltd",
+    "transaction_reference": "465843643896104"
+  }
+]
