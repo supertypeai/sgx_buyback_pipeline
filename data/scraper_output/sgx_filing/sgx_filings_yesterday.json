@@ -1,211 +1,303 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/B3V1VT9H1RDTB002/913263__2a.%20Form%201%20Close%20of%20Offer%20-%20Low%20See%20Ching.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "buy",
-    "holder_name": "Low See Ching",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/P1TNT7A50QYE7Q7P/913364__eFORM1V2_TKP_Credit_021226.pdf",
+    "timestamp": "2026-12-02",
+    "transaction_type": "others",
+    "holder_name": "Tan Khai Pang",
     "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.0035,
-      "deemed": 0.0035,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 424906589,
-          "percentage": 0.9869
-        },
-        "deemed": {
-          "amount": 424906589,
-          "percentage": 0.9869
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 423388189,
-          "percentage": 0.9834
-        },
-        "deemed": {
-          "amount": 423388189,
-          "percentage": 0.9834
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "5VS.SI",
-    "price_per_share": [],
-    "holder_type": "insider",
-    "title": "Low See Ching's deemed interest in Hafary Holdings Ltd rises after acquisition under takeover offer",
-    "body": "Low See Ching's deemed interest in Hafary Holdings Ltd rose after 23 Capital Pte. Ltd acquired shares under a takeover offer. No shares are held directly. Total interest rises from 423,388,189 shares (98.34%) to 424,906,589 shares (98.69%).",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
-    "tags": [
-      "takeover"
-    ],
-    "source_is_manual": false,
-    "deemed_interest_text": "Immediately before the transaction: (1) As stated in Low See Ching's (\"LSC\") Notification Form for Director / Chief Executive Officer in respect of Interests in Securities dated 24 November 2026, as at 6.00 p.m. (Singapore time) on 23 November 2026, the total number of Shares owned, controlled or agreed to be acquired by the Offeror amounted to an aggregate of 423,388,189 Shares. (2) LSC is deemed to have an interest in the Shares held by the Offeror, as he has a controlling interest in the Offeror. Immediately after the transaction: (1) As stated in the announcement dated 30 November 2026 issued by UOB, for and on behalf of the Offeror, as at the close of the Offer at 5.30 p.m. (Singapore time) on 30 November 2026, the Offeror has received valid acceptances of the Offer amounting to 424,906,589 Shares. Accordingly, the total number of Shares owned, controlled or agreed to be acquired by the Offeror as at the close of the Offer amount to an aggregate of 424,906,589 Shares. (2) LSC is deemed to have an interest in the Shares held by the Offeror, as he has a controlling interest in the Offeror. The above shareholding percentages before and after the transaction are calculated based on 430,550,000 Shares and rounded to two (2) decimal places.",
-    "relationship_text": null,
-    "remarks_text": null,
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": null,
-    "change_reason": "the acquisition of issued and paid-up ordinary shares pursuant to the voluntary conditional cash offer",
-    "acting_party": "23 Capital Pte. Ltd",
-    "company_name": "Hafary Holdings Ltd",
-    "transaction_reference": "186493346442293"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4QQ28RBK4E5TFHBJ/913261__1a.%20Form%201%20Close%20of%20Offer%20-%20Low%20Kok%20Ann.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "buy",
-    "holder_name": "Low Kok Ann",
-    "transaction_value": null,
-    "share_percentage_transaction": {
-      "total": 0.0035,
-      "deemed": 0.0035,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 424906589,
-          "percentage": 0.9869
-        },
-        "deemed": {
-          "amount": 424906589,
-          "percentage": 0.9869
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 423388189,
-          "percentage": 0.9834
-        },
-        "deemed": {
-          "amount": 423388189,
-          "percentage": 0.9834
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "5VS.SI",
-    "price_per_share": [],
-    "holder_type": "insider",
-    "title": "Low Kok Ann's deemed interest in Hafary Holdings Ltd rises after acquisition under takeover offer",
-    "body": "Low Kok Ann's deemed interest in Hafary Holdings Ltd rose after 23 Capital Pte. Ltd acquired shares under a takeover offer. No shares are held directly. Total interest rises from 423,388,189 shares (98.34%) to 424,906,589 shares (98.69%).",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
-    "tags": [
-      "takeover"
-    ],
-    "source_is_manual": false,
-    "deemed_interest_text": "Immediately before the transaction: (1) As stated in Low Kok Ann's (\"LKA\") Notification Form for Director / Chief Executive Officer in respect of Interests in Securities dated 24 November 2026, as at 6.00 p.m. (Singapore time) on 23 November 2026, the total number of Shares owned, controlled or agreed to be acquired by the Offeror amounted to an aggregate of 423,388,189 Shares. (2) LKA is deemed to have an interest in the Shares held by the Offeror, as he is entitled to exercise or control the exercise of not less than 20% of the votes attached to the voting shares of the Offeror. Immediately after the transaction: (1) As stated in the announcement dated 30 November 2026 issued by UOB, for and on behalf of the Offeror, as at the close of the Offer at 5.30 p.m. (Singapore time) on 30 November 2026, the Offeror has received valid acceptances of the Offer amounting to 424,906,589 Shares. Accordingly, the total number of Shares owned, controlled or agreed to be acquired by the Offeror as at the close of the Offer amount to an aggregate of 424,906,589 Shares. (2) LKA is deemed to have an interest in the Shares held by the Offeror, as he is entitled to exercise or control the exercise of not less than 20% of the votes attached to the voting shares of the Offeror. The above shareholding percentages before and after the transaction are calculated based on 430,550,000 Shares and rounded to two (2) decimal places.",
-    "relationship_text": null,
-    "remarks_text": null,
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": null,
-    "change_reason": "the acquisition of issued and paid-up ordinary shares pursuant to the voluntary conditional cash offer",
-    "acting_party": "23 Capital Pte. Ltd",
-    "company_name": "Hafary Holdings Ltd",
-    "transaction_reference": "181595346443718"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/KAB5VDPKWF5Y9A9C/913259__3a.%20Form%203%20Close%20of%20Offer%20-%2023%20Capital%20Pte%20Ltd.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "buy",
-    "holder_name": "23 Capital Pte. Ltd",
-    "transaction_value": 271940216,
-    "share_percentage_transaction": {
-      "total": 0.9869,
+      "total": 0.0015,
       "deemed": 0.0,
-      "direct": 0.9869
+      "direct": 0.0015
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 424906589,
-          "percentage": 0.9869
+          "amount": 54601000,
+          "percentage": 0.0148
         },
         "deemed": {
           "amount": 0,
           "percentage": 0.0
         },
         "direct": {
-          "amount": 424906589,
-          "percentage": 0.9869
+          "amount": 54601000,
+          "percentage": 0.0148
         }
       },
       "before": {
         "total": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 48601000,
+          "percentage": 0.0133
         },
         "deemed": {
           "amount": 0,
           "percentage": 0.0
         },
         "direct": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 48601000,
+          "percentage": 0.0133
         }
       }
     },
-    "symbol": "5VS.SI",
+    "symbol": "A31.SI",
     "price_per_share": [
       {
-        "price": 0.64,
-        "amount": 424906589
+        "price": null,
+        "amount": 6000000
       }
     ],
     "holder_type": "insider",
-    "title": "23 Capital Pte. Ltd becomes substantial shareholder of Hafary Holdings Ltd with 98.69% stake",
-    "body": "23 Capital Pte. Ltd acquired 424,906,589 shares of Hafary Holdings Ltd under a takeover offer at S$0.64 per share, for a total of S$271,940,216. Total interest rises from 0 shares (0.00%) to 424,906,589 shares (98.69%). With this, the holder becomes a substantial shareholder of Hafary Holdings Ltd.",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
+    "title": "Tan Khai Pang receives 6.0M Addvalue Technologies Ltd shares as award",
+    "body": "Tan Khai Pang received 6,000,000 shares of Addvalue Technologies Ltd under a share award. Total interest rises from 48,601,000 shares (1.33%) to 54,601,000 shares (1.48%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
     "tags": [
-      "takeover"
+      "award"
     ],
     "source_is_manual": false,
-    "deemed_interest_text": "N.A.",
+    "deemed_interest_text": "Not Applicable",
     "relationship_text": null,
-    "remarks_text": "As stated in the announcement dated 30 November 2026 issued by UOB, for and on behalf of the Offeror, as at the close of the Offer at 5.30 p.m. (Singapore time) on 30 November 2026, the Offeror has received valid acceptances of the Offer amounting to 424,906,589 Shares. Accordingly, the total number of Shares owned, controlled or agreed to be acquired by the Offeror as at the close of the Offer amount to an aggregate of 424,906,589 Shares. The number of Shares stated in Section 7 above excludes 168,528,540 Shares tendered by Low Kok Ann, Low See Ching and Low Bee Lan, Audrey (the \"Promoters\") in respect of which the Promoters have, inter alia, agreed: (a) to waive their right to receive any cash settlement or payment for their acceptance of the Offer within the time period prescribed under Rule 30 of the Singapore Code on Take-over and Mergers; and (b) that the total cash consideration payable by the Offeror for such acceptances by them will be regarded as interest-free shareholder loans extended by them to the Offeror. The above shareholding percentages before and after the transaction are calculated based on 430,550,000 Shares and rounded to two (2) decimal places.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "becoming",
-    "circumstance_key": null,
-    "change_reason": "the acquisition of issued and paid-up ordinary shares pursuant to the voluntary conditional cash offer",
+    "remarks_text": "Referring to Grant of Awards of ordinary shares of the Company (the “Award Shares”) pursuant to the Addvalue Technologies Performance Share Plan by way of a transfer of treasury shares announced on 11 November 2026. The percentage of shareholding immediately before the transaction is based on 3,649,875,063 issued ordinary shares (excluding 33,500,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places. The percentage of shareholding immediately after the transaction (being the crediting of ordinary shares by way of transfer of treasury shares of the Company) is calculated based on 3,681,375,063 issued ordinary shares (excluding 2,000,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Acceptance of employee share options/share awards",
+    "change_reason": "the crediting of ordinary shares by way of transfer of treasury shares of the Company",
     "acting_party": null,
-    "company_name": "Hafary Holdings Ltd",
-    "transaction_reference": "236310346552942"
+    "company_name": "Addvalue Technologies Ltd",
+    "transaction_reference": "572894346342304"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/RV0TEY2PXAZLDYLD/913241__Form%203%20-%20Ong%20Ling%20Ling.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "buy",
-    "holder_name": "Ong Ling Ling",
-    "transaction_value": 45120,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/Z3QSY7U8U0X959EN/913362__eFORM1V2_GG_Credit_021226.pdf",
+    "timestamp": "2026-12-02",
+    "transaction_type": "others",
+    "holder_name": "Gwendolyn Gn Jong Yuh",
+    "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.00016,
+      "total": 0.0001,
       "deemed": 0.0,
-      "direct": 0.00016
+      "direct": 0.0001
     },
     "interest_breakdown": {
       "after": {
+        "total": {
+          "amount": 400000,
+          "percentage": 0.0001
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 400000,
+          "percentage": 0.0001
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "A31.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 400000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Gwendolyn Gn Jong Yuh receives 400K Addvalue Technologies Ltd shares as award",
+    "body": "Gwendolyn Gn Jong Yuh received 400,000 shares of Addvalue Technologies Ltd under a share award. Total interest rises from 0 shares (0.00%) to 400,000 shares (0.01%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [
+      "award"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not Applicable",
+    "relationship_text": null,
+    "remarks_text": "Referring to Grant of Awards of ordinary shares of the Company (the “Award Shares”) pursuant to the Addvalue Technologies Performance Share Plan by way of a transfer of treasury shares announced on 11 November 2026. The percentage of shareholding immediately before the transaction is based on 3,649,875,063 issued ordinary shares (excluding 33,500,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places. The percentage of shareholding immediately after the transaction (being the crediting of ordinary shares by way of transfer of treasury shares of the Company) is calculated based on 3,681,375,063 issued ordinary shares (excluding 2,000,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Acceptance of employee share options/share awards",
+    "change_reason": "the crediting of ordinary shares pursuant to the Addvalue Technologies Performance Share Plan",
+    "acting_party": null,
+    "company_name": "Addvalue Technologies Ltd",
+    "transaction_reference": "869397346541441"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/R22GCT9IDSBPQYHS/913359__eFORM1V2_KC_Credit_021226.pdf",
+    "timestamp": "2026-12-02",
+    "transaction_type": "others",
+    "holder_name": "Kelvin Chow Chung Yip",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0,
+      "direct": 0.0001
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 1150000,
+          "percentage": 0.0003
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 1150000,
+          "percentage": 0.0003
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 750000,
+          "percentage": 0.0002
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 750000,
+          "percentage": 0.0002
+        }
+      }
+    },
+    "symbol": "A31.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 400000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Kelvin Chow Chung Yip receives 400K Addvalue Technologies Ltd shares as award",
+    "body": "Kelvin Chow Chung Yip received 400,000 shares of Addvalue Technologies Ltd under a share award. Total interest rises from 750,000 shares (0.02%) to 1,150,000 shares (0.03%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [
+      "award"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not Applicable",
+    "relationship_text": null,
+    "remarks_text": "Referring to Grant of Awards of ordinary shares of the Company (the “Award Shares”) pursuant to the Addvalue Technologies Performance Share Plan by way of a transfer of treasury shares announced on 11 November 2026. The percentage of shareholding immediately before the transaction is based on 3,649,875,063 issued ordinary shares (excluding 33,500,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places. The percentage of shareholding immediately after the transaction (being the crediting of ordinary shares by way of transfer of treasury shares of the Company) is calculated based on 3,681,375,063 issued ordinary shares (excluding 2,000,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Acceptance of employee share options/share awards",
+    "change_reason": "the grant of Awards of ordinary shares pursuant to the Addvalue Technologies Performance Share Plan",
+    "acting_party": null,
+    "company_name": "Addvalue Technologies Ltd",
+    "transaction_reference": "417397346541295"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/9MC6KBB5FC06PYS0/913357__eFORM1V2_RD_Credit_021226.pdf",
+    "timestamp": "2026-12-02",
+    "transaction_type": "others",
+    "holder_name": "Richard John Denny",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0,
+      "direct": 0.0001
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 9700000,
+          "percentage": 0.0026
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 9700000,
+          "percentage": 0.0026
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 9100000,
+          "percentage": 0.0025
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 9100000,
+          "percentage": 0.0025
+        }
+      }
+    },
+    "symbol": "A31.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 600000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Richard John Denny receives 600K Addvalue Technologies Ltd shares as award",
+    "body": "Richard John Denny received 600,000 shares of Addvalue Technologies Ltd under a share award. Total interest rises from 9,100,000 shares (0.25%) to 9,700,000 shares (0.26%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [
+      "award"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not Applicable",
+    "relationship_text": null,
+    "remarks_text": "Referring to Grant of Awards of ordinary shares of the Company (the “Award Shares”) pursuant to the Addvalue Technologies Performance Share Plan by way of a transfer of treasury shares announced on 11 November 2026. The percentage of shareholding immediately before the transaction is based on 3,649,875,063 issued ordinary shares (excluding 33,500,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places. The percentage of shareholding immediately after the transaction (being the crediting of ordinary shares by way of transfer of treasury shares of the Company) is calculated based on 3,681,375,063 issued ordinary shares (excluding 2,000,000 treasury shares) in the share capital of the Company rounded to the nearest two decimal places.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Acceptance of employee share options/share awards",
+    "change_reason": "the grant of Award Shares pursuant to the Addvalue Technologies Performance Share Plan",
+    "acting_party": null,
+    "company_name": "Addvalue Technologies Ltd",
+    "transaction_reference": "194397346541008"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SR5YF5QW2YADH648/913343__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-12-01",
+    "transaction_type": "buy",
+    "holder_name": "Ong Ling Ling",
+    "transaction_value": 92476,
+    "share_percentage_transaction": {
+      "total": 0.00031,
+      "deemed": 0.0,
+      "direct": 0.00031
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 239440698,
+          "percentage": 0.28917
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 2151860,
+          "percentage": 0.0026
+        }
+      },
+      "before": {
         "total": {
           "amount": 239181298,
           "percentage": 0.28886
@@ -218,32 +310,18 @@
           "amount": 1892460,
           "percentage": 0.00229
         }
-      },
-      "before": {
-        "total": {
-          "amount": 239054198,
-          "percentage": 0.2887
-        },
-        "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
-        },
-        "direct": {
-          "amount": 1765360,
-          "percentage": 0.00213
-        }
       }
     },
     "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 0.355,
-        "amount": 127100
+        "price": 0.3565,
+        "amount": 259400
       }
     ],
     "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$45,120 of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 127,100 shares of Metro Holdings Ltd in a market transaction at S$0.355 per share, for a total of S$45,120. Total interest rises from 239,054,198 shares (28.87%) to 239,181,298 shares (28.89%).",
+    "title": "Ong Ling Ling buys S$92,476 of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 259,400 shares of Metro Holdings Ltd in a market transaction at S$0.3565 per share, for a total of S$92,476. Total interest rises from 239,181,298 shares (28.89%) to 239,440,698 shares (28.92%).",
     "sector": "consumer-cyclicals",
     "sub_sector": "retail",
     "tags": [],
@@ -257,21 +335,611 @@
     "change_reason": null,
     "acting_party": null,
     "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "177315346553496"
+    "transaction_reference": "741316346553986"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/GD5SEV5F39V7AMX8/913215__eFORM1_ChengWK_011226_Final.pdf",
-    "timestamp": "2026-12-01",
-    "transaction_type": "buy",
-    "holder_name": "Cheng Wai Keung",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/VMRFZM9B4F52BLPZ/913333__eFORM3V2_JBTCS_JBIL_JB%20Group_final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "others",
+    "holder_name": "Julius Baer Trust Company (Singapore) Limited",
     "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.0002,
-      "deemed": 0.0002,
+      "total": 0.0004,
+      "deemed": 0.0004,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
+        "total": {
+          "amount": 1002845825,
+          "percentage": 0.2901
+        },
+        "deemed": {
+          "amount": 1002845825,
+          "percentage": 0.2901
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 1002845825,
+          "percentage": 0.2897
+        },
+        "deemed": {
+          "amount": 1002845825,
+          "percentage": 0.2897
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "YF8.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Julius Baer Trust Company (Singapore) Limited's stake in Yangzijiang Financial Holding Ltd rises to 29.01% from 28.97% after share buyback",
+    "body": "Julius Baer Trust Company (Singapore) Limited's stake in Yangzijiang Financial Holding Ltd moved from 28.97% to 29.01% after the company bought back shares. The number of shares held is unchanged at 1,002,845,825.",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Julius Baer Trust Company (Singapore) Limited (\"JBTCS\") is the trustee of the YZJ Settlement and the Xinyangchuan Settlement. JBTCS in its capacity as trustee of the YZJ Settlement wholly owns Yangzi International Holdings Limited (\"YIHL\") and JBTCS in its capacity as trustee of the Xinyangchuan Settlement wholly owns Xinyangchuan International Limited (“XYCL”). YIHL directly holds 852,845,825 shares in the capital of the Company (the \"Shares\") and XYCL directly holds 150,000,000 Shares. As such, JBTCS has a deemed interest in the 1,002,845,825 Shares by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore.",
+    "relationship_text": "JBTCS is the trustee of the YZJ Settlement and the Xinyangchuan Settlement. JBTCS in its capacity as trustee of the YZJ Settlement wholly owns YIHL and JBTCS in its capacity as trustee of the Xinyangchuan Settlement wholly owns XYCL. YIHL directly holds 852,845,825 Shares and XYCL directly holds 150,000,000 Shares. As such, JBTCS has a deemed interest in the 1,002,845,825 Shares by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore. JBTCS is wholly-owned by Julius Baer Investment Ltd. (\"JBIL\"). JBIL is wholly-owned by Julius Baer Group Ltd. (\"JB Group\").",
+    "remarks_text": "Not applicable.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the share buy back undertaken by Yangzijiang Financial Holding Ltd. on 30 November 2026",
+    "acting_party": null,
+    "company_name": "Yangzijiang Financial Holding Ltd",
+    "transaction_reference": "948935643544833"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/VMRFZM9B4F52BLPZ/913333__eFORM3V2_JBTCS_JBIL_JB%20Group_final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "others",
+    "holder_name": "Julius Baer Investment Ltd",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0004,
+      "deemed": 0.0004,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 1002845825,
+          "percentage": 0.2901
+        },
+        "deemed": {
+          "amount": 1002845825,
+          "percentage": 0.2901
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 1002845825,
+          "percentage": 0.2897
+        },
+        "deemed": {
+          "amount": 1002845825,
+          "percentage": 0.2897
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "YF8.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Julius Baer Investment Ltd's stake in Yangzijiang Financial Holding Ltd rises to 29.01% from 28.97% after share buyback",
+    "body": "Julius Baer Investment Ltd's stake in Yangzijiang Financial Holding Ltd moved from 28.97% to 29.01% after the company bought back shares. The number of shares held is unchanged at 1,002,845,825.",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Julius Baer Trust Company (Singapore) Limited (\"JBTCS\") is the trustee of the YZJ Settlement and the Xinyangchuan Settlement. JBTCS in its capacity as trustee of the YZJ Settlement wholly owns Yangzi International Holdings Limited (\"YIHL\") and JBTCS in its capacity as trustee of the Xinyangchuan Settlement wholly owns Xinyangchuan International Limited (“XYCL“). YIHL directly holds 852,845,825 shares in the capital of the Company (the \"Shares\") and XYCL directly holds 150,000,000 Shares. As such, JBTCS has a deemed interest in the 1,002,845,825 Shares by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore. JBTCS is wholly-owned by Julius Baer Investment Ltd. (\"JBIL\"). JBIL is wholly-owned by Julius Baer Group Ltd. (\"JB Group\"). Accordingly, each of JBIL and JB Group has a deemed interest in the 1,002,845,825 Shares by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore. JB Group is listed on the SIX Swiss Exchange.",
+    "relationship_text": "See item 9 in respect of Substantial Shareholder A above.",
+    "remarks_text": "Not applicable.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the share buy back undertaken by Yangzijiang Financial Holding Ltd. on 30 November 2026",
+    "acting_party": null,
+    "company_name": "Yangzijiang Financial Holding Ltd",
+    "transaction_reference": "948935643544833"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/VMRFZM9B4F52BLPZ/913333__eFORM3V2_JBTCS_JBIL_JB%20Group_final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "others",
+    "holder_name": "Julius Baer Group Ltd",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0004,
+      "deemed": 0.0004,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 1003103525,
+          "percentage": 0.2902
+        },
+        "deemed": {
+          "amount": 1002845825,
+          "percentage": 0.2901
+        },
+        "direct": {
+          "amount": 257700,
+          "percentage": 0.0001
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 1003103525,
+          "percentage": 0.2898
+        },
+        "deemed": {
+          "amount": 1002845825,
+          "percentage": 0.2897
+        },
+        "direct": {
+          "amount": 257700,
+          "percentage": 0.0001
+        }
+      }
+    },
+    "symbol": "YF8.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Julius Baer Group Ltd's stake in Yangzijiang Financial Holding Ltd rises to 29.02% from 28.98% after share buyback",
+    "body": "Julius Baer Group Ltd's stake in Yangzijiang Financial Holding Ltd moved from 28.98% to 29.02% after the company bought back shares. The number of shares held is unchanged at 1,003,103,525.",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Julius Baer Trust Company (Singapore) Limited (\"JBTCS\") is the trustee of the YZJ Settlement and the Xinyangchuan Settlement. JBTCS in its capacity as trustee of the YZJ Settlement wholly owns Yangzi International Holdings Limited (\"YIHL\") and JBTCS in its capacity as trustee of the Xinyangchuan Settlement wholly owns Xinyangchuan International Limited (“XYCL“). YIHL directly holds 852,845,825 shares in the capital of the Company (the \"Shares\") and XYCL directly holds 150,000,000 Shares. As such, JBTCS has a deemed interest in the 1,002,845,825 Shares by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore. JBTCS is wholly-owned by Julius Baer Investment Ltd. (\"JBIL\"). JBIL is wholly-owned by Julius Baer Group Ltd. (\"JB Group\"). Accordingly, each of JBIL and JB Group has a deemed interest in the 1,002,845,825 Shares by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore. JB Group is listed on the SIX Swiss Exchange.",
+    "relationship_text": "See item 9 in respect of Substantial Shareholder A above.",
+    "remarks_text": "Not applicable.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the share buy back undertaken by the listed issuer",
+    "acting_party": null,
+    "company_name": "Yangzijiang Financial Holding Ltd",
+    "transaction_reference": "948935643544833"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/UCHTNH5FAOJ5XDP2/913331__20261202%20eFORM3V2_LP_SSL_ZTC_final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "others",
+    "holder_name": "Lido Point Investments Ltd",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00087,
+      "deemed": 0.0,
+      "direct": 0.00087
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 449661500,
+          "percentage": 0.13007
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 449661500,
+          "percentage": 0.13007
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 449661500,
+          "percentage": 0.1292
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 449661500,
+          "percentage": 0.1292
+        }
+      }
+    },
+    "symbol": "YF8.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Lido Point Investments Ltd's stake in Yangzijiang Financial Holding Ltd rises to 13.01% from 12.92% after share buyback",
+    "body": "Lido Point Investments Ltd's stake in Yangzijiang Financial Holding Ltd moved from 12.92% to 13.01% after the company bought back shares. The number of shares held is unchanged at 449,661,500.",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "NA",
+    "relationship_text": "Lido Point Investments Ltd. (\"LPIL\") holds 449,661,500 shares in the Company (\"Shares\"). LPIL is wholly- owned by Sapphire Skye Holdings Limited. Sapphire Skye Holdings Limited is wholly-owned by Zedra Trust Company (Singapore) Limited which is the trustee of an employee benefit trust set up for the purpose of rewarding employees of the Yangzijiang Shipbuilding (Holdings) Ltd (\"YSL\") and its subsidiaries (“Lido Trust”). Under the terms of the Lido Trust, Zedra Trust Company (Singapore) Limited manages 449,661,500 Shares held directly by LPIL.",
+    "remarks_text": "The percentage of shareholding set out above is calculated based on 3,457,051,820 outstanding shares (excluding treasury shares).",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the share buy back by Yangzijiang Financial Holding Ltd",
+    "acting_party": null,
+    "company_name": "Yangzijiang Financial Holding Ltd",
+    "transaction_reference": "079737549053143"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/UCHTNH5FAOJ5XDP2/913331__20261202%20eFORM3V2_LP_SSL_ZTC_final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "others",
+    "holder_name": "Sapphire Skye Holdings Limited",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00087,
+      "deemed": 0.00087,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 449661500,
+          "percentage": 0.13007
+        },
+        "deemed": {
+          "amount": 449661500,
+          "percentage": 0.13007
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 449661500,
+          "percentage": 0.1292
+        },
+        "deemed": {
+          "amount": 449661500,
+          "percentage": 0.1292
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "YF8.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Sapphire Skye Holdings Limited's stake in Yangzijiang Financial Holding Ltd rises to 13.01% from 12.92% after share buyback",
+    "body": "Sapphire Skye Holdings Limited's stake in Yangzijiang Financial Holding Ltd moved from 12.92% to 13.01% after the company bought back shares. The number of shares held is unchanged at 449,661,500.",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "See item 9 above in respect of Substantial Shareholder A.",
+    "relationship_text": "See item 9 above in respect of Substantial Shareholder A.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "a share buy back by Yangzijiang Financial Holding Ltd",
+    "acting_party": null,
+    "company_name": "Yangzijiang Financial Holding Ltd",
+    "transaction_reference": "079737549053143"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/UCHTNH5FAOJ5XDP2/913331__20261202%20eFORM3V2_LP_SSL_ZTC_final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "others",
+    "holder_name": "Zedra Trust Company (Singapore) Limited",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00087,
+      "deemed": 0.00087,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 449661500,
+          "percentage": 0.13007
+        },
+        "deemed": {
+          "amount": 449661500,
+          "percentage": 0.13007
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 449661500,
+          "percentage": 0.1292
+        },
+        "deemed": {
+          "amount": 449661500,
+          "percentage": 0.1292
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "YF8.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Zedra Trust Company (Singapore) Limited's stake in Yangzijiang Financial Holding Ltd rises to 13.01% from 12.92% after share buyback",
+    "body": "Zedra Trust Company (Singapore) Limited's stake in Yangzijiang Financial Holding Ltd moved from 12.92% to 13.01% after the company bought back shares. The number of shares held is unchanged at 449,661,500.",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "See item 9 above in respect of Substantial Shareholder A.",
+    "relationship_text": "See item 9 above in respect of Substantial Shareholder A.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the change of percentage due to a share buy back by Yangzijiang Financial Holding Ltd",
+    "acting_party": null,
+    "company_name": "Yangzijiang Financial Holding Ltd",
+    "transaction_reference": "079737549053143"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DD9JOTR3A6ZLWEES/913314__Form%201%20-%20Samer%20Kabbani.pdf",
+    "timestamp": "2026-12-02",
+    "transaction_type": "buy",
+    "holder_name": "Samer Kabbani",
+    "transaction_value": 54431,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 847224,
+          "percentage": 0.0027
+        },
+        "deemed": {
+          "amount": 847224,
+          "percentage": 0.0027
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 837224,
+          "percentage": 0.0026
+        },
+        "deemed": {
+          "amount": 837224,
+          "percentage": 0.0026
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "AWX.SI",
+    "price_per_share": [
+      {
+        "price": 5.4432,
+        "amount": 10000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Samer Kabbani's deemed interest in AEM Holdings Ltd rises after S$54,431 share purchase",
+    "body": "Samer Kabbani's deemed interest in AEM Holdings Ltd rose after a party linked to the holder bought 10,000 shares in a market transaction at S$5.4432 per share, for a total of S$54,431. No shares are held directly. Total interest rises from 837,224 shares (0.26%) to 847,224 shares (0.27%).",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Samer Kabbani is deemed to have an interest in the Company as his holding of the Company’s shares is held in custodian accounts with a financial institution.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages are calculated based on 319,081,736 issued shares, excluding 3,267,383.00 treasury shares.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "AEM Holdings Ltd",
+    "transaction_reference": "595397346541656"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/FVIVDOVV97C5TB19/913305__20261202Form3_Amova.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "buy",
+    "holder_name": "Amova Asset Management Asia Limited",
+    "transaction_value": 982914,
+    "share_percentage_transaction": {
+      "total": 0.0013,
+      "deemed": 0.0013,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 42767300,
+          "percentage": 0.0903
+        },
+        "deemed": {
+          "amount": 42767300,
+          "percentage": 0.0903
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 42157400,
+          "percentage": 0.089
+        },
+        "deemed": {
+          "amount": 42157400,
+          "percentage": 0.089
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "E28.SI",
+    "price_per_share": [
+      {
+        "price": 1.6116,
+        "amount": 609900
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Amova Asset Management Asia Limited's deemed interest in Frencken Group Ltd rises after S$983K share purchase",
+    "body": "Amova Asset Management Asia Limited's deemed interest in Frencken Group Ltd rose after a party linked to the holder bought 609,900 shares in a market transaction at S$1.6116 per share, for a total of S$982,914. No shares are held directly. Total interest rises from 42,157,400 shares (8.90%) to 42,767,300 shares (9.03%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Deemed interest in the Listed Issuer are aggregate number of voting shares held by portfolios of Amova Asia as fund manager.",
+    "relationship_text": "Amova Asset Management International Limited (\"Amova International\") has a controlling interest in Amova Asia.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Frencken Group Ltd",
+    "transaction_reference": "568835643626003"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/FVIVDOVV97C5TB19/913305__20261202Form3_Amova.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "buy",
+    "holder_name": "Amova Asset Management International Limited",
+    "transaction_value": 982914,
+    "share_percentage_transaction": {
+      "total": 0.0013,
+      "deemed": 0.0013,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 42767300,
+          "percentage": 0.0903
+        },
+        "deemed": {
+          "amount": 42767300,
+          "percentage": 0.0903
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 42157400,
+          "percentage": 0.089
+        },
+        "deemed": {
+          "amount": 42157400,
+          "percentage": 0.089
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "E28.SI",
+    "price_per_share": [
+      {
+        "price": 1.6116,
+        "amount": 609900
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Amova Asset Management International Limited's deemed interest in Frencken Group Ltd rises after S$983K share purchase",
+    "body": "Amova Asset Management International Limited's deemed interest in Frencken Group Ltd rose after a party linked to the holder bought 609,900 shares in a market transaction at S$1.6116 per share, for a total of S$982,914. No shares are held directly. Total interest rises from 42,157,400 shares (8.90%) to 42,767,300 shares (9.03%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Amova Asset Management International Limited (\"Amova International\") has a controlling interest in Amova Asia. Hence, interest in the Listed Issuer held by portfolios of Amova Asia as fund manager is deemed interest of Amova International.",
+    "relationship_text": "Amova International has a controlling interest in Amova Asia.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Frencken Group Ltd",
+    "transaction_reference": "568835643626003"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/HZX4O6939HVVTCM7/913303__eFORM1_ChengWK_021226_Final.pdf",
+    "timestamp": "2026-12-02",
+    "transaction_type": "buy",
+    "holder_name": "Cheng Wai Keung",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 489522859,
+          "percentage": 0.6401
+        },
+        "deemed": {
+          "amount": 489308459,
+          "percentage": 0.6398
+        },
+        "direct": {
+          "amount": 214400,
+          "percentage": 0.0003
+        }
+      },
+      "before": {
         "total": {
           "amount": 489472859,
           "percentage": 0.64
@@ -284,179 +952,31 @@
           "amount": 214400,
           "percentage": 0.0003
         }
-      },
-      "before": {
-        "total": {
-          "amount": 489302859,
-          "percentage": 0.6398
-        },
-        "deemed": {
-          "amount": 489088459,
-          "percentage": 0.6395
-        },
-        "direct": {
-          "amount": 214400,
-          "percentage": 0.0003
-        }
       }
     },
     "symbol": "W05.SI",
     "price_per_share": [
       {
         "price": null,
-        "amount": 170000
+        "amount": 50000
       }
     ],
     "holder_type": "insider",
-    "title": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rises after purchase of 170K shares",
-    "body": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rose after Chow Helen bought 170,000 shares. The direct holding is unchanged at 214,400 shares. Total interest rises from 489,302,859 shares (63.98%) to 489,472,859 shares (64.00%).",
+    "title": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rises after purchase of 50,000 shares",
+    "body": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rose after Chow Helen bought 50,000 shares. The direct holding is unchanged at 214,400 shares. Total interest rises from 489,472,859 shares (64.00%) to 489,522,859 shares (64.01%).",
     "sector": "properties-real-estate",
     "sub_sector": "real-estate-development",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "The increase in deemed interest arises via acquisition of 170,000 WTH shares by Ms Chow Helen, spouse of Mr Cheng Wai Keung.",
+    "deemed_interest_text": "The increase in deemed interest arises via acquisition of 50,000 WTH shares by Ms Chow Helen, spouse of Mr Cheng Wai Keung.",
     "relationship_text": null,
     "remarks_text": null,
     "filing_type": "form_1",
     "notification_type": null,
     "circumstance_key": null,
-    "change_reason": "the acquisition of 170,000 WTH shares by the holder's spouse",
+    "change_reason": "the acquisition of 50,000 WTH shares by the holder's spouse",
     "acting_party": "Chow Helen",
     "company_name": "Wing Tai Holdings Ltd",
-    "transaction_reference": "342295346542018"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/9HHA00ZXXZ8J40LL/913207__eFORM3V2%20-%20Final%20v2.pdf",
-    "timestamp": "2026-11-27",
-    "transaction_type": "others",
-    "holder_name": "Lendlease Corporation Limited",
-    "transaction_value": 19845851,
-    "share_percentage_transaction": {
-      "total": 0.0083,
-      "deemed": 0.0083,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 727986132,
-          "percentage": 0.2155
-        },
-        "deemed": {
-          "amount": 727986132,
-          "percentage": 0.2155
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 692857378,
-          "percentage": 0.2072
-        },
-        "deemed": {
-          "amount": 692857378,
-          "percentage": 0.2072
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "JYEU.SI",
-    "price_per_share": [
-      {
-        "price": 0.5649,
-        "amount": 35128754
-      }
-    ],
-    "holder_type": "institution",
-    "title": "Lendlease Corporation Limited's deemed interest in Lendlease Global Commercial REIT rises to 21.55% from 20.72% in payment of management fees",
-    "body": "Lendlease Corporation Limited's deemed interest in Lendlease Global Commercial REIT moved from 20.72% to 21.55% in payment of management fees. The transaction involved 35,128,754 units at S$0.5649 per unit, for a total of S$19,845,851. No units are held directly. Total interest rises from 692,857,378 units (20.72%) to 727,986,132 units (21.55%).",
-    "sector": "reit",
-    "sub_sector": "reit-diversified",
-    "tags": [
-      "management-fees"
-    ],
-    "source_is_manual": false,
-    "deemed_interest_text": "Lendlease SREIT Sub Trust (“LLT Sub-Trust”) holds a direct interest of 598,562,568 Units. Lendlease LLT Holdings Pty Limited (as trustee of Lendlease LLT Holdings Sub Trust) holds all of the units of LLT Sub-Trust. Lendlease LLT Holdings Sub Trust is therefore deemed interested in LLT Sub-Trust’s direct interest. Lendlease Responsible Entity Limited (as trustee of Lendlease Trust) (“LLT”) holds all of the units of Lendlease LLT Holdings Sub Trust. LLT is therefore deemed interested in Lendlease LLT Holdings Sub Trust’s deemed interest in 598,562,568 Units. Lendlease Responsible Entity Limited is a wholly-owned subsidiary of LLC. LLC is therefore deemed interested in LLT’s deemed interest in 598,562,568 Units. LLC is also deemed interested in 77,438,306 Units which are held directly by Lendlease GCR Investment Holding Pte. Ltd. (\"LGCRIH\") and 51,985,258 Units which are held directly by the Manager. Each of LGCRIH and the Manager are an indirect wholly-owned subsidiary of LLC",
-    "relationship_text": null,
-    "remarks_text": "The Manager has announced the issuance of an aggregate of   35,128,754 new Units (\"New Units\") on 27 November 2026 for the payment of management fees, property management fees and divestment fees. The New Units comprise: 1. an aggregate of 24,519,344 New Units as payment of management fees in respect of LREIT; 2. an aggregate of 6,277,077 New Units as payment of property management fees; 3. an aggregate of 4,332,333 New Units as payment of divestment fees. Each of the Manager and Lendlease Retail Pte. Ltd. (\"Property Manager\") have nominated Lendlease GCR Investment Holding Pte. Ltd. (\"LGCRIH\") to receive the New Units issued as payment of management fees and property management fees respectively. The percentage of unitholding \"immediately before the transaction\" is computed based on 3,343,178,931 Units as at 26 November 2026. The percentage of unitholding \"immediately after the transaction\" is computed based on 3,378,307,685 Units as at 27 November 2026.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": null,
-    "change_reason": "the issue of new Units for payment of management, property management and divestment fees",
-    "acting_party": null,
-    "company_name": "Lendlease Global Commercial REIT",
-    "transaction_reference": "378610346553820"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/AW7U7REEHNNO6O79/913156__20261201%20RS%20eFORM1V2%20-%20Final.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "buy",
-    "holder_name": "Ravinder Sajwan",
-    "transaction_value": 85195,
-    "share_percentage_transaction": {
-      "total": 0.0001,
-      "deemed": 0.0,
-      "direct": 0.0001
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 686736454,
-          "percentage": 0.625
-        },
-        "deemed": {
-          "amount": 683073042,
-          "percentage": 0.6217
-        },
-        "direct": {
-          "amount": 3663412,
-          "percentage": 0.0033
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 686571654,
-          "percentage": 0.6249
-        },
-        "deemed": {
-          "amount": 683073042,
-          "percentage": 0.6217
-        },
-        "direct": {
-          "amount": 3498612,
-          "percentage": 0.0032
-        }
-      }
-    },
-    "symbol": "ULG.SI",
-    "price_per_share": [
-      {
-        "price": 0.5169,
-        "amount": 164800
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Ravinder Sajwan buys S$85,195 of Ultragreen Ai Ltd shares",
-    "body": "Ravinder Sajwan bought 164,800 shares of Ultragreen Ai Ltd in a market transaction at S$0.5169 per share, for a total of S$85,195. Total interest rises from 686,571,654 shares (62.49%) to 686,736,454 shares (62.50%).",
-    "sector": "healthcare",
-    "sub_sector": "healthcare-facilities-services",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "The business and affairs of IR Investments LP are managed by a board of managers (the “IR Board of Managers”). IR Holding Company Inc., the general partner of IR Investments LP, has on 15 December 2019 appointed Mr Sajwan as the sole and initial member of the IR Board of Managers. Mr Sajwan is also a Protector of The Saul Trust and a member of Saul Strategic Limited (which holds 100% of Saul Holdings Pte. Ltd.’s ordinary shares). Accordingly, for the purposes of the Securities and Futures Act 2001 of Singapore and the Securities and Futures (Disclosure of Interests) Regulations 2012, Mr Sajwan has a deemed interest in the Shares held by Renew Group Private Limited.",
-    "relationship_text": null,
-    "remarks_text": "THE PERCENTAGE IN SHAREHOLDING IS CALCULATED BASED ON THE ISSUED SHARE CAPITAL OF 1,098,647,200  SHARES, EXCLUDING TREASURY SHARES, AS AT 30 NOVEMBER 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "Ultragreen Ai Ltd",
-    "transaction_reference": "691445643696964"
+    "transaction_reference": "456195346542903"
   }
 ]
