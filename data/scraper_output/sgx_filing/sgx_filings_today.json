@@ -1,24 +1,24 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/CI0533BLIHT3GWX9/913442__FORM1_KKH_03.12.2026_final.pdf",
-    "timestamp": "2026-12-03",
-    "transaction_type": "buy",
-    "holder_name": "Kuok Khoon Hong",
-    "transaction_value": 161934,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8BUWHAJFAJ8UP5PT/913558__Venture%20Corporation%20Limited_Form%203_Final.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "sell",
+    "holder_name": "The Vanguard Group, Inc",
+    "transaction_value": 3295191,
     "share_percentage_transaction": {
-      "total": 0.0,
-      "deemed": 0.0,
+      "total": 0.00083,
+      "deemed": 0.00083,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 898740035,
-          "percentage": 0.1439
+          "amount": 14245223,
+          "percentage": 0.04967
         },
         "deemed": {
-          "amount": 898740035,
-          "percentage": 0.1439
+          "amount": 14245223,
+          "percentage": 0.04967
         },
         "direct": {
           "amount": 0,
@@ -27,12 +27,12 @@
       },
       "before": {
         "total": {
-          "amount": 898680935,
-          "percentage": 0.1439
+          "amount": 14481753,
+          "percentage": 0.0505
         },
         "deemed": {
-          "amount": 898680935,
-          "percentage": 0.1439
+          "amount": 14481753,
+          "percentage": 0.0505
         },
         "direct": {
           "amount": 0,
@@ -40,117 +40,244 @@
         }
       }
     },
-    "symbol": "F34.SI",
+    "symbol": "V03.SI",
     "price_per_share": [
       {
-        "price": 2.74,
-        "amount": 59100
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Kuok Khoon Hong's deemed interest in Wilmar International Ltd rises after S$162K share purchase",
-    "body": "Kuok Khoon Hong's deemed interest in Wilmar International Ltd rose after Hong Lee Holdings (Pte) Ltd bought 59,100 shares at S$2.74 per share, for a total of S$161,934. No shares are held directly. Total interest rises from 898,680,935 to 898,740,035 shares, with the stake unchanged at 14.39%.",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-beverage-retail-production",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Mr Kuok Khoon Hong is deemed to be interested in the Wilmar shares held by (a) Madam Yong Lee Lee (spouse), (b) HPRY Holdings Limited, HPR Investments Limited, Hong Lee Holdings (Pte) Ltd, Kuok Hock Swee & Sons Sdn Bhd, Longhlin Asia Limited, KHS (Hong Kong) Limited and Jaygar Holdings Limited, and (c) trusts controlled by him.",
-    "relationship_text": null,
-    "remarks_text": "The percentages are computed based on 6,244,255,856 voting shares (excluding treasury shares) in Wilmar as at 3 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": null,
-    "change_reason": "the acquisition of 59,100 shares by a company in which the holder is deemed interested",
-    "acting_party": "Hong Lee Holdings (Pte) Ltd",
-    "company_name": "Wilmar International Ltd",
-    "transaction_reference": "007398346543050"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/7C48JL51SL8PUKLU/913436__eFORM3V2-1_30112026_J.P.%20Morgan.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "buy",
-    "holder_name": "J. P. Morgan Chase & Co",
-    "transaction_value": 203061229,
-    "share_percentage_transaction": {
-      "total": 0.01982,
-      "deemed": 0.00068,
-      "direct": 0.0205
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 318622311,
-          "percentage": 0.06379
-        },
-        "deemed": {
-          "amount": 28658704,
-          "percentage": 0.00574
-        },
-        "direct": {
-          "amount": 289963607,
-          "percentage": 0.05805
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 219649026,
-          "percentage": 0.04397
-        },
-        "deemed": {
-          "amount": 32081412,
-          "percentage": 0.00642
-        },
-        "direct": {
-          "amount": 187567614,
-          "percentage": 0.03755
-        }
-      }
-    },
-    "symbol": "A17U.SI",
-    "price_per_share": [
-      {
-        "price": 2.0517,
-        "amount": 98973285
+        "price": 13.9314,
+        "amount": 236530
       }
     ],
     "holder_type": "institution",
-    "title": "J. P. Morgan Chase & Co becomes substantial unitholder of CapitaLand Ascendas REIT with 6.38% stake",
-    "body": "J. P. Morgan Chase & Co bought 98,973,285 units of CapitaLand Ascendas REIT in a market transaction at S$2.0517 per unit, for a total of S$203,061,229. The direct interest moved from 187,567,614 to 289,963,607 units and the deemed interest from 32,081,412 to 28,658,704 units. Total interest rises from 219,649,026 units (4.40%) to 318,622,311 units (6.38%). With this, the holder becomes a substantial unitholder of CapitaLand Ascendas REIT.",
-    "sector": "reit",
-    "sub_sector": "reit-industrial",
+    "title": "The Vanguard Group, Inc ceases to be substantial shareholder of Venture Corp Ltd",
+    "body": "The Vanguard Group, Inc's deemed interest in Venture Corp Ltd fell after a party linked to the holder sold 236,530 shares in a market transaction at S$13.9314 per share, for a total of S$3,295,191. No shares are held directly. Total interest falls from 14,481,753 shares (5.05%) to 14,245,223 shares (4.97%). With this, the holder ceases to be a substantial shareholder of Venture Corp Ltd.",
+    "sector": "technology",
+    "sub_sector": "hardware-electronics",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "J.P. Morgan Chase & Co. is the ultimate holding company of J.P. Morgan and its affiliates.",
+    "deemed_interest_text": "The Substantial Shareholder is deemed to have an interest in the shares by virtue of its investment management arrangements.",
     "relationship_text": null,
     "remarks_text": null,
     "filing_type": "form_3_part_ii",
-    "notification_type": "becoming",
+    "notification_type": "ceasing",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
-    "company_name": "CapitaLand Ascendas REIT",
-    "transaction_reference": "382517346556395"
+    "company_name": "Venture Corp Ltd",
+    "transaction_reference": "942419346555021"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/W5LGV4VL9UOT2N67/913427__eForm3_30Nov2026_BlackRock.pdf",
-    "timestamp": "2026-11-30",
-    "transaction_type": "sell",
-    "holder_name": "BlackRock, Inc",
-    "transaction_value": 563273,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/XQIJUOMB659WB2LA/913544__eFORM1V2%20-%20SLC%20-%20For%20release%20on%204%20Dec%202026_V01.pdf",
+    "timestamp": "2026-12-03",
+    "transaction_type": "buy",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 415910,
     "share_percentage_transaction": {
-      "total": 0.0001,
-      "deemed": 0.0001,
+      "total": 0.00134,
+      "deemed": 6e-05,
+      "direct": 0.00128
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 708511142,
+          "percentage": 0.47543
+        },
+        "deemed": {
+          "amount": 55432753,
+          "percentage": 0.0372
+        },
+        "direct": {
+          "amount": 653078389,
+          "percentage": 0.43823
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 707635542,
+          "percentage": 0.47409
+        },
+        "deemed": {
+          "amount": 55432753,
+          "percentage": 0.03714
+        },
+        "direct": {
+          "amount": 652202789,
+          "percentage": 0.43695
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [
+      {
+        "price": 0.475,
+        "amount": 875600
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat buys S$416K of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 875,600 shares of Stamford Land Corp Ltd in a market transaction at S$0.475 per share, for a total of S$415,910. Total interest rises from 707,635,542 shares (47.41%) to 708,511,142 shares (47.54%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 55,432,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before the transaction are computed based on 1,492,624,425 issued shares excluding treasury shares in the Company as at 28 September 2026. The shareholding percentages shown immediately after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "290199346542790"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/XQIJUOMB659WB2LA/913544__eFORM1V2%20-%20SLC%20-%20For%20release%20on%204%20Dec%202026_V01.pdf",
+    "timestamp": "2026-12-04",
+    "transaction_type": "buy",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 413996,
+    "share_percentage_transaction": {
+      "total": 0.00058,
+      "deemed": 0.0,
+      "direct": 0.00058
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 709371842,
+          "percentage": 0.47601
+        },
+        "deemed": {
+          "amount": 55432753,
+          "percentage": 0.0372
+        },
+        "direct": {
+          "amount": 653939089,
+          "percentage": 0.43881
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 708511142,
+          "percentage": 0.47543
+        },
+        "deemed": {
+          "amount": 55432753,
+          "percentage": 0.0372
+        },
+        "direct": {
+          "amount": 653078389,
+          "percentage": 0.43823
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [
+      {
+        "price": 0.481,
+        "amount": 860700
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat buys S$414K of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 860,700 shares of Stamford Land Corp Ltd in a market transaction at S$0.481 per share, for a total of S$413,996. Total interest rises from 708,511,142 shares (47.54%) to 709,371,842 shares (47.60%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 55,432,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "914215643928061"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/XQIJUOMB659WB2LA/913544__eFORM1V2%20-%20SLC%20-%20For%20release%20on%204%20Dec%202026_V01.pdf",
+    "timestamp": "2026-12-04",
+    "transaction_type": "sell",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00108,
+      "deemed": 0.00108,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 249707074,
-          "percentage": 0.0499
+          "amount": 707771842,
+          "percentage": 0.47493
         },
         "deemed": {
-          "amount": 249707074,
-          "percentage": 0.0499
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 653939089,
+          "percentage": 0.43881
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 709371842,
+          "percentage": 0.47601
+        },
+        "deemed": {
+          "amount": 55432753,
+          "percentage": 0.0372
+        },
+        "direct": {
+          "amount": 653939089,
+          "percentage": 0.43881
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat's deemed interest in Stamford Land Corp Ltd falls after share sale",
+    "body": "Ow Chio Kiat's deemed interest in Stamford Land Corp Ltd fell after a party linked to the holder sold shares in a market transaction. The direct holding is unchanged at 653,939,089 shares. Total interest falls from 709,371,842 shares (47.60%) to 707,771,842 shares (47.49%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "209325643923092"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SZJJYZDFK17ONY77/913521__eForm3_30Nov2026_BlackRock.pdf",
+    "timestamp": "2026-11-30",
+    "transaction_type": "sell",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": 23301745,
+    "share_percentage_transaction": {
+      "total": 0.0023,
+      "deemed": 0.0023,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 290891195,
+          "percentage": 0.0582
+        },
+        "deemed": {
+          "amount": 290891195,
+          "percentage": 0.0582
         },
         "direct": {
           "amount": 0,
@@ -159,12 +286,12 @@
       },
       "before": {
         "total": {
-          "amount": 249977294,
-          "percentage": 0.05
+          "amount": 302069773,
+          "percentage": 0.0605
         },
         "deemed": {
-          "amount": 249977294,
-          "percentage": 0.05
+          "amount": 302069773,
+          "percentage": 0.0605
         },
         "direct": {
           "amount": 0,
@@ -176,12 +303,12 @@
     "price_per_share": [
       {
         "price": 2.0845,
-        "amount": 270220
+        "amount": 11178578
       }
     ],
     "holder_type": "institution",
-    "title": "BlackRock, Inc ceases to be substantial shareholder of CapitaLand Ascendas REIT",
-    "body": "BlackRock, Inc's deemed interest in CapitaLand Ascendas REIT fell after a party linked to the holder sold 270,220 shares in a market transaction at S$2.0845 per share, for a total of S$563,273. No shares are held directly. Total interest falls from 249,977,294 shares (5.00%) to 249,707,074 shares (4.99%). With this, the holder ceases to be a substantial shareholder of CapitaLand Ascendas REIT.",
+    "title": "BlackRock, Inc's deemed interest in CapitaLand Ascendas REIT falls after S$23.3M share sale",
+    "body": "BlackRock, Inc's deemed interest in CapitaLand Ascendas REIT fell after a party linked to the holder sold 11,178,578 shares in a market transaction at S$2.0845 per share, for a total of S$23,301,745. No shares are held directly. Total interest falls from 302,069,773 shares (6.05%) to 290,891,195 shares (5.82%).",
     "sector": "reit",
     "sub_sector": "reit-industrial",
     "tags": [],
@@ -190,7 +317,7 @@
     "relationship_text": null,
     "remarks_text": null,
     "filing_type": "form_3_part_ii",
-    "notification_type": "ceasing",
+    "notification_type": "change_in_level",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
@@ -198,154 +325,98 @@
     "transaction_reference": "255414046656952"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0A6P2X07VUHR4OVI/913425__OUE%20REIT_Form_6_3%20Dec%202026.pdf",
-    "timestamp": "2026-12-03",
-    "transaction_type": "others",
-    "holder_name": "OUE REIT Management Pte. Ltd",
-    "transaction_value": 2499999,
-    "share_percentage_transaction": {
-      "total": 0.0014,
-      "deemed": 0.0,
-      "direct": 0.0014
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 7416196,
-          "percentage": 0.0014
-        },
-        "deemed": {
-          "amount": 0,
-          "percentage": 0.0
-        },
-        "direct": {
-          "amount": 7416196,
-          "percentage": 0.0014
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 0,
-          "percentage": 0.0
-        },
-        "deemed": {
-          "amount": 0,
-          "percentage": 0.0
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "TS0U.SI",
-    "price_per_share": [
-      {
-        "price": 0.3371,
-        "amount": 7416196
-      }
-    ],
-    "holder_type": "insider",
-    "title": "OUE REIT Management Pte. Ltd receives 7.4M OUE Real Estate Investment Trust units as management fees",
-    "body": "OUE REIT Management Pte. Ltd received 7,416,196 units of OUE Real Estate Investment Trust as payment of management fees, valued at S$0.3371 per unit, or S$2,499,999 in total. Total interest rises from 0 units (0.00%) to 7,416,196 units (0.14%).",
-    "sector": "reit",
-    "sub_sector": "reit-diversified",
-    "tags": [
-      "management-fees"
-    ],
-    "source_is_manual": false,
-    "deemed_interest_text": "Not applicable",
-    "relationship_text": null,
-    "remarks_text": "The percentage of unitholdings is calculated based on 5,548,537,563 units in issue.",
-    "filing_type": "form_6",
-    "notification_type": null,
-    "circumstance_key": "Securities as part of management",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "OUE Real Estate Investment Trust",
-    "transaction_reference": "185345346551143"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/12T7SUGDDVSET4J2/913421__Form%201%20-%20Moon%20-%2020261203%20-%20final.pdf",
-    "timestamp": "2026-12-03",
-    "transaction_type": "others",
-    "holder_name": "Yuen Kuan Moon",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/A7LKDBW70DFETE4L/913517__eFORM1_ChengWK_041226_Final.pdf",
+    "timestamp": "2026-12-04",
+    "transaction_type": "buy",
+    "holder_name": "Cheng Wai Keung",
     "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.0,
-      "deemed": 0.0,
+      "total": 0.0001,
+      "deemed": 0.0001,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 11875466,
-          "percentage": 0.00073
+          "amount": 489642859,
+          "percentage": 0.6402
         },
         "deemed": {
-          "amount": 4137497,
-          "percentage": 0.00025
+          "amount": 489428459,
+          "percentage": 0.6399
         },
         "direct": {
-          "amount": 7737969,
-          "percentage": 0.00048
+          "amount": 214400,
+          "percentage": 0.0003
         }
       },
       "before": {
         "total": {
-          "amount": 11875466,
-          "percentage": 0.00073
+          "amount": 489522859,
+          "percentage": 0.6401
         },
         "deemed": {
-          "amount": 4137497,
-          "percentage": 0.00025
+          "amount": 489308459,
+          "percentage": 0.6398
         },
         "direct": {
-          "amount": 7737969,
-          "percentage": 0.00048
+          "amount": 214400,
+          "percentage": 0.0003
         }
       }
     },
-    "symbol": "Z74.SI",
+    "symbol": "W05.SI",
     "price_per_share": [
       {
         "price": null,
-        "amount": 1200000
+        "amount": 120000
       }
     ],
     "holder_type": "insider",
-    "title": "Yuen Kuan Moon reports change in interest in Singapore Telecommunications Ltd after share transfer",
-    "body": "Yuen Kuan Moon reported a change in interest in Singapore Telecommunications Ltd following a transfer of shares. The transaction involved 1,200,000 shares. The number of shares held is unchanged at 11,875,466.",
-    "sector": "infrastructures",
-    "sub_sector": "telecommunication",
-    "tags": [
-      "transfer"
-    ],
+    "title": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rises after purchase of 120K shares",
+    "body": "Cheng Wai Keung's deemed interest in Wing Tai Holdings Ltd rose after Chow Helen bought 120,000 shares. The direct holding is unchanged at 214,400 shares. Total interest rises from 489,522,859 shares (64.01%) to 489,642,859 shares (64.02%).",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": null,
+    "deemed_interest_text": "The increase in deemed interest arises via acquisition of 120,000 WTH shares by Ms Chow Helen, spouse of Mr Cheng Wai Keung.",
     "relationship_text": null,
-    "remarks_text": "In respect of the 7,737,969 ordinary shares in which Mr Yuen has a direct interest, 2,350,000 ordinary shares are held in the name of United Overseas Bank Nominess (Private) Limited and 5,180,000 ordinary shares are held in the name of DBS Nominees (Private) Limited. 1,610 shares have been transferred from the CPF Board to Mr Yuen's securities account with The Central Depository (Pte) Limited at the conclusion of the Singtel Special Discounted Shares transfer exercise on 21 November 2026.",
+    "remarks_text": null,
     "filing_type": "form_1",
     "notification_type": null,
     "circumstance_key": null,
-    "change_reason": "the transfer of shares from his securities account to DBS Nominees",
-    "acting_party": null,
-    "company_name": "Singapore Telecommunications Ltd",
-    "transaction_reference": "575947349994814"
+    "change_reason": "the acquisition of 120,000 WTH shares by the holder's spouse",
+    "acting_party": "Chow Helen",
+    "company_name": "Wing Tai Holdings Ltd",
+    "transaction_reference": "297195346542942"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/2N8A0C9YYML2SKX5/913411__Form%203%20-%20Ong%20Ling%20Ling.pdf",
-    "timestamp": "2026-12-02",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/FCMRE768FB8RB065/913514__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-12-03",
     "transaction_type": "buy",
     "holder_name": "Ong Ling Ling",
-    "transaction_value": 14300,
+    "transaction_value": 104405,
     "share_percentage_transaction": {
-      "total": 5e-05,
+      "total": 0.00035,
       "deemed": 0.0,
-      "direct": 5e-05
+      "direct": 0.00035
     },
     "interest_breakdown": {
       "after": {
+        "total": {
+          "amount": 239771198,
+          "percentage": 0.28957
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 2482360,
+          "percentage": 0.003
+        }
+      },
+      "before": {
         "total": {
           "amount": 239480698,
           "percentage": 0.28922
@@ -358,32 +429,18 @@
           "amount": 2191860,
           "percentage": 0.00265
         }
-      },
-      "before": {
-        "total": {
-          "amount": 239440698,
-          "percentage": 0.28917
-        },
-        "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
-        },
-        "direct": {
-          "amount": 2151860,
-          "percentage": 0.0026
-        }
       }
     },
     "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 0.3575,
-        "amount": 40000
+        "price": 0.3594,
+        "amount": 290500
       }
     ],
     "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$14,300 of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 40,000 shares of Metro Holdings Ltd in a market transaction at S$0.3575 per share, for a total of S$14,300. Total interest rises from 239,440,698 to 239,480,698 shares, with the stake unchanged at 28.92%.",
+    "title": "Ong Ling Ling buys S$104K of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 290,500 shares of Metro Holdings Ltd in a market transaction at S$0.3594 per share, for a total of S$104,405. Total interest rises from 239,480,698 shares (28.92%) to 239,771,198 shares (28.96%).",
     "sector": "consumer-cyclicals",
     "sub_sector": "retail",
     "tags": [],
@@ -397,6 +454,6 @@
     "change_reason": null,
     "acting_party": null,
     "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "470317346553507"
+    "transaction_reference": "226118346553277"
   }
 ]
