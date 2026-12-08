@@ -1,5 +1,37 @@
 [
   {
+    "symbol": "BVA",
+    "recording_date": "2026-12-08",
+    "agm_date": "2027-01-07",
+    "meeting_type": "AGM",
+    "agm_time": "10:00:00",
+    "agm_place": "TG Grand BallroomLevel 9, Top Glove Tower, 16 Persiaran Setia Dagang, Setia Alam,Seksyen U13, 40170 Shah Alam, Selangor Darul Ehsan,Malaysia.",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/J51SBPNRZRBHKRHP/d863f168ae09a9d1b4e5718e5ed8e7423ce3e114fce91b201ac3aca47bf693cf",
+    "ref_id": "SG261208MEETOJ95"
+  },
+  {
+    "symbol": "BEH",
+    "recording_date": "2026-11-19",
+    "agm_date": "2026-12-08",
+    "meeting_type": "EGM",
+    "agm_time": "10:00:00",
+    "agm_place": "Meeting Room 4-2, Level 4, ISCA House, 60 Cecil Street, Singapore 049709",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/8J0M1HJGHNKNLJ4M/042c9a77d3d1fab15fe7a8e24084afda2d95a41fbf76e50345f0b30f33fc416b",
+    "ref_id": "SG261119XMETM9PM"
+  },
+  {
     "symbol": "BLR",
     "recording_date": "2026-11-20",
     "agm_date": "2026-12-07",
