@@ -1,520 +1,332 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/B8MVIHLNDKS446M6/914627__eForm3-Zhao_YingYing-20261203.pdf",
-    "timestamp": "2026-12-03",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/6APROYGLZCF2S72Q/914673__FORM1_KKH_08.12.2026_final.pdf",
+    "timestamp": "2026-12-08",
     "transaction_type": "buy",
-    "holder_name": "Zhao YingYing",
-    "transaction_value": 1607205,
+    "holder_name": "Kuok Khoon Hong",
+    "transaction_value": 1208340,
     "share_percentage_transaction": {
-      "total": 0.0009,
-      "deemed": 0.0,
-      "direct": 0.0009
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 204863079,
-          "percentage": 0.0606
-        },
-        "deemed": {
-          "amount": 102809295,
-          "percentage": 0.0304
-        },
-        "direct": {
-          "amount": 102053784,
-          "percentage": 0.0302
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 201914079,
-          "percentage": 0.0597
-        },
-        "deemed": {
-          "amount": 102809295,
-          "percentage": 0.0304
-        },
-        "direct": {
-          "amount": 99104784,
-          "percentage": 0.0293
-        }
-      }
-    },
-    "symbol": "JYEU.SI",
-    "price_per_share": [
-      {
-        "price": 0.545,
-        "amount": 2949000
-      }
-    ],
-    "holder_type": "institution",
-    "title": "Zhao YingYing buys S$1.6M of Lendlease Global Commercial REIT units",
-    "body": "Zhao YingYing bought 2,949,000 units of Lendlease Global Commercial REIT in a market transaction at S$0.545 per unit, for a total of S$1,607,205. Total interest rises from 201,914,079 units (5.97%) to 204,863,079 units (6.06%).",
-    "sector": "reit",
-    "sub_sector": "reit-diversified",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore, Zhao YingYing is deemed interested in the units held by Zhao ZhiChao (her father) as Zhao YingYing has authority (whether formal or informal, or express or implied) to dispose of, or to exercise control over the disposal of, those units.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of unit holding held before and after the transaction are calculated based on the total number of 3,378,307,685 units in Lendlease Global Commercial REIT, and rounded to two (2) decimal places.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "Lendlease Global Commercial REIT",
-    "transaction_reference": "858618346552504"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/MJZAYQATKEM4AGDW/914625__eForm3-Zhao_ZhiChao-20261203.pdf",
-    "timestamp": "2026-12-03",
-    "transaction_type": "buy",
-    "holder_name": "Zhao ZhiChao",
-    "transaction_value": 1607205,
-    "share_percentage_transaction": {
-      "total": 0.0009,
-      "deemed": 0.0009,
+      "total": 0.0001,
+      "deemed": 0.0001,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 204863079,
-          "percentage": 0.0606
+          "amount": 899181035,
+          "percentage": 0.144
         },
         "deemed": {
-          "amount": 102053784,
-          "percentage": 0.0302
+          "amount": 899181035,
+          "percentage": 0.144
         },
         "direct": {
-          "amount": 102809295,
-          "percentage": 0.0304
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 201914079,
-          "percentage": 0.0597
+          "amount": 898740035,
+          "percentage": 0.1439
         },
         "deemed": {
-          "amount": 99104784,
-          "percentage": 0.0293
+          "amount": 898740035,
+          "percentage": 0.1439
         },
         "direct": {
-          "amount": 102809295,
-          "percentage": 0.0304
+          "amount": 0,
+          "percentage": 0.0
         }
       }
     },
-    "symbol": "JYEU.SI",
+    "symbol": "F34.SI",
     "price_per_share": [
       {
-        "price": 0.545,
-        "amount": 2949000
+        "price": 2.74,
+        "amount": 441000
       }
     ],
-    "holder_type": "institution",
-    "title": "Zhao ZhiChao's deemed interest in Lendlease Global Commercial REIT rises after S$1.6M unit purchase",
-    "body": "Zhao ZhiChao's deemed interest in Lendlease Global Commercial REIT rose after Zhao YingYing bought 2,949,000 units in a market transaction at S$0.545 per unit, for a total of S$1,607,205. The direct holding is unchanged at 102,809,295 units. Total interest rises from 201,914,079 units (5.97%) to 204,863,079 units (6.06%).",
-    "sector": "reit",
-    "sub_sector": "reit-diversified",
+    "holder_type": "insider",
+    "title": "Kuok Khoon Hong's deemed interest in Wilmar International Ltd rises after S$1.2M share purchase",
+    "body": "Kuok Khoon Hong's deemed interest in Wilmar International Ltd rose after Hong Lee Holdings (Pte) Ltd bought 441,000 shares at S$2.74 per share, for a total of S$1,208,340. No shares are held directly. Total interest rises from 898,740,035 shares (14.39%) to 899,181,035 shares (14.40%).",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-retail-production",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore, Zhao ZhiChao is deemed interested in the units held by Zhao YingYing (his daughter) as Zhao ZhiChao has authority (whether formal or informal, or express or implied) to dispose of, or to exercise control over the disposal of, those units.",
+    "deemed_interest_text": "Mr Kuok Khoon Hong is deemed to be interested in the Wilmar shares held by (a) Madam Yong Lee Lee (spouse), (b) HPRY Holdings Limited, HPR Investments Limited, Hong Lee Holdings (Pte) Ltd, Kuok Hock Swee & Sons Sdn Bhd, Longhlin Asia Limited, KHS (Hong Kong) Limited and Jaygar Holdings Limited, and (c) trusts controlled by him.",
     "relationship_text": null,
-    "remarks_text": "The percentage of unit holding held before and after the transaction are calculated based on the total number of 3,378,307,685 units in Lendlease Global Commercial REIT, and rounded to two (2) decimal places.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": "Zhao YingYing",
-    "company_name": "Lendlease Global Commercial REIT",
-    "transaction_reference": "528618346552190"
+    "remarks_text": "The percentages are computed based on 6,244,255,856 voting shares (excluding treasury shares) in Wilmar as at 8 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the acquisition of 441,000 shares by Hong Lee Holdings (Pte) Ltd",
+    "acting_party": "Hong Lee Holdings (Pte) Ltd",
+    "company_name": "Wilmar International Ltd",
+    "transaction_reference": "005593346643490"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/RGUJXTQH8PN10YXG/914623__eFORM3V2_2Dec2026_J.P.%20Morgan.pdf",
-    "timestamp": "2026-12-02",
-    "transaction_type": "sell",
-    "holder_name": "J. P. Morgan Chase & Co",
-    "transaction_value": 8878099,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SCL2QQKMVD4NS2B2/914665__CAREIT%20Form%203%20FINAL-CNS%2020261208.pdf",
+    "timestamp": "2026-12-04",
+    "transaction_type": "buy",
+    "holder_name": "Cohen & Steers, Inc",
+    "transaction_value": 51912,
     "share_percentage_transaction": {
-      "total": 0.00412,
-      "deemed": 0.00069,
-      "direct": 0.00343
+      "total": 4e-05,
+      "deemed": 4e-05,
+      "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 284326231,
-          "percentage": 0.05692
+          "amount": 86603410,
+          "percentage": 0.05003
         },
         "deemed": {
-          "amount": 28220392,
-          "percentage": 0.00565
+          "amount": 86603410,
+          "percentage": 0.05003
         },
         "direct": {
-          "amount": 256105839,
-          "percentage": 0.05127
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 304871261,
-          "percentage": 0.06104
+          "amount": 86553010,
+          "percentage": 0.04999
         },
         "deemed": {
-          "amount": 31651202,
-          "percentage": 0.00634
+          "amount": 86553010,
+          "percentage": 0.04999
         },
         "direct": {
-          "amount": 273220059,
-          "percentage": 0.0547
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.03,
+        "amount": 50400
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Cohen & Steers, Inc becomes substantial unitholder of Centurion Accommodation REIT with 5.00% stake",
+    "body": "Cohen & Steers, Inc's deemed interest in Centurion Accommodation REIT rose after Cohen & Steers Capital Management, Inc bought 50,400 units in a market transaction at S$1.03 per unit, for a total of S$51,912. No units are held directly. Total interest rises from 86,553,010 to 86,603,410 units, with the stake unchanged at 5.00%. With this, the holder becomes a substantial unitholder of Centurion Accommodation REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Cohen & Steers, Inc. has exceeded the 5% threshold interest or change in interest: by reason of its wholly owned subsidiary, Cohen & Steers Capital Management, Inc., having purchased 50,400 units in Centurion Accommodation REIT on December 4, 2026.  Neither Cohen & Steers, Inc. nor any of its affiliates is the registered holder of shares of Centurion Accommodation REIT.",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "Cohen & Steers Capital Management, Inc",
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "131612346652708"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S04GJVUBQMJHMKUR/914660__eForm3_4Dec2026_BlackRock.pdf",
+    "timestamp": "2026-12-04",
+    "transaction_type": "buy",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": 460009,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 249861074,
+          "percentage": 0.05
+        },
+        "deemed": {
+          "amount": 249861074,
+          "percentage": 0.05
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 249640974,
+          "percentage": 0.0499
+        },
+        "deemed": {
+          "amount": 249640974,
+          "percentage": 0.0499
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
         }
       }
     },
     "symbol": "A17U.SI",
     "price_per_share": [
       {
-        "price": 0.4321,
-        "amount": 20545030
+        "price": 2.09,
+        "amount": 220100
       }
     ],
     "holder_type": "institution",
-    "title": "J. P. Morgan Chase & Co sells S$8.9M of CapitaLand Ascendas REIT units",
-    "body": "J. P. Morgan Chase & Co sold 20,545,030 units of CapitaLand Ascendas REIT at S$0.4321 per unit, for a total of S$8,878,099. The direct interest moved from 273,220,059 to 256,105,839 units and the deemed interest from 31,651,202 to 28,220,392 units. Total interest falls from 304,871,261 units (6.10%) to 284,326,231 units (5.69%).",
+    "title": "BlackRock, Inc becomes substantial shareholder of CapitaLand Ascendas REIT with 5.00% stake",
+    "body": "BlackRock, Inc's deemed interest in CapitaLand Ascendas REIT rose after a party linked to the holder bought 220,100 shares in a market transaction at S$2.09 per share, for a total of S$460,009. No shares are held directly. Total interest rises from 249,640,974 shares (4.99%) to 249,861,074 shares (5.00%). With this, the holder becomes a substantial shareholder of CapitaLand Ascendas REIT.",
     "sector": "reit",
     "sub_sector": "reit-industrial",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "J.P. Morgan Chase & Co. is the ultimate holding company of J.P. Morgan and its affiliates.",
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Advisors, LLC 3.BlackRock Financial Management, Inc. 4.BlackRock Investment Management, LLC 5.BlackRock Investment Management (Australia) Limited 6.BlackRock (Luxembourg) S.A. 7.BlackRock (Netherlands) B.V. 8.BlackRock Fund Managers Ltd 9.BlackRock Life Limited 10.BlackRock Asset Management Canada Limited 11.BlackRock Asset Management Ireland Limited 12.BlackRock Asset Management North Asia Limited 13.BlackRock Asset Management Schweiz AG 14.BlackRock Advisors (UK) Limited 15.BlackRock Fund Advisors 16.BlackRock Investment Management (Taiwan) Limited 17.BlackRock International Limited 18.BlackRock Institutional Trust Company, N.A. 19.BlackRock Japan Co Ltd 20.BlackRock Investment Management (UK) Ltd 21.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
     "relationship_text": null,
     "remarks_text": null,
     "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": null,
-    "change_reason": "net sales via market transaction and Prime brokerage and Agency lending agreements",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
     "company_name": "CapitaLand Ascendas REIT",
-    "transaction_reference": "602019346553534"
+    "transaction_reference": "255414046656952"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/D7BZNQW41WHDSZNT/914603__Form%203%20-%20OCBC%20IX%20Biopharma%20Ltd.pdf",
-    "timestamp": "2026-12-02",
-    "transaction_type": "others",
-    "holder_name": "Oversea-Chinese Banking Corporation Limited",
-    "transaction_value": null,
-    "share_percentage_transaction": {
-      "total": 0.0017,
-      "deemed": 0.0017,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 55318700,
-          "percentage": 0.0488
-        },
-        "deemed": {
-          "amount": 55318700,
-          "percentage": 0.0488
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 55318700,
-          "percentage": 0.0505
-        },
-        "deemed": {
-          "amount": 55318700,
-          "percentage": 0.0505
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "42C.SI",
-    "price_per_share": [],
-    "holder_type": "institution",
-    "title": "Oversea-Chinese Banking Corporation Limited ceases to be substantial shareholder of iX Biopharma Ltd",
-    "body": "Oversea-Chinese Banking Corporation Limited's stake in iX Biopharma Ltd moved from 5.05% to 4.88% following a corporate action by the company. The filing attributes the change to the listed issuer's completion of a share placement and allotment of Performance Share Plan shares. The number of shares held is unchanged at 55,318,700. With this, the holder ceases to be a substantial shareholder of iX Biopharma Ltd.",
-    "sector": "healthcare",
-    "sub_sector": "pharmaceuticals-research",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "BOS Trustee Limited (\"BOSTL\") has deemed interest in 2,100,000 ordinary shares (0.19%) of iX Biopharma Ltd. (\"IX BIOPHARMA\") by virtue that Adeli Holdings Limited is the registered shareholder of IX BIOPHARMA and is wholly-owned by BOSTL as trustee of the 2011 trust. BOSTL is a wholly owned subsidiary of Bank of Singapore Limited and Bank of Singapore Limited in turn is a wholly owned subsidiary of Oversea-Chinese Banking Corporation Limited. Lion Global Investors Limited (\"LGI\") has deemed interest in 53,218,700 (4.69%) ordinary shares of iX Biopharma Ltd. (\"IX BIOPHARMA\") by virtue of the following: 1. Private Mandate Portfolio managed by LGI. 2. Unit Trust Fund managed by LGI. LGI is a wholly owned subsidiary of Great Eastern Holdings Limited and Orient Holdings Pte Ltd. Orient Holdings Pte Ltd in turn is a wholly owned subsidiary of Oversea-Chinese Banking Corporation Limited. Great Eastern Holdings Limited in turn is a subsidiary of Oversea-Chinese Banking Corporation Limited.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of interest disclosure before the transaction are calculated based on 1,095,998,253 (as at 1 December 2026) issued ordinary shares (excluding treasury shares) in the capital of iX Biopharma Ltd. The percentage of interest disclosure after the transaction are calculated based on 1,134,422,586 (as at 2 December 2026) issued ordinary shares (excluding treasury shares) in the capital of iX Biopharma Ltd due to new ordinary shares alloted and issued pursuant to the share placement and allotment of iX Performance Share Plan shares completed on 2 December 2026.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "ceasing",
-    "circumstance_key": "Corporate action by Listed Issuer",
-    "change_reason": "the listed issuer's completion of a share placement and allotment of Performance Share Plan shares",
-    "acting_party": null,
-    "company_name": "iX Biopharma Ltd",
-    "transaction_reference": "110818346553905"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/X1G4OQD7SDFPCZ3Z/914600__eFORM3V2-Pang%20Yoke%20Chun-20261207.pdf",
-    "timestamp": "2026-12-04",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0OJYWSY4YZRCND43/914656__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-12-07",
     "transaction_type": "buy",
-    "holder_name": "Pang Yoke Chun",
-    "transaction_value": 79685,
+    "holder_name": "Ong Ling Ling",
+    "transaction_value": 32004,
     "share_percentage_transaction": {
-      "total": 0.00036,
-      "deemed": 0.00036,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 85236585,
-          "percentage": 0.18519
-        },
-        "deemed": {
-          "amount": 79123496,
-          "percentage": 0.17191
-        },
-        "direct": {
-          "amount": 6113089,
-          "percentage": 0.01328
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 85072285,
-          "percentage": 0.18483
-        },
-        "deemed": {
-          "amount": 78959196,
-          "percentage": 0.17155
-        },
-        "direct": {
-          "amount": 6113089,
-          "percentage": 0.01328
-        }
-      }
-    },
-    "symbol": "500.SI",
-    "price_per_share": [
-      {
-        "price": 0.485,
-        "amount": 164300
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rises after S$79,685 share purchase",
-    "body": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rose after Lim Boon Hock Bernard bought 164,300 shares in a market transaction at S$0.485 per share, for a total of S$79,685. The direct holding is unchanged at 6,113,089 shares. Total interest rises from 85,072,285 shares (18.48%) to 85,236,585 shares (18.52%).",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Mdm. Pang Yoke Chun is deemed to have an interest in 79,123,496 shares held by her husband, Mr. Lim Boon Hock Bernard.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 7 December 2026. Substantial Shareholder finds reporting every change in interest convenient and less prone to omissions.  This voluntary disclosure has been made even though the change in interest in shares did not cross a percentage level.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": "Lim Boon Hock Bernard",
-    "company_name": "Tai Sin Electric Ltd",
-    "transaction_reference": "719512346652480"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/M556HMB6NCDUSU25/914598__eFORM1V2-Bernard%20Lim-20261207.pdf",
-    "timestamp": "2026-12-04",
-    "transaction_type": "buy",
-    "holder_name": "Lim Boon Hock Bernard",
-    "transaction_value": 79685,
-    "share_percentage_transaction": {
-      "total": 0.00036,
+      "total": 0.00011,
       "deemed": 0.0,
-      "direct": 0.00036
+      "direct": 0.00011
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 85236585,
-          "percentage": 0.18519
+          "amount": 240262898,
+          "percentage": 0.29016
         },
         "deemed": {
-          "amount": 6113089,
-          "percentage": 0.01328
+          "amount": 237288838,
+          "percentage": 0.28657
         },
         "direct": {
-          "amount": 79123496,
-          "percentage": 0.17191
+          "amount": 2974060,
+          "percentage": 0.00359
         }
       },
       "before": {
         "total": {
-          "amount": 85072285,
-          "percentage": 0.18483
+          "amount": 240173998,
+          "percentage": 0.29005
         },
         "deemed": {
-          "amount": 6113089,
-          "percentage": 0.01328
+          "amount": 237288838,
+          "percentage": 0.28657
         },
         "direct": {
-          "amount": 78959196,
-          "percentage": 0.17155
+          "amount": 2885160,
+          "percentage": 0.00348
         }
       }
     },
-    "symbol": "500.SI",
+    "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 0.485,
-        "amount": 164300
+        "price": 0.36,
+        "amount": 88900
       }
     ],
     "holder_type": "insider",
-    "title": "Lim Boon Hock Bernard buys S$79,685 of Tai Sin Electric Ltd shares",
-    "body": "Lim Boon Hock Bernard bought 164,300 shares of Tai Sin Electric Ltd in a market transaction at S$0.485 per share, for a total of S$79,685. Total interest rises from 85,072,285 shares (18.48%) to 85,236,585 shares (18.52%).",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
+    "title": "Ong Ling Ling buys S$32,004 of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 88,900 shares of Metro Holdings Ltd in a market transaction at S$0.36 per share, for a total of S$32,004. Total interest rises from 240,173,998 shares (29.00%) to 240,262,898 shares (29.02%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "retail",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Mr. Lim Boon Hock Bernard is deemed to have an interest in 6,113,089 shares held by his wife, Mdm. Pang Yoke Chun.",
+    "deemed_interest_text": null,
     "relationship_text": null,
-    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 7 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "Tai Sin Electric Ltd",
-    "transaction_reference": "032592346642237"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4UR0VOV4MU4GXFPV/914592__Form%203%20-%20Eddy.pdf",
-    "timestamp": "2026-12-02",
-    "transaction_type": "others",
-    "holder_name": "Eddy Lee Yip Hang",
-    "transaction_value": null,
-    "share_percentage_transaction": {
-      "total": 0.0077,
-      "deemed": 0.0007,
-      "direct": 0.007
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 249427556,
-          "percentage": 0.2198
-        },
-        "deemed": {
-          "amount": 21848722,
-          "percentage": 0.0192
-        },
-        "direct": {
-          "amount": 227578834,
-          "percentage": 0.2006
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 249427556,
-          "percentage": 0.2275
-        },
-        "deemed": {
-          "amount": 21848722,
-          "percentage": 0.0199
-        },
-        "direct": {
-          "amount": 227578834,
-          "percentage": 0.2076
-        }
-      }
-    },
-    "symbol": "42C.SI",
-    "price_per_share": [],
-    "holder_type": "insider",
-    "title": "Eddy Lee Yip Hang's stake in iX Biopharma Ltd falls to 21.98% from 22.75% after corporate action",
-    "body": "Eddy Lee Yip Hang's stake in iX Biopharma Ltd moved from 22.75% to 21.98% following a corporate action by the company. The filing attributes the change to the Company's allotment and issuance of new shares in a placement and under the iX Performance Share Plan. The number of shares held is unchanged at 249,427,556.",
-    "sector": "healthcare",
-    "sub_sector": "pharmaceuticals-research",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Mr Eddy Lee Yip Hang is deemed interested in the 21,848,722 shares of the Company held by his wife, Ms Tang Choy Leng Jane by virtue of Section 164 of the Companies Act 1967.",
-    "relationship_text": null,
-    "remarks_text": "(1)   The percentage before the change is calculated based on the total number of issued share capital of 1,095,998,253 shares. (2)   The percentage after the change is calculated based on the enlarged total number of issued share capital of 1,134,422,586 shares (after taking into account the allotment and issuance of 38,291,000 and 133,333 new shares in the Company).",
+    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
     "filing_type": "form_3_part_ii",
     "notification_type": "change_in_level",
-    "circumstance_key": "Corporate action by Listed Issuer",
-    "change_reason": "the Company's allotment and issuance of new shares in a placement and under the iX Performance Share Plan",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
-    "company_name": "iX Biopharma Ltd",
-    "transaction_reference": "833315346553777"
+    "company_name": "Metro Holdings Ltd",
+    "transaction_reference": "484312346653891"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/OOUCDL6HX4VRTZJN/914574__20261207%20GLL_AI-REIT%20MAS%20Form%201_FINAL.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/MKV8K88N654IO1KQ/914636__Form%203%20-%20Ong%20Ling%20Ling.pdf",
     "timestamp": "2026-12-04",
     "transaction_type": "buy",
-    "holder_name": "Goo Li Ling",
-    "transaction_value": 2992,
+    "holder_name": "Ong Ling Ling",
+    "transaction_value": 144927,
     "share_percentage_transaction": {
-      "total": 1e-05,
-      "deemed": 1e-05,
-      "direct": 0.0
+      "total": 0.00048,
+      "deemed": 0.0,
+      "direct": 0.00048
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 6300,
-          "percentage": 1e-05
+          "amount": 240173998,
+          "percentage": 0.29005
         },
         "deemed": {
-          "amount": 6300,
-          "percentage": 1e-05
+          "amount": 237288838,
+          "percentage": 0.28657
         },
         "direct": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 2885160,
+          "percentage": 0.00348
         }
       },
       "before": {
         "total": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 239771198,
+          "percentage": 0.28957
         },
         "deemed": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 237288838,
+          "percentage": 0.28657
         },
         "direct": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 2482360,
+          "percentage": 0.003
         }
       }
     },
-    "symbol": "M1GU.SI",
+    "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 0.475,
-        "amount": 6300
+        "price": 0.3598,
+        "amount": 402800
       }
     ],
     "holder_type": "insider",
-    "title": "Goo Li Ling's deemed interest in Alpha Integrated REIT rises after S$2,992 unit purchase",
-    "body": "Goo Li Ling's deemed interest in Alpha Integrated REIT rose after the holder's spouse bought 6,300 units in a market transaction at S$0.475 per unit, for a total of S$2,992. No units are held directly. Total interest rises from 0 units (0.00%) to 6,300 units (less than 0.01%).",
-    "sector": "reit",
-    "sub_sector": "reit-industrial",
+    "title": "Ong Ling Ling buys S$145K of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 402,800 shares of Metro Holdings Ltd in a market transaction at S$0.3598 per share, for a total of S$144,927. Total interest rises from 239,771,198 shares (28.96%) to 240,173,998 shares (29.00%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "retail",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Purchase is made by spouse.",
+    "deemed_interest_text": null,
     "relationship_text": null,
-    "remarks_text": null,
-    "filing_type": "form_1",
-    "notification_type": null,
+    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
-    "acting_party": "the holder's spouse",
-    "company_name": "Alpha Integrated REIT",
-    "transaction_reference": "714791346641278"
+    "acting_party": null,
+    "company_name": "Metro Holdings Ltd",
+    "transaction_reference": "931419346553693"
   }
 ]
