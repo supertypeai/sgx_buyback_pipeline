@@ -1,27 +1,10 @@
 [
   {
-    "symbol": "TATD",
-    "reference": "SG261126DVCAT4CU",
-    "recording_date": "2026-12-09",
-    "ex_date": "2026-12-08",
-    "dividend_amount": 0.027611902889999998,
-    "payment_date": "2027-02-10",
-    "payment_type": "Tax Not Applicable",
-    "dividend_type": "Final",
-    "event_narrative": {
-      "narrative": null,
-      "information_conditions": null
-    },
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/V83L2G9J7SCPLY5U/e673f16a6556da7a3af60716c5a3fcf72b9699ba4906ae7820c2a7f7ef9da3ba",
-    "timestamp": "2026-11-26 18:29:41",
-    "updated_on": "2026-12-08 06:02:48"
-  },
-  {
     "symbol": "NPW",
     "reference": "SG261126DVCA2DEA",
     "recording_date": "2026-12-14",
     "ex_date": "2026-12-11",
-    "dividend_amount": 0.01551,
+    "dividend_amount": 0.015539999999999998,
     "payment_date": "2026-12-28",
     "payment_type": "Tax Exempted (1-tier)",
     "dividend_type": "Interim",
@@ -31,7 +14,7 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/YLOZ73VH8N99036I/1bb282e4dacd3e46630641407a39e3bdcb578e74d80f107ceefea4e155972757",
     "timestamp": "2026-11-26 17:38:26",
-    "updated_on": "2026-12-08 06:02:52"
+    "updated_on": "2026-12-09 03:35:35"
   },
   {
     "symbol": "G20",
@@ -48,7 +31,7 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/E7AXL5SV70KTJ3R5/de5b5cf15d023bba47d1f405a094ad175595ebd918763f00f7bab24024d8fe6e",
     "timestamp": "2026-11-26 17:31:03",
-    "updated_on": "2026-12-08 06:02:58"
+    "updated_on": "2026-12-09 03:35:40"
   },
   {
     "symbol": "P8Z",
@@ -65,7 +48,24 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/9K4DMGTRVK5F8Z98/7c534d94b8067210977023ed10e15019e07f0fd30d89244e83cce0f74a3a5f9d",
     "timestamp": "2026-11-13 10:39:28",
-    "updated_on": "2026-12-08 06:03:30"
+    "updated_on": "2026-12-09 03:36:12"
+  },
+  {
+    "symbol": "P8Z",
+    "reference": "SG261113DVCAVUR0",
+    "recording_date": "2026-12-24",
+    "ex_date": "2026-12-23",
+    "dividend_amount": 0.0255,
+    "payment_date": "2027-01-07",
+    "payment_type": "Tax Exempted (1-tier)",
+    "dividend_type": "Interim",
+    "event_narrative": {
+      "narrative": null,
+      "information_conditions": null
+    },
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SOS2YOC7TK2AHO47/daf401488be5205c4382a9ddabbc4b311b527eb6aae83aea6e9801a616a79aa4",
+    "timestamp": "2026-11-13 07:49:25",
+    "updated_on": "2026-12-09 03:36:16"
   },
   {
     "symbol": "OTX",
@@ -82,6 +82,6 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/84T5VSC16AJGBNUW/34c1117d420374a51e682a1191e4b2964bfa2500d50e6afc571f4872217088a0",
     "timestamp": "2026-11-12 17:39:32",
-    "updated_on": "2026-12-08 06:03:45"
+    "updated_on": "2026-12-09 03:36:31"
   }
 ]
