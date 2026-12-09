@@ -1,215 +1,97 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/6APROYGLZCF2S72Q/914673__FORM1_KKH_08.12.2026_final.pdf",
-    "timestamp": "2026-12-08",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/ZTSCPJVAMO303VP9/914777__eFORM1V2%20-%20SLC%20-%20For%20release%20on%209%20Dec%202026.pdf",
+    "timestamp": "2026-12-07",
     "transaction_type": "buy",
-    "holder_name": "Kuok Khoon Hong",
-    "transaction_value": 1208340,
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 227222,
     "share_percentage_transaction": {
-      "total": 0.0001,
-      "deemed": 0.0001,
-      "direct": 0.0
+      "total": 0.00031,
+      "deemed": 0.0,
+      "direct": 0.00031
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 899181035,
-          "percentage": 0.144
+          "amount": 708240342,
+          "percentage": 0.47524
         },
         "deemed": {
-          "amount": 899181035,
-          "percentage": 0.144
+          "amount": 53832753,
+          "percentage": 0.03612
         },
         "direct": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 654407589,
+          "percentage": 0.43912
         }
       },
       "before": {
         "total": {
-          "amount": 898740035,
-          "percentage": 0.1439
+          "amount": 707771842,
+          "percentage": 0.47493
         },
         "deemed": {
-          "amount": 898740035,
-          "percentage": 0.1439
+          "amount": 53832753,
+          "percentage": 0.03612
         },
         "direct": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 653939089,
+          "percentage": 0.43881
         }
       }
     },
-    "symbol": "F34.SI",
+    "symbol": "H07.SI",
     "price_per_share": [
       {
-        "price": 2.74,
-        "amount": 441000
+        "price": 0.485,
+        "amount": 468500
       }
     ],
     "holder_type": "insider",
-    "title": "Kuok Khoon Hong's deemed interest in Wilmar International Ltd rises after S$1.2M share purchase",
-    "body": "Kuok Khoon Hong's deemed interest in Wilmar International Ltd rose after Hong Lee Holdings (Pte) Ltd bought 441,000 shares at S$2.74 per share, for a total of S$1,208,340. No shares are held directly. Total interest rises from 898,740,035 shares (14.39%) to 899,181,035 shares (14.40%).",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-beverage-retail-production",
+    "title": "Ow Chio Kiat buys S$227K of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 468,500 shares of Stamford Land Corp Ltd in a market transaction at S$0.485 per share, for a total of S$227,222. Total interest rises from 707,771,842 shares (47.49%) to 708,240,342 shares (47.52%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Mr Kuok Khoon Hong is deemed to be interested in the Wilmar shares held by (a) Madam Yong Lee Lee (spouse), (b) HPRY Holdings Limited, HPR Investments Limited, Hong Lee Holdings (Pte) Ltd, Kuok Hock Swee & Sons Sdn Bhd, Longhlin Asia Limited, KHS (Hong Kong) Limited and Jaygar Holdings Limited, and (c) trusts controlled by him.",
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
     "relationship_text": null,
-    "remarks_text": "The percentages are computed based on 6,244,255,856 voting shares (excluding treasury shares) in Wilmar as at 8 December 2026.",
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
     "filing_type": "form_1",
     "notification_type": null,
-    "circumstance_key": null,
-    "change_reason": "the acquisition of 441,000 shares by Hong Lee Holdings (Pte) Ltd",
-    "acting_party": "Hong Lee Holdings (Pte) Ltd",
-    "company_name": "Wilmar International Ltd",
-    "transaction_reference": "005593346643490"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SCL2QQKMVD4NS2B2/914665__CAREIT%20Form%203%20FINAL-CNS%2020261208.pdf",
-    "timestamp": "2026-12-04",
-    "transaction_type": "buy",
-    "holder_name": "Cohen & Steers, Inc",
-    "transaction_value": 51912,
-    "share_percentage_transaction": {
-      "total": 4e-05,
-      "deemed": 4e-05,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 86603410,
-          "percentage": 0.05003
-        },
-        "deemed": {
-          "amount": 86603410,
-          "percentage": 0.05003
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 86553010,
-          "percentage": 0.04999
-        },
-        "deemed": {
-          "amount": 86553010,
-          "percentage": 0.04999
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "8C8U.SI",
-    "price_per_share": [
-      {
-        "price": 1.03,
-        "amount": 50400
-      }
-    ],
-    "holder_type": "institution",
-    "title": "Cohen & Steers, Inc becomes substantial unitholder of Centurion Accommodation REIT with 5.00% stake",
-    "body": "Cohen & Steers, Inc's deemed interest in Centurion Accommodation REIT rose after Cohen & Steers Capital Management, Inc bought 50,400 units in a market transaction at S$1.03 per unit, for a total of S$51,912. No units are held directly. Total interest rises from 86,553,010 to 86,603,410 units, with the stake unchanged at 5.00%. With this, the holder becomes a substantial unitholder of Centurion Accommodation REIT.",
-    "sector": "reit",
-    "sub_sector": "reit-hospitality",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Cohen & Steers, Inc. has exceeded the 5% threshold interest or change in interest: by reason of its wholly owned subsidiary, Cohen & Steers Capital Management, Inc., having purchased 50,400 units in Centurion Accommodation REIT on December 4, 2026.  Neither Cohen & Steers, Inc. nor any of its affiliates is the registered holder of shares of Centurion Accommodation REIT.",
-    "relationship_text": null,
-    "remarks_text": null,
-    "filing_type": "form_3_part_ii",
-    "notification_type": "becoming",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": "Cohen & Steers Capital Management, Inc",
-    "company_name": "Centurion Accommodation REIT",
-    "transaction_reference": "131612346652708"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S04GJVUBQMJHMKUR/914660__eForm3_4Dec2026_BlackRock.pdf",
-    "timestamp": "2026-12-04",
-    "transaction_type": "buy",
-    "holder_name": "BlackRock, Inc",
-    "transaction_value": 460009,
-    "share_percentage_transaction": {
-      "total": 0.0001,
-      "deemed": 0.0001,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 249861074,
-          "percentage": 0.05
-        },
-        "deemed": {
-          "amount": 249861074,
-          "percentage": 0.05
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 249640974,
-          "percentage": 0.0499
-        },
-        "deemed": {
-          "amount": 249640974,
-          "percentage": 0.0499
-        },
-        "direct": {
-          "amount": 0,
-          "percentage": 0.0
-        }
-      }
-    },
-    "symbol": "A17U.SI",
-    "price_per_share": [
-      {
-        "price": 2.09,
-        "amount": 220100
-      }
-    ],
-    "holder_type": "institution",
-    "title": "BlackRock, Inc becomes substantial shareholder of CapitaLand Ascendas REIT with 5.00% stake",
-    "body": "BlackRock, Inc's deemed interest in CapitaLand Ascendas REIT rose after a party linked to the holder bought 220,100 shares in a market transaction at S$2.09 per share, for a total of S$460,009. No shares are held directly. Total interest rises from 249,640,974 shares (4.99%) to 249,861,074 shares (5.00%). With this, the holder becomes a substantial shareholder of CapitaLand Ascendas REIT.",
-    "sector": "reit",
-    "sub_sector": "reit-industrial",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Advisors, LLC 3.BlackRock Financial Management, Inc. 4.BlackRock Investment Management, LLC 5.BlackRock Investment Management (Australia) Limited 6.BlackRock (Luxembourg) S.A. 7.BlackRock (Netherlands) B.V. 8.BlackRock Fund Managers Ltd 9.BlackRock Life Limited 10.BlackRock Asset Management Canada Limited 11.BlackRock Asset Management Ireland Limited 12.BlackRock Asset Management North Asia Limited 13.BlackRock Asset Management Schweiz AG 14.BlackRock Advisors (UK) Limited 15.BlackRock Fund Advisors 16.BlackRock Investment Management (Taiwan) Limited 17.BlackRock International Limited 18.BlackRock Institutional Trust Company, N.A. 19.BlackRock Japan Co Ltd 20.BlackRock Investment Management (UK) Ltd 21.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
-    "relationship_text": null,
-    "remarks_text": null,
-    "filing_type": "form_3_part_ii",
-    "notification_type": "becoming",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
-    "company_name": "CapitaLand Ascendas REIT",
-    "transaction_reference": "255414046656952"
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "487093346641910"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0OJYWSY4YZRCND43/914656__Form%203%20-%20Ong%20Ling%20Ling.pdf",
-    "timestamp": "2026-12-07",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/TOKS38UHSX0R8WPR/914747__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-12-08",
     "transaction_type": "buy",
     "holder_name": "Ong Ling Ling",
-    "transaction_value": 32004,
+    "transaction_value": 299949,
     "share_percentage_transaction": {
-      "total": 0.00011,
+      "total": 0.00099,
       "deemed": 0.0,
-      "direct": 0.00011
+      "direct": 0.00099
     },
     "interest_breakdown": {
       "after": {
+        "total": {
+          "amount": 241080198,
+          "percentage": 0.29115
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 3791360,
+          "percentage": 0.00458
+        }
+      },
+      "before": {
         "total": {
           "amount": 240262898,
           "percentage": 0.29016
@@ -222,32 +104,18 @@
           "amount": 2974060,
           "percentage": 0.00359
         }
-      },
-      "before": {
-        "total": {
-          "amount": 240173998,
-          "percentage": 0.29005
-        },
-        "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
-        },
-        "direct": {
-          "amount": 2885160,
-          "percentage": 0.00348
-        }
       }
     },
     "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 0.36,
-        "amount": 88900
+        "price": 0.367,
+        "amount": 817300
       }
     ],
     "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$32,004 of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 88,900 shares of Metro Holdings Ltd in a market transaction at S$0.36 per share, for a total of S$32,004. Total interest rises from 240,173,998 shares (29.00%) to 240,262,898 shares (29.02%).",
+    "title": "Ong Ling Ling buys S$300K of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 817,300 shares of Metro Holdings Ltd in a market transaction at S$0.367 per share, for a total of S$299,949. Total interest rises from 240,262,898 shares (29.02%) to 241,080,198 shares (29.12%).",
     "sector": "consumer-cyclicals",
     "sub_sector": "retail",
     "tags": [],
@@ -261,72 +129,72 @@
     "change_reason": null,
     "acting_party": null,
     "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "484312346653891"
+    "transaction_reference": "938313346653669"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/MKV8K88N654IO1KQ/914636__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JUGVYPKO3QUBK7QV/914742__eFORM3V2_4Dec2026_J.P.%20Morgan.pdf",
     "timestamp": "2026-12-04",
-    "transaction_type": "buy",
-    "holder_name": "Ong Ling Ling",
-    "transaction_value": 144927,
+    "transaction_type": "sell",
+    "holder_name": "J. P. Morgan Chase & Co",
+    "transaction_value": 2753981,
     "share_percentage_transaction": {
-      "total": 0.00048,
+      "total": 0.0153,
       "deemed": 0.0,
-      "direct": 0.00048
+      "direct": 0.0153
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 240173998,
-          "percentage": 0.29005
+          "amount": 199906142,
+          "percentage": 0.04
         },
         "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
+          "amount": 27951343,
+          "percentage": 0.0056
         },
         "direct": {
-          "amount": 2885160,
-          "percentage": 0.00348
+          "amount": 171954799,
+          "percentage": 0.0344
         }
       },
       "before": {
         "total": {
-          "amount": 239771198,
-          "percentage": 0.28957
+          "amount": 276089524,
+          "percentage": 0.0553
         },
         "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
+          "amount": 27941239,
+          "percentage": 0.0056
         },
         "direct": {
-          "amount": 2482360,
-          "percentage": 0.003
+          "amount": 248148285,
+          "percentage": 0.0497
         }
       }
     },
-    "symbol": "M01.SI",
+    "symbol": "A17U.SI",
     "price_per_share": [
       {
-        "price": 0.3598,
-        "amount": 402800
+        "price": 0.0361,
+        "amount": 76183381
       }
     ],
-    "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$145K of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 402,800 shares of Metro Holdings Ltd in a market transaction at S$0.3598 per share, for a total of S$144,927. Total interest rises from 239,771,198 shares (28.96%) to 240,173,998 shares (29.00%).",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "retail",
+    "holder_type": "institution",
+    "title": "J. P. Morgan Chase & Co ceases to be substantial unitholder of CapitaLand Ascendas REIT",
+    "body": "J. P. Morgan Chase & Co sold 76,183,381 units of CapitaLand Ascendas REIT at S$0.0361 per unit, for a total of S$2,753,981. The direct interest moved from 248,148,285 to 171,954,799 units and the deemed interest from 27,941,239 to 27,951,343 units. Total interest falls from 276,089,524 units (5.53%) to 199,906,142 units (4.00%). With this, the holder ceases to be a substantial unitholder of CapitaLand Ascendas REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": null,
+    "deemed_interest_text": "J.P. Morgan Chase & Co. is the ultimate holding company of J.P. Morgan and its affiliates.",
     "relationship_text": null,
-    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
+    "remarks_text": null,
     "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
+    "notification_type": "ceasing",
+    "circumstance_key": null,
+    "change_reason": "net sales via market transaction and prime brokerage, security borrow and agency lending agreements",
     "acting_party": null,
-    "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "931419346553693"
+    "company_name": "CapitaLand Ascendas REIT",
+    "transaction_reference": "119812346655527"
   }
 ]
