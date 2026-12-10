@@ -16,6 +16,38 @@
     "ref_id": "SG261208MEETOJ95"
   },
   {
+    "symbol": "JFQ",
+    "recording_date": "2026-12-10",
+    "agm_date": "2026-12-10",
+    "meeting_type": "EGM",
+    "agm_time": "13:00:00",
+    "agm_place": "Galangal Room, Level 4, Village Hotel Katong, 25 Marine Parade Road, Singapore 449536",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/1P3HPRVVEZKPNMYD/06cc8d69d49b2ee61c9dbb42807d39c638e5b318fbe8b16c3e3aee8fde63f25b",
+    "ref_id": "SG261210XMET9YRD"
+  },
+  {
+    "symbol": "5LY",
+    "recording_date": "2026-11-25",
+    "agm_date": "2026-12-10",
+    "meeting_type": "EGM",
+    "agm_time": "15:00:00",
+    "agm_place": "1 Tai Seng Avenue Blk F #02-26/28 Tai Seng Exchange Singapore 536464",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/RODRW4U2TRKY4B9N/9b0c1bfc4d02ae2937fa01946b0fe4afc613a316274e6eb942a526d5a742aeaa",
+    "ref_id": "SG261125XMET2U06"
+  },
+  {
     "symbol": "BTOU",
     "recording_date": "2026-11-23",
     "agm_date": "2026-12-15",
@@ -78,21 +110,5 @@
     "qa": null,
     "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/8J0M1HJGHNKNLJ4M/042c9a77d3d1fab15fe7a8e24084afda2d95a41fbf76e50345f0b30f33fc416b",
     "ref_id": "SG261119XMETM9PM"
-  },
-  {
-    "symbol": "BLR",
-    "recording_date": "2026-11-20",
-    "agm_date": "2026-12-07",
-    "meeting_type": "EGM",
-    "agm_time": "10:00:00",
-    "agm_place": "60 Cecil Street, #04-03 ISCA House, Singapore 049709",
-    "agm_place_desc": "Onsite",
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/HJ7XQVPTG3WZYOPC/dc045e67d439380dd9001743a9ce5c53b8b346ede30d419211e2565f99807fb1",
-    "ref_id": "SG261120XMET2SAF"
   }
 ]
