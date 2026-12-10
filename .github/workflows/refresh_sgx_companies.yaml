@@ -3,7 +3,7 @@ name: Refresh SGX Companies
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 21 1 * *' # At 21:00 on the 1st day of every month (UTC)
+    - cron: '30 17 * * *' # Daily 17:30 UTC, before the first daily scraper reads the cache
 
 jobs:
   scrape:
