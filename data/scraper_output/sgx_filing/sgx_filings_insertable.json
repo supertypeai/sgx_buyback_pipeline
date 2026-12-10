@@ -1,83 +1,97 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/ZTSCPJVAMO303VP9/914777__eFORM1V2%20-%20SLC%20-%20For%20release%20on%209%20Dec%202026.pdf",
-    "timestamp": "2026-12-07",
-    "transaction_type": "buy",
-    "holder_name": "Ow Chio Kiat",
-    "transaction_value": 227222,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/RZF83CJ14G4O9IZY/914874__eForm3_8Dec2026_BlackRock.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "others",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.00031,
-      "deemed": 0.0,
-      "direct": 0.00031
+      "total": 0.0003,
+      "deemed": 0.0003,
+      "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 708240342,
-          "percentage": 0.47524
+          "amount": 249738274,
+          "percentage": 0.0499
         },
         "deemed": {
-          "amount": 53832753,
-          "percentage": 0.03612
+          "amount": 249738274,
+          "percentage": 0.0499
         },
         "direct": {
-          "amount": 654407589,
-          "percentage": 0.43912
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 707771842,
-          "percentage": 0.47493
+          "amount": 251224274,
+          "percentage": 0.0502
         },
         "deemed": {
-          "amount": 53832753,
-          "percentage": 0.03612
+          "amount": 251224274,
+          "percentage": 0.0502
         },
         "direct": {
-          "amount": 653939089,
-          "percentage": 0.43881
+          "amount": 0,
+          "percentage": 0.0
         }
       }
     },
-    "symbol": "H07.SI",
+    "symbol": "A17U.SI",
     "price_per_share": [
       {
-        "price": 0.485,
-        "amount": 468500
+        "price": null,
+        "amount": 1486000
       }
     ],
-    "holder_type": "insider",
-    "title": "Ow Chio Kiat buys S$227K of Stamford Land Corp Ltd shares",
-    "body": "Ow Chio Kiat bought 468,500 shares of Stamford Land Corp Ltd in a market transaction at S$0.485 per share, for a total of S$227,222. Total interest rises from 707,771,842 shares (47.49%) to 708,240,342 shares (47.52%).",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "hotels-resorts-leisure",
+    "holder_type": "institution",
+    "title": "BlackRock, Inc ceases to be substantial shareholder of CapitaLand Ascendas REIT",
+    "body": "BlackRock, Inc reported a change in deemed interest in CapitaLand Ascendas REIT. The filing attributes the change to a transfer out of assets. The transaction involved 1,486,000 shares. No shares are held directly. Total interest falls from 251,224,274 shares (5.02%) to 249,738,274 shares (4.99%). With this, the holder ceases to be a substantial shareholder of CapitaLand Ascendas REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Advisors, LLC 3.BlackRock Financial Management, Inc. 4.BlackRock Investment Management, LLC 5.BlackRock Investment Management (Australia) Limited 6.BlackRock (Luxembourg) S.A. 7.BlackRock (Netherlands) B.V. 8.BlackRock Fund Managers Ltd 9.BlackRock Life Limited 10.BlackRock Asset Management Canada Limited 11.BlackRock Asset Management Ireland Limited 12.BlackRock Asset Management North Asia Limited 13.BlackRock Asset Management Schweiz AG 14.BlackRock Advisors (UK) Limited 15.BlackRock Fund Advisors 16.BlackRock Investment Management (Taiwan) Limited 17.BlackRock International Limited 18.BlackRock Institutional Trust Company, N.A. 19.BlackRock Japan Co Ltd 20.BlackRock Investment Management (UK) Ltd 21.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
     "relationship_text": null,
-    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "ceasing",
+    "circumstance_key": null,
+    "change_reason": "a transfer out of assets",
     "acting_party": null,
-    "company_name": "Stamford Land Corp Ltd",
-    "transaction_reference": "487093346641910"
+    "company_name": "CapitaLand Ascendas REIT",
+    "transaction_reference": "255414046656952"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/TOKS38UHSX0R8WPR/914747__Form%203%20-%20Ong%20Ling%20Ling.pdf",
-    "timestamp": "2026-12-08",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S5RXYH8PD5WQXNHK/914848__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-12-09",
     "transaction_type": "buy",
     "holder_name": "Ong Ling Ling",
-    "transaction_value": 299949,
+    "transaction_value": 58941,
     "share_percentage_transaction": {
-      "total": 0.00099,
+      "total": 0.00019,
       "deemed": 0.0,
-      "direct": 0.00099
+      "direct": 0.00019
     },
     "interest_breakdown": {
       "after": {
+        "total": {
+          "amount": 241239498,
+          "percentage": 0.29134
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 3950660,
+          "percentage": 0.00477
+        }
+      },
+      "before": {
         "total": {
           "amount": 241080198,
           "percentage": 0.29115
@@ -90,32 +104,18 @@
           "amount": 3791360,
           "percentage": 0.00458
         }
-      },
-      "before": {
-        "total": {
-          "amount": 240262898,
-          "percentage": 0.29016
-        },
-        "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
-        },
-        "direct": {
-          "amount": 2974060,
-          "percentage": 0.00359
-        }
       }
     },
     "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 0.367,
-        "amount": 817300
+        "price": 0.37,
+        "amount": 159300
       }
     ],
     "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$300K of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 817,300 shares of Metro Holdings Ltd in a market transaction at S$0.367 per share, for a total of S$299,949. Total interest rises from 240,262,898 shares (29.02%) to 241,080,198 shares (29.12%).",
+    "title": "Ong Ling Ling buys S$58,941 of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 159,300 shares of Metro Holdings Ltd in a market transaction at S$0.37 per share, for a total of S$58,941. Total interest rises from 241,080,198 shares (29.12%) to 241,239,498 shares (29.13%).",
     "sector": "consumer-cyclicals",
     "sub_sector": "retail",
     "tags": [],
@@ -129,72 +129,274 @@
     "change_reason": null,
     "acting_party": null,
     "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "938313346653669"
+    "transaction_reference": "472314346653683"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JUGVYPKO3QUBK7QV/914742__eFORM3V2_4Dec2026_J.P.%20Morgan.pdf",
-    "timestamp": "2026-12-04",
-    "transaction_type": "sell",
-    "holder_name": "J. P. Morgan Chase & Co",
-    "transaction_value": 2753981,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/LCMRXTMJAJCBNR90/914846__F1-KES%202026%201210.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "buy",
+    "holder_name": "Kwek Eik Sheng",
+    "transaction_value": 80535,
     "share_percentage_transaction": {
-      "total": 0.0153,
+      "total": 0.0,
       "deemed": 0.0,
-      "direct": 0.0153
+      "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 199906142,
-          "percentage": 0.04
+          "amount": 820888,
+          "percentage": 0.00054
         },
         "deemed": {
-          "amount": 27951343,
-          "percentage": 0.0056
+          "amount": 0,
+          "percentage": 0.0
         },
         "direct": {
-          "amount": 171954799,
-          "percentage": 0.0344
+          "amount": 820888,
+          "percentage": 0.00054
         }
       },
       "before": {
         "total": {
-          "amount": 276089524,
-          "percentage": 0.0553
+          "amount": 695638,
+          "percentage": 0.00054
         },
         "deemed": {
-          "amount": 27941239,
-          "percentage": 0.0056
+          "amount": 0,
+          "percentage": 0.0
         },
         "direct": {
-          "amount": 248148285,
-          "percentage": 0.0497
+          "amount": 695638,
+          "percentage": 0.00054
         }
       }
     },
-    "symbol": "A17U.SI",
+    "symbol": "J85.SI",
     "price_per_share": [
       {
-        "price": 0.0361,
-        "amount": 76183381
+        "price": 0.643,
+        "amount": 125250
       }
     ],
-    "holder_type": "institution",
-    "title": "J. P. Morgan Chase & Co ceases to be substantial unitholder of CapitaLand Ascendas REIT",
-    "body": "J. P. Morgan Chase & Co sold 76,183,381 units of CapitaLand Ascendas REIT at S$0.0361 per unit, for a total of S$2,753,981. The direct interest moved from 248,148,285 to 171,954,799 units and the deemed interest from 27,941,239 to 27,951,343 units. Total interest falls from 276,089,524 units (5.53%) to 199,906,142 units (4.00%). With this, the holder ceases to be a substantial unitholder of CapitaLand Ascendas REIT.",
+    "holder_type": "insider",
+    "title": "Kwek Eik Sheng subscribes for S$80,535 of CDL Hospitality Trusts stapled securities in rights issue",
+    "body": "Kwek Eik Sheng subscribed for 125,250 stapled securities of CDL Hospitality Trusts under a rights issue at S$0.643 per stapled security, for a total of S$80,535. Total interest rises from 695,638 to 820,888 stapled securities, with the stake unchanged at 0.05%.",
     "sector": "reit",
-    "sub_sector": "reit-industrial",
+    "sub_sector": "reit-hospitality",
+    "tags": [
+      "rights-offering"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the allotment of new stapled securities following acceptance of provisional allotment and allocation of excess securities",
+    "acting_party": null,
+    "company_name": "CDL Hospitality Trusts",
+    "transaction_reference": "487798346543679"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/1B0ZIRUE78X7R9GM/914842__F1-VY%202026%201210.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "buy",
+    "holder_name": "Yeo Wee Eng Vincent",
+    "transaction_value": 15972,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 162840,
+          "percentage": 0.0001
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 162840,
+          "percentage": 0.0001
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 138000,
+          "percentage": 0.0001
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 138000,
+          "percentage": 0.0001
+        }
+      }
+    },
+    "symbol": "J85.SI",
+    "price_per_share": [
+      {
+        "price": 0.643,
+        "amount": 24840
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Yeo Wee Eng Vincent subscribes for S$15,972 of CDL Hospitality Trusts stapled securities in rights issue",
+    "body": "Yeo Wee Eng Vincent subscribed for 24,840 stapled securities of CDL Hospitality Trusts under a rights issue at S$0.643 per stapled security, for a total of S$15,972. Total interest rises from 138,000 to 162,840 stapled securities, with the stake unchanged at 0.01%.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [
+      "rights-offering"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the allotment of new stapled securities pursuant to an underwritten non-renounceable preferential offering",
+    "acting_party": null,
+    "company_name": "CDL Hospitality Trusts",
+    "transaction_reference": "912246643292444"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/1FO1FDGZLBDV2J51/914840__F6-MRM%202026%201210.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "others",
+    "holder_name": "M&C REIT Management Limited",
+    "transaction_value": 17057926,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 182141046,
+          "percentage": 0.12006
+        },
+        "deemed": {
+          "amount": 8230961,
+          "percentage": 0.00542
+        },
+        "direct": {
+          "amount": 173910085,
+          "percentage": 0.11464
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 154356819,
+          "percentage": 0.12006
+        },
+        "deemed": {
+          "amount": 6975391,
+          "percentage": 0.00542
+        },
+        "direct": {
+          "amount": 147381428,
+          "percentage": 0.11464
+        }
+      }
+    },
+    "symbol": "J85.SI",
+    "price_per_share": [
+      {
+        "price": 0.643,
+        "amount": 26528657
+      }
+    ],
+    "holder_type": "insider",
+    "title": "M&C REIT Management Limited reports change in interest in CDL Hospitality Trusts after corporate action",
+    "body": "M&C REIT Management Limited reported a change in interest in CDL Hospitality Trusts following a corporate action by the company. The filing attributes the change to the allotment of new stapled securities pursuant to an underwritten non-renounceable preferential offering. The transaction involved 26,528,657 stapled securities held directly at S$0.643 per stapled security, for a total of S$17,057,926. The direct interest moved from 147,381,428 to 173,910,085 stapled securities and the deemed interest from 6,975,391 to 8,230,961 stapled securities. Total interest rises from 154,356,819 to 182,141,046 stapled securities, with the stake unchanged at 12.01%.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "J.P. Morgan Chase & Co. is the ultimate holding company of J.P. Morgan and its affiliates.",
+    "deemed_interest_text": "M&C REIT Management Limited has a deemed interest in 8,230,961 Stapled Securities held by M&C Business Trust Management Limited by virtue of Section 4 of the Securities and Futures Act 2001.",
     "relationship_text": null,
-    "remarks_text": null,
-    "filing_type": "form_3_part_ii",
-    "notification_type": "ceasing",
-    "circumstance_key": null,
-    "change_reason": "net sales via market transaction and prime brokerage, security borrow and agency lending agreements",
+    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the allotment of new stapled securities pursuant to an underwritten non-renounceable preferential offering",
     "acting_party": null,
-    "company_name": "CapitaLand Ascendas REIT",
-    "transaction_reference": "119812346655527"
+    "company_name": "CDL Hospitality Trusts",
+    "transaction_reference": "066742346651928"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/X3ZGS5HORYUCSJ92/914838__F6-MBTM%202026%201210.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "others",
+    "holder_name": "M&C Business Trust Management Limited",
+    "transaction_value": 807331,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 8230961,
+          "percentage": 0.00542
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 8230961,
+          "percentage": 0.00542
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 6975391,
+          "percentage": 0.00542
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 6975391,
+          "percentage": 0.00542
+        }
+      }
+    },
+    "symbol": "J85.SI",
+    "price_per_share": [
+      {
+        "price": 0.643,
+        "amount": 1255570
+      }
+    ],
+    "holder_type": "insider",
+    "title": "M&C Business Trust Management Limited reports change in interest in CDL Hospitality Trusts after corporate action",
+    "body": "M&C Business Trust Management Limited reported a change in interest in CDL Hospitality Trusts following a corporate action by the company. The filing attributes the change to the allotment of new stapled securities pursuant to the underwritten non-renounceable preferential offering. The transaction involved 1,255,570 stapled securities at S$0.643 per stapled security, for a total of S$807,331. Total interest rises from 6,975,391 to 8,230,961 stapled securities, with the stake unchanged at 0.54%.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "the allotment of new stapled securities pursuant to the underwritten non-renounceable preferential offering",
+    "acting_party": null,
+    "company_name": "CDL Hospitality Trusts",
+    "transaction_reference": "126856643246835"
   }
 ]
