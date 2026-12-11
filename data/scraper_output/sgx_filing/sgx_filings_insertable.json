@@ -1,24 +1,24 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/RZF83CJ14G4O9IZY/914874__eForm3_8Dec2026_BlackRock.pdf",
-    "timestamp": "2026-12-08",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/LKJRG6JGJ5NZB4U0/915065__FORM%203.pdf",
+    "timestamp": "2026-12-11",
     "transaction_type": "others",
-    "holder_name": "BlackRock, Inc",
+    "holder_name": "Great World Financial Group Pty Ltd",
     "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.0003,
-      "deemed": 0.0003,
+      "total": 0.0007,
+      "deemed": 0.0007,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 249738274,
-          "percentage": 0.0499
+          "amount": 156948404,
+          "percentage": 0.1896
         },
         "deemed": {
-          "amount": 249738274,
-          "percentage": 0.0499
+          "amount": 156948404,
+          "percentage": 0.1896
         },
         "direct": {
           "amount": 0,
@@ -27,12 +27,400 @@
       },
       "before": {
         "total": {
-          "amount": 251224274,
-          "percentage": 0.0502
+          "amount": 156948404,
+          "percentage": 0.1903
         },
         "deemed": {
-          "amount": 251224274,
-          "percentage": 0.0502
+          "amount": 156948404,
+          "percentage": 0.1903
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "O5RU.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 3138717
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Great World Financial Group Pty Ltd reports change in interest in AIMS APAC REIT",
+    "body": "Great World Financial Group Pty Ltd reported a change in interest in AIMS APAC REIT. The filing attributes the change to the issue of 3,138,717 new units under the distribution reinvestment plan to eligible unitholders who elected to participate. The transaction involved 3,138,717 units. The number of units held is unchanged at 156,948,404, while the total stake moves from 19.03% to 18.96%.",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "REFER TO BOX 12",
+    "relationship_text": "REFER TO BOX 12",
+    "remarks_text": "On 11 December 2026, AIMS APAC REIT announced that 3,138,717 new units (\"DRP Units\") had been issued to eligible unitholders who elected to participate in the distribution reinvestment plan in respect of the distribution for the period from 1 July 2026 to 30 September 2026, as announced on 15 October 2026. Following the issue of the DRP Units, the number of issued Units in AIMS APAC REIT increased from 824,696,885 to 827,835,602. As a result, deemed interest of unitholding held by Great World Financial Group Pty Ltd (“GWFG”) has decreased from 19.03% to 18.96%. GWFG holds a direct 100% interest in AIMS Financial Holding Limited (\"AFHL\"), AIMS Investment Group Holdings Pty Ltd (“AIGH”), AIMS Fund Management Limited (“AFML”), and AIMS Asset Management Limited (“AAML”).  GWFG is therefore deemed to have an interest in the AIMS APAC REIT Units that AFHL and AIGH have interests in and Units held by funds managed by AFML and AAML.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the issue of 3,138,717 new units under the distribution reinvestment plan to eligible unitholders who elected to participate",
+    "acting_party": null,
+    "company_name": "AIMS APAC REIT",
+    "transaction_reference": "428635641215743"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/LKJRG6JGJ5NZB4U0/915065__FORM%203.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Great World Financial Group Holdings Pty Ltd",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0007,
+      "deemed": 0.0007,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 156948404,
+          "percentage": 0.1896
+        },
+        "deemed": {
+          "amount": 156948404,
+          "percentage": 0.1896
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 156948404,
+          "percentage": 0.1903
+        },
+        "deemed": {
+          "amount": 156948404,
+          "percentage": 0.1903
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "O5RU.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 3138717
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Great World Financial Group Holdings Pty Ltd reports change in interest in AIMS APAC REIT",
+    "body": "Great World Financial Group Holdings Pty Ltd reported a change in interest in AIMS APAC REIT. The filing attributes the change to the issue of 3,138,717 new DRP Units to eligible unitholders who elected to participate in the distribution reinvestment plan. The transaction involved 3,138,717 units. The number of units held is unchanged at 156,948,404, while the total stake moves from 19.03% to 18.96%.",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "REFER TO BOX 12",
+    "relationship_text": "REFER TO BOX 12",
+    "remarks_text": "On 11 December 2026, AIMS APAC REIT announced that 3,138,717 new units (\"DRP Units\") had been issued to eligible unitholders who elected to participate in the distribution reinvestment plan in respect of the distribution for the period from 1 July 2026 to 30 September 2026, as announced on 15 October 2026. Following the issue of the DRP Units, the number of issued Units in AIMS APAC REIT increased from 824,696,885 to 827,835,602. As a result, deemed interest of unitholding held by Great World Financial Group Holdings Pty Ltd (“GWFGH”) has decreased from 19.03% to 18.96%.  GWFGH holds a direct 100% interest in Great World Financial Group Pty Ltd (“GWFG”).  GWFGH is therefore deemed to have an interest in the AIMS APAC REIT Units that GWFG has an interest in. Additional Substantial Shareholder/Unitholder (\"B\", \"C\" etc) where the information in Part I and Part IV is the same for the additional Substantial Shareholder/Unitholder Add New Part III Substantial Shareholder/Unitholder",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the issue of 3,138,717 new DRP Units to eligible unitholders who elected to participate in the distribution reinvestment plan",
+    "acting_party": null,
+    "company_name": "AIMS APAC REIT",
+    "transaction_reference": "428635641215743"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JOBUREJMK9LFRSG0/915063__FORM%201.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "George Wang",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0007,
+      "deemed": 0.0007,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 156948404,
+          "percentage": 0.1896
+        },
+        "deemed": {
+          "amount": 156948404,
+          "percentage": 0.1896
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 156948404,
+          "percentage": 0.1903
+        },
+        "deemed": {
+          "amount": 156948404,
+          "percentage": 0.1903
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "O5RU.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "George Wang reports change in interest in AIMS APAC REIT",
+    "body": "George Wang reported a change in interest in AIMS APAC REIT. The filing attributes the change to the issue of new Units to eligible unitholders under the distribution reinvestment plan. The number of units held is unchanged at 156,948,404, while the total stake moves from 19.03% to 18.96%.",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "On 11 December 2026, AIMS APAC REIT announced that 3,138,717 new units (\"DRP Units\") had been issued to eligible unitholders who elected to participate in the distribution reinvestment plan in respect of the distribution for the period from 1 July 2026 to 30 September 2026, as announced on 15 October 2026. Following the issue of the DRP Units, the number of issued Units in AIMS APAC REIT increased from 824,696,885 to 827,835,602. As a result, deemed interest of unitholding held by Mr George Wang has decreased from 19.03% to 18.96%. Mr George Wang has deemed interest in: (i)   Units which AIMS Financial Holding Limited (“AFHL”) has interests in;        Units which AIMS Investment Group Holdings Pty Ltd (“AIGH”) has interests in;        Units held by a fund managed by AIMS Fund Management Limited (“AFML”);        Units held by a fund managed by AIMS Asset Management Limited (“AAML”); (ii)  Great World Financial Group Pty Ltd (“GWFG”), which has direct 100% interest in AFHL, AIGH, AFML, and AAML; (iii) Great World Financial Group Holdings Pty Ltd (\"GWFGH\"), which has direct 100% interest in GWFG.",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the issue of new Units to eligible unitholders under the distribution reinvestment plan",
+    "acting_party": null,
+    "company_name": "AIMS APAC REIT",
+    "transaction_reference": "310845641291524"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/MJGFYSFY9HXG371L/914980__Darren%20Teo%20Form%203.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Teo Junxiang, Darren",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 6e-05,
+      "deemed": 6e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 468242857,
+          "percentage": 0.12001
+        },
+        "deemed": {
+          "amount": 457142857,
+          "percentage": 0.11717
+        },
+        "direct": {
+          "amount": 11100000,
+          "percentage": 0.00284
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 468242857,
+          "percentage": 0.11995
+        },
+        "deemed": {
+          "amount": 457142857,
+          "percentage": 0.11711
+        },
+        "direct": {
+          "amount": 11100000,
+          "percentage": 0.00284
+        }
+      }
+    },
+    "symbol": "5LY.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Teo Junxiang, Darren reports change in interest in Marco Polo Marine Ltd after share buyback",
+    "body": "Teo Junxiang, Darren reported a change in interest in Marco Polo Marine Ltd after the company bought back shares. The number of shares held is unchanged at 468,242,857.",
+    "sector": "industrials",
+    "sub_sector": "supply-chain-freight-infrastructure",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Apricot Capital Pte. Ltd. (\"Apricot Capital\") holds a total of 457,142,857 of the shares in MPML. Teo Junxiang, Darren indirectly owns 20% of the issued and paid-up share capital of Apricot Capital and is deemed to be interested in the 457,142,857 shares in MPML by virtue of Section 4 of the Securities and Futures Act (Chapter 289) of Singapore.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of interests immediately before and after the transaction is calculated based on the Company's total number of issued shares of 3,903,503,300 (excluding treasury shares of 14,846,100) and 3,901,689,500 (excluding treasury shares of 16,659,900) respectively.",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a share buyback by the listed issuer",
+    "acting_party": null,
+    "company_name": "Marco Polo Marine Ltd",
+    "transaction_reference": "213855449116425"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/VTG6JX78VFMY8QEW/914976__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2011%20Dec%202026.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "buy",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 514188,
+    "share_percentage_transaction": {
+      "total": 0.00071,
+      "deemed": 0.0,
+      "direct": 0.00071
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 709298342,
+          "percentage": 0.47595
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 655465589,
+          "percentage": 0.43983
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 708240342,
+          "percentage": 0.47524
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 654407589,
+          "percentage": 0.43912
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [
+      {
+        "price": 0.486,
+        "amount": 1058000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat buys S$514K of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 1,058,000 shares of Stamford Land Corp Ltd in a market transaction at S$0.486 per share, for a total of S$514,188. Total interest rises from 708,240,342 shares (47.52%) to 709,298,342 shares (47.59%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "932746643592974"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/VTG6JX78VFMY8QEW/914976__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2011%20Dec%202026.pdf",
+    "timestamp": "2026-12-10",
+    "transaction_type": "buy",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 439383,
+    "share_percentage_transaction": {
+      "total": 0.0006,
+      "deemed": 0.0,
+      "direct": 0.0006
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 710195042,
+          "percentage": 0.47655
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 656362289,
+          "percentage": 0.44043
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 709298342,
+          "percentage": 0.47595
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 655465589,
+          "percentage": 0.43983
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [
+      {
+        "price": 0.49,
+        "amount": 896700
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat buys S$439K of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 896,700 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$439,383. Total interest rises from 709,298,342 shares (47.59%) to 710,195,042 shares (47.65%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "100263466181311"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/PUVY2C4P27XD0AE9/914946__eForm3_9Dec2026_BlackRock.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "buy",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": 241097,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 249762974,
+          "percentage": 0.05
+        },
+        "deemed": {
+          "amount": 249762974,
+          "percentage": 0.05
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 249644574,
+          "percentage": 0.0499
+        },
+        "deemed": {
+          "amount": 249644574,
+          "percentage": 0.0499
         },
         "direct": {
           "amount": 0,
@@ -43,13 +431,13 @@
     "symbol": "A17U.SI",
     "price_per_share": [
       {
-        "price": null,
-        "amount": 1486000
+        "price": 2.0363,
+        "amount": 118400
       }
     ],
     "holder_type": "institution",
-    "title": "BlackRock, Inc ceases to be substantial shareholder of CapitaLand Ascendas REIT",
-    "body": "BlackRock, Inc reported a change in deemed interest in CapitaLand Ascendas REIT. The filing attributes the change to a transfer out of assets. The transaction involved 1,486,000 shares. No shares are held directly. Total interest falls from 251,224,274 shares (5.02%) to 249,738,274 shares (4.99%). With this, the holder ceases to be a substantial shareholder of CapitaLand Ascendas REIT.",
+    "title": "BlackRock, Inc becomes substantial shareholder of CapitaLand Ascendas REIT with 5.00% stake",
+    "body": "BlackRock, Inc's deemed interest in CapitaLand Ascendas REIT rose after a party linked to the holder bought 118,400 shares in a market transaction at S$2.0363 per share, for a total of S$241,097. No shares are held directly. Total interest rises from 249,644,574 shares (4.99%) to 249,762,974 shares (5.00%). With this, the holder becomes a substantial shareholder of CapitaLand Ascendas REIT.",
     "sector": "reit",
     "sub_sector": "reit-industrial",
     "tags": [],
@@ -58,345 +446,1075 @@
     "relationship_text": null,
     "remarks_text": null,
     "filing_type": "form_3_part_ii",
-    "notification_type": "ceasing",
-    "circumstance_key": null,
-    "change_reason": "a transfer out of assets",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
     "company_name": "CapitaLand Ascendas REIT",
     "transaction_reference": "255414046656952"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S5RXYH8PD5WQXNHK/914848__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/CAVTODA5L8L4UIKF/914941__Form%201%20-%20Samer%20Kabbani.pdf",
     "timestamp": "2026-12-09",
     "transaction_type": "buy",
-    "holder_name": "Ong Ling Ling",
-    "transaction_value": 58941,
+    "holder_name": "Samer Kabbani",
+    "transaction_value": 51228,
     "share_percentage_transaction": {
-      "total": 0.00019,
+      "total": 0.0,
       "deemed": 0.0,
-      "direct": 0.00019
+      "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 241239498,
-          "percentage": 0.29134
+          "amount": 857224,
+          "percentage": 0.0027
         },
         "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
+          "amount": 857224,
+          "percentage": 0.0027
         },
         "direct": {
-          "amount": 3950660,
-          "percentage": 0.00477
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 241080198,
-          "percentage": 0.29115
+          "amount": 847224,
+          "percentage": 0.0027
         },
         "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
+          "amount": 847224,
+          "percentage": 0.0027
         },
         "direct": {
-          "amount": 3791360,
-          "percentage": 0.00458
+          "amount": 0,
+          "percentage": 0.0
         }
       }
     },
-    "symbol": "M01.SI",
+    "symbol": "AWX.SI",
     "price_per_share": [
       {
-        "price": 0.37,
-        "amount": 159300
+        "price": 5.1228,
+        "amount": 10000
       }
     ],
     "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$58,941 of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 159,300 shares of Metro Holdings Ltd in a market transaction at S$0.37 per share, for a total of S$58,941. Total interest rises from 241,080,198 shares (29.12%) to 241,239,498 shares (29.13%).",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "retail",
+    "title": "Samer Kabbani's deemed interest in AEM Holdings Ltd rises after S$51,228 share purchase",
+    "body": "Samer Kabbani's deemed interest in AEM Holdings Ltd rose after a party linked to the holder bought 10,000 shares in a market transaction at S$5.1228 per share, for a total of S$51,228. No shares are held directly. Total interest rises from 847,224 to 857,224 shares, with the stake unchanged at 0.27%.",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": null,
+    "deemed_interest_text": "Samer Kabbani is deemed to have an interest in the Company as his holding of the Company’s shares is held in custodian accounts with a financial institution.",
     "relationship_text": null,
-    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
+    "remarks_text": "The shareholding percentages are calculated based on 319,081,736 issued shares, excluding 3,267,383.00 treasury shares.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "AEM Holdings Ltd",
+    "transaction_reference": "250995346643324"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S8RUAI4Y5T5WADU9/914927__Omakase%20-%20SSN%20Form%203%20OUEL%20and%20TIHPL.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "OUE Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "OUE Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "OUE Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pursuant to the scheme of arrangement (the \"Scheme\") in accordance with Section 210 of the Companies Act 1967 of Singapore as set out in the scheme document dated 16 October 2026 electronically disseminated by the Company to the shareholders of the Company, Treasure International Holdings Pte. Ltd. (\"TIHPL\") will be acquiring all the shares in the issued share capital of the Company (“Target Shares”) (other than those held by TIHPL). The Scheme has become effective and binding in accordance with its terms on 11 December 2026 (the \"Effective Date\"), and TIHPL accordingly has a direct interest in 4,443,129,206 shares of the Company. OUE Limited is deemed to have an interest in the 4,443,129,206 shares held by TIHPL by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore.",
+    "relationship_text": "OUE Limited is the sole shareholder of TIHPL.",
+    "remarks_text": "The interest of OUE Limited immediately before and after the transaction is based on the Company's issued share capital of 4,443,129,206.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "TIHPL's acquisition of all Target Shares under the effective Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "974136643221893"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S8RUAI4Y5T5WADU9/914927__Omakase%20-%20SSN%20Form%203%20OUEL%20and%20TIHPL.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "buy",
+    "holder_name": "Treasure International Holdings Pte. Ltd",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.0,
+      "direct": 0.1032
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Treasure International Holdings Pte. Ltd acquires S$22.9M of OUE Healthcare Ltd shares under takeover offer",
+    "body": "Treasure International Holdings Pte. Ltd acquired 458,400,206 shares of OUE Healthcare Ltd under a takeover offer at S$0.05 per share, for a total of S$22,920,010. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pursuant to the Scheme in accordance with Section 210 of the Companies Act 1967 of Singapore as set out in the scheme document dated 16 October 2026 electronically disseminated by the Company to the shareholders of the Company, TIHPL will be acquiring all the Target Shares (other than those held by TIHPL). The Scheme has become effective and binding in accordance with its terms on 11 December 2026, and TIHPL accordingly has a direct interest in 4,443,129,206 shares of the Company.",
+    "relationship_text": "TIHPL is a wholly-owned subsidiary of OUE Limited.",
+    "remarks_text": "The interest of Treasure International Holdings Pte. Ltd. immediately before and after the transaction is based on the Company's issued share capital of 4,443,129,206.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of all the Target Shares (other than those held by TIHPL) pursuant to the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "974136643221893"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/H8TO7GY0A35PIWJC/914922__SFA%20Form%201%20-%20Vincent%20Chong.pdf",
+    "timestamp": "2026-11-26",
+    "transaction_type": "others",
+    "holder_name": "Vincent Chong Sy Feng",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 6751566,
+          "percentage": 0.0022
+        },
+        "deemed": {
+          "amount": 3350000,
+          "percentage": 0.0011
+        },
+        "direct": {
+          "amount": 3401566,
+          "percentage": 0.0011
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 6751566,
+          "percentage": 0.0022
+        },
+        "deemed": {
+          "amount": 3350000,
+          "percentage": 0.0011
+        },
+        "direct": {
+          "amount": 3401566,
+          "percentage": 0.0011
+        }
+      }
+    },
+    "symbol": "S63.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 350000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Vincent Chong Sy Feng reports change in interest in Singapore Technologies Engineering Ltd after share transfer",
+    "body": "Vincent Chong Sy Feng reported a change in interest in Singapore Technologies Engineering Ltd following a transfer of shares. The transaction involved 350,000 shares. The number of shares held is unchanged at 6,751,566.",
+    "sector": "industrials",
+    "sub_sector": "aerospace-defense",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Transfer of 350,000 ordinary shares from CDP to an individual account held in trust by a nominee bank.",
+    "relationship_text": null,
+    "remarks_text": "The change in interest which is the subject of this notice arose from the transfer of 350,000 ordinary shares from CDP to an individual account held in trust by a nominee bank. There is no change in the total number of shares in which Mr Chong has an interest. Post Transaction: Direct Interest includes 3,360,000 shares in an individual account held in trust by a nominee bank. Percentage interests shown in Item 8 are calculated based on 3,114,847,115 issued shares of ST Engineering as at 26 November 2026 (excluding treasury shares).",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the transfer of 350,000 ordinary shares from CDP to an individual account held in trust by a nominee bank",
+    "acting_party": null,
+    "company_name": "Singapore Technologies Engineering Ltd",
+    "transaction_reference": "829293346645467"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/H8TO7GY0A35PIWJC/914922__SFA%20Form%201%20-%20Vincent%20Chong.pdf",
+    "timestamp": "2026-12-04",
+    "transaction_type": "others",
+    "holder_name": "Vincent Chong Sy Feng",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0001,
+      "direct": 0.0001
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 6751566,
+          "percentage": 0.0022
+        },
+        "deemed": {
+          "amount": 3000000,
+          "percentage": 0.001
+        },
+        "direct": {
+          "amount": 3751566,
+          "percentage": 0.0012
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 6751566,
+          "percentage": 0.0022
+        },
+        "deemed": {
+          "amount": 3350000,
+          "percentage": 0.0011
+        },
+        "direct": {
+          "amount": 3401566,
+          "percentage": 0.0011
+        }
+      }
+    },
+    "symbol": "S63.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 350000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Vincent Chong Sy Feng reports change in interest in Singapore Technologies Engineering Ltd after share transfer",
+    "body": "Vincent Chong Sy Feng reported a change in interest in Singapore Technologies Engineering Ltd following a transfer of shares. The transaction involved 350,000 shares. The direct interest moved from 3,401,566 to 3,751,566 shares and the deemed interest from 3,350,000 to 3,000,000 shares. The number of shares held is unchanged at 6,751,566.",
+    "sector": "industrials",
+    "sub_sector": "aerospace-defense",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Transfer of 350,000 ordinary shares from a joint account with Mr Chong's spouse, held in trust by a nominee bank to an individual account held in trust by a nominee bank.",
+    "relationship_text": null,
+    "remarks_text": "The change in interest which is the subject of this notice arose from the transfer of 350,000 ordinary shares from a joint account with Mr Chong's spouse, held in trust by a nominee bank to an individual account held in trust by a nominee bank. There is no change in the total number of shares in which Mr Chong has an interest. Post Transaction: Direct Interest includes 3,710,000 shares in an individual account held in trust by a nominee bank. Percentage interests shown in Item 8 are calculated based on 3,114,847,115 issued shares of ST Engineering as at 4 December 2026 (excluding treasury shares).",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the transfer of 350,000 ordinary shares from a joint account with his spouse to an individual account",
+    "acting_party": null,
+    "company_name": "Singapore Technologies Engineering Ltd",
+    "transaction_reference": "765416643352451"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/TZAV22O5J32X75ZV/914909__CAREIT%20Form%203%20FINAL-CNS%2020261211.pdf",
+    "timestamp": "2026-12-09",
+    "transaction_type": "sell",
+    "holder_name": "Cohen & Steers, Inc",
+    "transaction_value": 557843,
+    "share_percentage_transaction": {
+      "total": 0.00029,
+      "deemed": 0.00029,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 86084010,
+          "percentage": 0.04973
+        },
+        "deemed": {
+          "amount": 86084010,
+          "percentage": 0.04973
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 86599110,
+          "percentage": 0.05002
+        },
+        "deemed": {
+          "amount": 86599110,
+          "percentage": 0.05002
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.034,
+        "amount": 539500
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Cohen & Steers, Inc ceases to be substantial unitholder of Centurion Accommodation REIT",
+    "body": "Cohen & Steers, Inc's deemed interest in Centurion Accommodation REIT fell after Cohen & Steers Capital Management, Inc sold 539,500 units in a market transaction at S$1.034 per unit, for a total of S$557,843. No units are held directly. Total interest falls from 86,599,110 units (5.00%) to 86,084,010 units (4.97%). With this, the holder ceases to be a substantial unitholder of Centurion Accommodation REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Cohen & Steers, Inc. has fallen below the 5% threshold interest or change in interest: by reason of its wholly owned subsidiary, Cohen & Steers Capital Management, Inc., having sold 539,500 units in Centurion Accommodation REIT on December 9, 2026.  Neither Cohen & Steers, Inc. nor any of its affiliates is the registered holder of shares of Centurion Accommodation REIT.",
+    "relationship_text": null,
+    "remarks_text": null,
     "filing_type": "form_3_part_ii",
+    "notification_type": "ceasing",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "Cohen & Steers Capital Management, Inc",
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "001615346651674"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "Pandanus Associates Inc",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.002,
+      "deemed": 0.002,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 135634000,
+          "percentage": 0.0783
+        },
+        "deemed": {
+          "amount": 135634000,
+          "percentage": 0.0783
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "deemed": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Pandanus Associates Inc's deemed interest in Centurion Accommodation REIT falls after S$3.6M unit sale",
+    "body": "Pandanus Associates Inc's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 3,395,700 units in a market transaction at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 139,029,700 units (8.03%) to 135,634,000 units (7.83%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pandanus Associates Inc. is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT through its interest in the voting shares of Pandanus Partners L.P., pursuant to Section 4(5) of the SFA.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
     "notification_type": "change_in_level",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
-    "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "472314346653683"
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/LCMRXTMJAJCBNR90/914846__F1-KES%202026%201210.pdf",
-    "timestamp": "2026-12-09",
-    "transaction_type": "buy",
-    "holder_name": "Kwek Eik Sheng",
-    "transaction_value": 80535,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "Pandanus Partners L.P.",
+    "transaction_value": 3587217,
     "share_percentage_transaction": {
-      "total": 0.0,
-      "deemed": 0.0,
+      "total": 0.002,
+      "deemed": 0.002,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 820888,
-          "percentage": 0.00054
+          "amount": 135634000,
+          "percentage": 0.0783
         },
         "deemed": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 135634000,
+          "percentage": 0.0783
         },
         "direct": {
-          "amount": 820888,
-          "percentage": 0.00054
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 695638,
-          "percentage": 0.00054
+          "amount": 139029700,
+          "percentage": 0.0803
         },
         "deemed": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "direct": {
           "amount": 0,
           "percentage": 0.0
-        },
-        "direct": {
-          "amount": 695638,
-          "percentage": 0.00054
         }
       }
     },
-    "symbol": "J85.SI",
+    "symbol": "8C8U.SI",
     "price_per_share": [
       {
-        "price": 0.643,
-        "amount": 125250
+        "price": 1.0564,
+        "amount": 3395700
       }
     ],
-    "holder_type": "insider",
-    "title": "Kwek Eik Sheng subscribes for S$80,535 of CDL Hospitality Trusts stapled securities in rights issue",
-    "body": "Kwek Eik Sheng subscribed for 125,250 stapled securities of CDL Hospitality Trusts under a rights issue at S$0.643 per stapled security, for a total of S$80,535. Total interest rises from 695,638 to 820,888 stapled securities, with the stake unchanged at 0.05%.",
-    "sector": "reit",
-    "sub_sector": "reit-hospitality",
-    "tags": [
-      "rights-offering"
-    ],
-    "source_is_manual": false,
-    "deemed_interest_text": "N.A.",
-    "relationship_text": null,
-    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Corporate action by Listed Issuer",
-    "change_reason": "the allotment of new stapled securities following acceptance of provisional allotment and allocation of excess securities",
-    "acting_party": null,
-    "company_name": "CDL Hospitality Trusts",
-    "transaction_reference": "487798346543679"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/1B0ZIRUE78X7R9GM/914842__F1-VY%202026%201210.pdf",
-    "timestamp": "2026-12-09",
-    "transaction_type": "buy",
-    "holder_name": "Yeo Wee Eng Vincent",
-    "transaction_value": 15972,
-    "share_percentage_transaction": {
-      "total": 0.0,
-      "deemed": 0.0,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 162840,
-          "percentage": 0.0001
-        },
-        "deemed": {
-          "amount": 0,
-          "percentage": 0.0
-        },
-        "direct": {
-          "amount": 162840,
-          "percentage": 0.0001
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 138000,
-          "percentage": 0.0001
-        },
-        "deemed": {
-          "amount": 0,
-          "percentage": 0.0
-        },
-        "direct": {
-          "amount": 138000,
-          "percentage": 0.0001
-        }
-      }
-    },
-    "symbol": "J85.SI",
-    "price_per_share": [
-      {
-        "price": 0.643,
-        "amount": 24840
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Yeo Wee Eng Vincent subscribes for S$15,972 of CDL Hospitality Trusts stapled securities in rights issue",
-    "body": "Yeo Wee Eng Vincent subscribed for 24,840 stapled securities of CDL Hospitality Trusts under a rights issue at S$0.643 per stapled security, for a total of S$15,972. Total interest rises from 138,000 to 162,840 stapled securities, with the stake unchanged at 0.01%.",
-    "sector": "reit",
-    "sub_sector": "reit-hospitality",
-    "tags": [
-      "rights-offering"
-    ],
-    "source_is_manual": false,
-    "deemed_interest_text": "N.A.",
-    "relationship_text": null,
-    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Corporate action by Listed Issuer",
-    "change_reason": "the allotment of new stapled securities pursuant to an underwritten non-renounceable preferential offering",
-    "acting_party": null,
-    "company_name": "CDL Hospitality Trusts",
-    "transaction_reference": "912246643292444"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/1FO1FDGZLBDV2J51/914840__F6-MRM%202026%201210.pdf",
-    "timestamp": "2026-12-09",
-    "transaction_type": "others",
-    "holder_name": "M&C REIT Management Limited",
-    "transaction_value": 17057926,
-    "share_percentage_transaction": {
-      "total": 0.0,
-      "deemed": 0.0,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 182141046,
-          "percentage": 0.12006
-        },
-        "deemed": {
-          "amount": 8230961,
-          "percentage": 0.00542
-        },
-        "direct": {
-          "amount": 173910085,
-          "percentage": 0.11464
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 154356819,
-          "percentage": 0.12006
-        },
-        "deemed": {
-          "amount": 6975391,
-          "percentage": 0.00542
-        },
-        "direct": {
-          "amount": 147381428,
-          "percentage": 0.11464
-        }
-      }
-    },
-    "symbol": "J85.SI",
-    "price_per_share": [
-      {
-        "price": 0.643,
-        "amount": 26528657
-      }
-    ],
-    "holder_type": "insider",
-    "title": "M&C REIT Management Limited reports change in interest in CDL Hospitality Trusts after corporate action",
-    "body": "M&C REIT Management Limited reported a change in interest in CDL Hospitality Trusts following a corporate action by the company. The filing attributes the change to the allotment of new stapled securities pursuant to an underwritten non-renounceable preferential offering. The transaction involved 26,528,657 stapled securities held directly at S$0.643 per stapled security, for a total of S$17,057,926. The direct interest moved from 147,381,428 to 173,910,085 stapled securities and the deemed interest from 6,975,391 to 8,230,961 stapled securities. Total interest rises from 154,356,819 to 182,141,046 stapled securities, with the stake unchanged at 12.01%.",
+    "holder_type": "institution",
+    "title": "Pandanus Partners L.P.'s deemed interest in Centurion Accommodation REIT falls after S$3.6M unit sale",
+    "body": "Pandanus Partners L.P.'s deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 3,395,700 units in a market transaction at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 139,029,700 units (8.03%) to 135,634,000 units (7.83%).",
     "sector": "reit",
     "sub_sector": "reit-hospitality",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "M&C REIT Management Limited has a deemed interest in 8,230,961 Stapled Securities held by M&C Business Trust Management Limited by virtue of Section 4 of the Securities and Futures Act 2001.",
-    "relationship_text": null,
-    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
-    "filing_type": "form_6",
-    "notification_type": null,
-    "circumstance_key": "Corporate action by Listed Issuer",
-    "change_reason": "the allotment of new stapled securities pursuant to an underwritten non-renounceable preferential offering",
+    "deemed_interest_text": "Pandanus Partners L.P. is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT through its interest in the voting shares of FIL Limited, pursuant to Section 4(5) of the SFA.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
-    "company_name": "CDL Hospitality Trusts",
-    "transaction_reference": "066742346651928"
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/X3ZGS5HORYUCSJ92/914838__F6-MBTM%202026%201210.pdf",
-    "timestamp": "2026-12-09",
-    "transaction_type": "others",
-    "holder_name": "M&C Business Trust Management Limited",
-    "transaction_value": 807331,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Limited",
+    "transaction_value": 3587217,
     "share_percentage_transaction": {
-      "total": 0.0,
-      "deemed": 0.0,
+      "total": 0.002,
+      "deemed": 0.002,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 8230961,
-          "percentage": 0.00542
+          "amount": 135634000,
+          "percentage": 0.0783
         },
         "deemed": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 135634000,
+          "percentage": 0.0783
         },
         "direct": {
-          "amount": 8230961,
-          "percentage": 0.00542
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 6975391,
-          "percentage": 0.00542
+          "amount": 139029700,
+          "percentage": 0.0803
         },
         "deemed": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 139029700,
+          "percentage": 0.0803
         },
         "direct": {
-          "amount": 6975391,
-          "percentage": 0.00542
+          "amount": 0,
+          "percentage": 0.0
         }
       }
     },
-    "symbol": "J85.SI",
+    "symbol": "8C8U.SI",
     "price_per_share": [
       {
-        "price": 0.643,
-        "amount": 1255570
+        "price": 1.0564,
+        "amount": 3395700
       }
     ],
-    "holder_type": "insider",
-    "title": "M&C Business Trust Management Limited reports change in interest in CDL Hospitality Trusts after corporate action",
-    "body": "M&C Business Trust Management Limited reported a change in interest in CDL Hospitality Trusts following a corporate action by the company. The filing attributes the change to the allotment of new stapled securities pursuant to the underwritten non-renounceable preferential offering. The transaction involved 1,255,570 stapled securities at S$0.643 per stapled security, for a total of S$807,331. Total interest rises from 6,975,391 to 8,230,961 stapled securities, with the stake unchanged at 0.54%.",
+    "holder_type": "institution",
+    "title": "FIL Limited's deemed interest in Centurion Accommodation REIT falls after S$3.6M unit sale",
+    "body": "FIL Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 3,395,700 units in a market transaction at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 139,029,700 units (8.03%) to 135,634,000 units (7.83%).",
     "sector": "reit",
     "sub_sector": "reit-hospitality",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "N.A.",
-    "relationship_text": null,
-    "remarks_text": "CDLHT is a stapled group comprising CDL Hospitality Real Estate Investment Trust (\"H-REIT\") and CDL Hospitality Business Trust (\"HBT\"). Each stapled security of CDLHT comprises one unit in H-REIT and one unit in HBT. The manager of H-REIT is M&C REIT Management Limited and the trustee-manager of HBT is M&C Business Trust Management Limited (collectively, the \"Managers\"). The Managers had on 9 December 2026 completed the issuance of New Stapled Securities on the basis of 18 New Stapled Securities for every 100 existing stapled securities in CDLHT held as at the record date at 5.00 p.m. on 18 November 2026, fractional entitlements to be disregarded. Percentage of Stapled Securities before the transaction is based on 1,285,631,625 Stapled Securities issued as at 29 October 2026. Percentage of Stapled Securities after the transaction is based on 1,517,045,317 Stapled Securities issued as at 9 December 2026.",
-    "filing_type": "form_6",
-    "notification_type": null,
-    "circumstance_key": "Corporate action by Listed Issuer",
-    "change_reason": "the allotment of new stapled securities pursuant to the underwritten non-renounceable preferential offering",
+    "deemed_interest_text": "FIL Limited interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by one or more of FIL Limited's direct and indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
-    "company_name": "CDL Hospitality Trusts",
-    "transaction_reference": "126856643246835"
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Financial Services Holdings Limited",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.002,
+      "deemed": 0.002,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 135634000,
+          "percentage": 0.0783
+        },
+        "deemed": {
+          "amount": 135634000,
+          "percentage": 0.0783
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "deemed": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Financial Services Holdings Limited's deemed interest in Centurion Accommodation REIT falls after S$3.6M unit sale",
+    "body": "FIL Financial Services Holdings Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 3,395,700 units in a market transaction at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 139,029,700 units (8.03%) to 135,634,000 units (7.83%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Financial Services Holdings Limited’s interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests. FIL Financial Services Holdings Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT  because such shares are held by funds and/or accounts managed by one or more of FIL Financial Services Holdings’ indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Financial Services Holdings 2 Limited",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.002,
+      "deemed": 0.002,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 135634000,
+          "percentage": 0.0783
+        },
+        "deemed": {
+          "amount": 135634000,
+          "percentage": 0.0783
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "deemed": {
+          "amount": 139029700,
+          "percentage": 0.0803
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Financial Services Holdings 2 Limited's deemed interest in Centurion Accommodation REIT falls after S$3.6M unit sale",
+    "body": "FIL Financial Services Holdings 2 Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 3,395,700 units in a market transaction at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 139,029,700 units (8.03%) to 135,634,000 units (7.83%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Financial Services Holdings 2 Limited’s interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests. FIL Financial Services Holdings 2 Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT  because such shares are held by funds and/or accounts managed by one or more of FIL Financial Services Holdings 2’s direct or indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Asia Holdings Pte Limited",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.0019,
+      "deemed": 0.0019,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 133598500,
+          "percentage": 0.0772
+        },
+        "deemed": {
+          "amount": 133598500,
+          "percentage": 0.0772
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 136917400,
+          "percentage": 0.0791
+        },
+        "deemed": {
+          "amount": 136917400,
+          "percentage": 0.0791
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Asia Holdings Pte Limited's deemed interest in Centurion Accommodation REIT falls after unit sale",
+    "body": "FIL Asia Holdings Pte Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 3,395,700 units at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 136,917,400 units (7.91%) to 133,598,500 units (7.72%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Asia Holdings Pte Limited's interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Asia Holdings Pte Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by one or more of FIL Asia Holdings Pte Limited’s direct or indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Investment Management (Hong Kong) Limited",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.0016,
+      "deemed": 0.0016,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 85234100,
+          "percentage": 0.0492
+        },
+        "deemed": {
+          "amount": 85234100,
+          "percentage": 0.0492
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 87934500,
+          "percentage": 0.0508
+        },
+        "deemed": {
+          "amount": 87934500,
+          "percentage": 0.0508
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Investment Management (Hong Kong) Limited ceases to be substantial unitholder of Centurion Accommodation REIT",
+    "body": "FIL Investment Management (Hong Kong) Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 3,395,700 units at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 87,934,500 units (5.08%) to 85,234,100 units (4.92%). With this, the holder ceases to be a substantial unitholder of Centurion Accommodation REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Investment Management (Hong Kong) Limited's interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Investment Management (Hong Kong) Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by FIL Investment Management (Hong Kong) Limited, which is the fund manager.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "ceasing",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Holdings (Luxembourg) S.a r.l.",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.0014,
+      "deemed": 0.0014,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 105405300,
+          "percentage": 0.0609
+        },
+        "deemed": {
+          "amount": 105405300,
+          "percentage": 0.0609
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 107852200,
+          "percentage": 0.0623
+        },
+        "deemed": {
+          "amount": 107852200,
+          "percentage": 0.0623
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Holdings (Luxembourg) S.a r.l.'s deemed interest in Centurion Accommodation REIT falls after unit sale",
+    "body": "FIL Holdings (Luxembourg) S.a r.l.'s deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 3,395,700 units at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 107,852,200 units (6.23%) to 105,405,300 units (6.09%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Holdings (Luxembourg) S.a r.l.'s interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Holdings (Luxembourg) S.a r.l. is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by one or more of FIL Holdings (Luxembourg) S.a r.l.’s direct  subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "FIL Investment Management (Singapore) Limited",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.0011,
+      "deemed": 0.0011,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 96555200,
+          "percentage": 0.0558
+        },
+        "deemed": {
+          "amount": 96555200,
+          "percentage": 0.0558
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 98479600,
+          "percentage": 0.0569
+        },
+        "deemed": {
+          "amount": 98479600,
+          "percentage": 0.0569
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Investment Management (Singapore) Limited's deemed interest in Centurion Accommodation REIT falls after unit sale",
+    "body": "FIL Investment Management (Singapore) Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 3,395,700 units at S$1.0564 per unit, for a total of S$3,587,217. No units are held directly. Total interest falls from 98,479,600 units (5.69%) to 96,555,200 units (5.58%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Investment Management (Singapore) Limited's interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Investment Management (Singapore) Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by FIL Investment Management (Singapore) Limited, which is the fund manager.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf",
+    "timestamp": "2026-12-08",
+    "transaction_type": "sell",
+    "holder_name": "Fidelity Funds",
+    "transaction_value": 3587217,
+    "share_percentage_transaction": {
+      "total": 0.0013,
+      "deemed": 0.0,
+      "direct": 0.0013
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 97109300,
+          "percentage": 0.0561
+        },
+        "deemed": {
+          "amount": null,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 97109300,
+          "percentage": 0.0561
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 99403400,
+          "percentage": 0.0574
+        },
+        "deemed": {
+          "amount": null,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 99403400,
+          "percentage": 0.0574
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0564,
+        "amount": 3395700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Fidelity Funds sells units of Centurion Accommodation REIT",
+    "body": "Fidelity Funds sold units of Centurion Accommodation REIT in a market transaction. The holders giving notice together sold 3,395,700 units at S$1.0564 per unit, for a total of S$3,587,217. Total interest falls from 99,403,400 units (5.74%) to 97,109,300 units (5.61%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N/A",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner.FIL Investment Management (Hong Kong) Limited, FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Hong Kong) Limited and FIL Investment Management (Singapore) Limited are wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly-owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "499736643529983"
   }
 ]
