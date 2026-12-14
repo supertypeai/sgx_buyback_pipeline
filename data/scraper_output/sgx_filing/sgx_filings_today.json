@@ -1,1 +1,334 @@
-[]
+[
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/9UIFJ11Y3FAE15U3/915162__eFORM3V2-Pang%20Yoke%20Chun-20261214.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "buy",
+    "holder_name": "Pang Yoke Chun",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00024,
+      "deemed": 0.00024,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 85348085,
+          "percentage": 0.18543
+        },
+        "deemed": {
+          "amount": 79234996,
+          "percentage": 0.17215
+        },
+        "direct": {
+          "amount": 6113089,
+          "percentage": 0.01328
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 85236585,
+          "percentage": 0.18519
+        },
+        "deemed": {
+          "amount": 79123496,
+          "percentage": 0.17191
+        },
+        "direct": {
+          "amount": 6113089,
+          "percentage": 0.01328
+        }
+      }
+    },
+    "symbol": "500.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 111500
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rises after purchase of 112K shares",
+    "body": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rose after Lim Boon Hock Bernard bought 111,500 shares in a market transaction. The direct holding is unchanged at 6,113,089 shares. Total interest rises from 85,236,585 shares (18.52%) to 85,348,085 shares (18.54%).",
+    "sector": "industrials",
+    "sub_sector": "industrial-machinery-parts",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mdm. Pang Yoke Chun is deemed to have an interest in 79,234,996 shares held by her husband, Mr. Lim Boon Hock Bernard.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 14 December 2026. Substantial Shareholder finds reporting every change in interest convenient and less prone to omissions.  This voluntary disclosure has been made even though the change in interest in shares did not cross a percentage level.",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "Lim Boon Hock Bernard",
+    "company_name": "Tai Sin Electric Ltd",
+    "transaction_reference": "972219346651192"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4IX7A7D9C3LL2LO0/915156__eFORM1V2-Bernard%20Lim-20261214.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "buy",
+    "holder_name": "Lim Boon Hock Bernard",
+    "transaction_value": 54507,
+    "share_percentage_transaction": {
+      "total": 0.00024,
+      "deemed": 0.0,
+      "direct": 0.00024
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 85348085,
+          "percentage": 0.18543
+        },
+        "deemed": {
+          "amount": 6113089,
+          "percentage": 0.01328
+        },
+        "direct": {
+          "amount": 79234996,
+          "percentage": 0.17215
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 85236585,
+          "percentage": 0.18519
+        },
+        "deemed": {
+          "amount": 6113089,
+          "percentage": 0.01328
+        },
+        "direct": {
+          "amount": 79123496,
+          "percentage": 0.17191
+        }
+      }
+    },
+    "symbol": "500.SI",
+    "price_per_share": [
+      {
+        "price": 0.48886,
+        "amount": 111500
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Lim Boon Hock Bernard buys S$54,507 of Tai Sin Electric Ltd shares",
+    "body": "Lim Boon Hock Bernard bought 111,500 shares of Tai Sin Electric Ltd in a market transaction at S$0.4889 per share, for a total of S$54,507. Total interest rises from 85,236,585 shares (18.52%) to 85,348,085 shares (18.54%).",
+    "sector": "industrials",
+    "sub_sector": "industrial-machinery-parts",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mr. Lim Boon Hock Bernard is deemed to have an interest in 6,113,089 shares held by his wife, Mdm. Pang Yoke Chun.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 14 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Tai Sin Electric Ltd",
+    "transaction_reference": "852199346641598"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/5UMS97KDC48MKYJ9/915154__eFORM6V2%20-%20CLARML%20-%2014Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "others",
+    "holder_name": "CapitaLand Ascendas REIT Management Limited",
+    "transaction_value": 299999,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0,
+      "direct": 0.0001
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 1578231,
+          "percentage": 0.0003
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 1578231,
+          "percentage": 0.0003
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 1433959,
+          "percentage": 0.0002
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 1433959,
+          "percentage": 0.0002
+        }
+      }
+    },
+    "symbol": "A17U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0794,
+        "amount": 144272
+      }
+    ],
+    "holder_type": "insider",
+    "title": "CapitaLand Ascendas REIT Management Limited receives 144K CapitaLand Ascendas REIT units as management fees",
+    "body": "CapitaLand Ascendas REIT Management Limited received 144,272 units of CapitaLand Ascendas REIT as payment of management fees, valued at S$2.0794 per unit, or S$299,999 in total. Total interest rises from 1,433,959 units (0.02%) to 1,578,231 units (0.03%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [
+      "management-fees"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": "Notes to this Part II - Transaction Details (i) In relation to item 7, CapitaLand Ascendas REIT Management Limited (\"CLARML\") is entitled to receive the 144,272 units in CapitaLand Ascendas REIT (\"Units\") as payment of acquisition fees in relation to the deferred consideration that was paid on 13 November 2026 for 5 Science Park Drive in Singapore. (ii) In relation to Table 1 of item 8, the percentage of total number of units \"Immediately before the transaction\" is based on 4,995,214,537 units in CapitaLand Ascendas REIT (\"Units\") as at 15 June 2026, and the percentage of total number of Units \"Immediately after the transaction\" is based on 4,995,358,809 Units as at 14 December 2026 following the issuance of 144,272 Units. (iii) The percentages are rounded down to the nearest 0.01%.",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": "Securities as part of management",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "CapitaLand Ascendas REIT",
+    "transaction_reference": "688856643947265"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/3LCXFSQH4K279G93/915128__Form_3_BlackRock-10.12.2026_final.pdf",
+    "timestamp": "2026-12-10",
+    "transaction_type": "others",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0037,
+      "deemed": 0.0037,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 14699012,
+          "percentage": 0.0513
+        },
+        "deemed": {
+          "amount": 14699012,
+          "percentage": 0.0513
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 13641567,
+          "percentage": 0.0476
+        },
+        "deemed": {
+          "amount": 13641567,
+          "percentage": 0.0476
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "V03.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 1057445
+      }
+    ],
+    "holder_type": "institution",
+    "title": "BlackRock, Inc becomes substantial shareholder of Venture Corp Ltd with 5.13% stake",
+    "body": "BlackRock, Inc reported a change in deemed interest in Venture Corp Ltd. The filing attributes the change to an increase in shares held as collateral. The transaction involved 1,057,445 shares. No shares are held directly. Total interest rises from 13,641,567 shares (4.76%) to 14,699,012 shares (5.13%). With this, the holder becomes a substantial shareholder of Venture Corp Ltd.",
+    "sector": "technology",
+    "sub_sector": "hardware-electronics",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Financial Management, Inc. 3.BlackRock Investment Management (Australia) Limited 4.BlackRock (Luxembourg) S.A. 5.BlackRock (Netherlands) B.V. 6.BlackRock Fund Managers Ltd 7.BlackRock Life Limited 8.BlackRock Asset Management Canada Limited 9.BlackRock Asset Management Deutschland AG 10.BlackRock Asset Management Ireland Limited 11.BlackRock Asset Management North Asia Limited 12.BlackRock Asset Management Schweiz AG 13.BlackRock Fund Advisors 14.BlackRock Institutional Trust Company, N.A. 15.BlackRock Investment Management (UK) Ltd 16.BlackRock Japan Co Ltd",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "becoming",
+    "circumstance_key": null,
+    "change_reason": "an increase in shares held as collateral",
+    "acting_party": null,
+    "company_name": "Venture Corp Ltd",
+    "transaction_reference": "558119145554795"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/2391NLMUWMOGGVBA/915121__20261214Form1_GSC.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "Dato' Seri Gooi Soon Chai",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 102004091,
+          "percentage": 0.2154
+        },
+        "deemed": {
+          "amount": 93687068,
+          "percentage": 0.1978
+        },
+        "direct": {
+          "amount": 8317023,
+          "percentage": 0.0176
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 102014091,
+          "percentage": 0.2155
+        },
+        "deemed": {
+          "amount": 93697068,
+          "percentage": 0.1979
+        },
+        "direct": {
+          "amount": 8317023,
+          "percentage": 0.0176
+        }
+      }
+    },
+    "symbol": "E28.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 10000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Dato' Seri Gooi Soon Chai's deemed interest in Frencken Group Ltd falls after sale of 10,000 shares",
+    "body": "Dato' Seri Gooi Soon Chai's deemed interest in Frencken Group Ltd fell after the holder's family sold 10,000 shares. The direct holding is unchanged at 8,317,023 shares. Total interest falls from 102,014,091 shares (21.55%) to 102,004,091 shares (21.54%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Dato' Seri Gooi Soon Chai is deemed to have an interest in the 4,023,047 shares held by his family, 12,392,882 shares held by Prime Logic (M) Sdn. Bhd., 20,829,500 shares held by Sinn Hin Company Sdn. Bhd., 41,954,194 shares held by Precico Holdings Sdn. Bhd., and 14,487,445 shares held by Cayman Resources Sdn. Bhd. by virtue of Section 4 of the Securities and Futures Act (Chapter 289) and Section 7 of the Companies Act (Chapter 50).",
+    "relationship_text": null,
+    "remarks_text": "The percentage of issued share capital is calculated based on 473,570,000 shares (excluding treasury shares).",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the disposal of 10,000 shares by his family via market transaction",
+    "acting_party": "the holder's family",
+    "company_name": "Frencken Group Ltd",
+    "transaction_reference": "932498742942949"
+  }
+]
