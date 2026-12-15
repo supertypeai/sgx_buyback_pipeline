@@ -1,224 +1,156 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/9UIFJ11Y3FAE15U3/915162__eFORM3V2-Pang%20Yoke%20Chun-20261214.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SFKMY3RNECCJ4X2E/915322__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2015%20Dec%202026.pdf",
     "timestamp": "2026-12-11",
     "transaction_type": "buy",
-    "holder_name": "Pang Yoke Chun",
-    "transaction_value": null,
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 52822,
     "share_percentage_transaction": {
-      "total": 0.00024,
-      "deemed": 0.00024,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 85348085,
-          "percentage": 0.18543
-        },
-        "deemed": {
-          "amount": 79234996,
-          "percentage": 0.17215
-        },
-        "direct": {
-          "amount": 6113089,
-          "percentage": 0.01328
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 85236585,
-          "percentage": 0.18519
-        },
-        "deemed": {
-          "amount": 79123496,
-          "percentage": 0.17191
-        },
-        "direct": {
-          "amount": 6113089,
-          "percentage": 0.01328
-        }
-      }
-    },
-    "symbol": "500.SI",
-    "price_per_share": [
-      {
-        "price": null,
-        "amount": 111500
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rises after purchase of 112K shares",
-    "body": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rose after Lim Boon Hock Bernard bought 111,500 shares in a market transaction. The direct holding is unchanged at 6,113,089 shares. Total interest rises from 85,236,585 shares (18.52%) to 85,348,085 shares (18.54%).",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Mdm. Pang Yoke Chun is deemed to have an interest in 79,234,996 shares held by her husband, Mr. Lim Boon Hock Bernard.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 14 December 2026. Substantial Shareholder finds reporting every change in interest convenient and less prone to omissions.  This voluntary disclosure has been made even though the change in interest in shares did not cross a percentage level.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": "Lim Boon Hock Bernard",
-    "company_name": "Tai Sin Electric Ltd",
-    "transaction_reference": "972219346651192"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4IX7A7D9C3LL2LO0/915156__eFORM1V2-Bernard%20Lim-20261214.pdf",
-    "timestamp": "2026-12-11",
-    "transaction_type": "buy",
-    "holder_name": "Lim Boon Hock Bernard",
-    "transaction_value": 54507,
-    "share_percentage_transaction": {
-      "total": 0.00024,
+      "total": 8e-05,
       "deemed": 0.0,
-      "direct": 0.00024
+      "direct": 8e-05
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 85348085,
-          "percentage": 0.18543
+          "amount": 710302842,
+          "percentage": 0.47663
         },
         "deemed": {
-          "amount": 6113089,
-          "percentage": 0.01328
+          "amount": 53832753,
+          "percentage": 0.03612
         },
         "direct": {
-          "amount": 79234996,
-          "percentage": 0.17215
+          "amount": 656470089,
+          "percentage": 0.44051
         }
       },
       "before": {
         "total": {
-          "amount": 85236585,
-          "percentage": 0.18519
+          "amount": 710195042,
+          "percentage": 0.47655
         },
         "deemed": {
-          "amount": 6113089,
-          "percentage": 0.01328
+          "amount": 53832753,
+          "percentage": 0.03612
         },
         "direct": {
-          "amount": 79123496,
-          "percentage": 0.17191
+          "amount": 656362289,
+          "percentage": 0.44043
         }
       }
     },
-    "symbol": "500.SI",
+    "symbol": "H07.SI",
     "price_per_share": [
       {
-        "price": 0.48886,
-        "amount": 111500
+        "price": 0.49,
+        "amount": 107800
       }
     ],
     "holder_type": "insider",
-    "title": "Lim Boon Hock Bernard buys S$54,507 of Tai Sin Electric Ltd shares",
-    "body": "Lim Boon Hock Bernard bought 111,500 shares of Tai Sin Electric Ltd in a market transaction at S$0.4889 per share, for a total of S$54,507. Total interest rises from 85,236,585 shares (18.52%) to 85,348,085 shares (18.54%).",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
+    "title": "Ow Chio Kiat buys S$52,822 of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 107,800 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$52,822. Total interest rises from 710,195,042 shares (47.65%) to 710,302,842 shares (47.66%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Mr. Lim Boon Hock Bernard is deemed to have an interest in 6,113,089 shares held by his wife, Mdm. Pang Yoke Chun.",
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
     "relationship_text": null,
-    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 14 December 2026.",
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
     "filing_type": "form_1",
     "notification_type": null,
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
-    "company_name": "Tai Sin Electric Ltd",
-    "transaction_reference": "852199346641598"
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "052946643990804"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/5UMS97KDC48MKYJ9/915154__eFORM6V2%20-%20CLARML%20-%2014Dec2026.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/SFKMY3RNECCJ4X2E/915322__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2015%20Dec%202026.pdf",
     "timestamp": "2026-12-14",
-    "transaction_type": "others",
-    "holder_name": "CapitaLand Ascendas REIT Management Limited",
-    "transaction_value": 299999,
+    "transaction_type": "buy",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 35035,
     "share_percentage_transaction": {
-      "total": 0.0001,
+      "total": 4e-05,
       "deemed": 0.0,
-      "direct": 0.0001
+      "direct": 4e-05
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 1578231,
-          "percentage": 0.0003
+          "amount": 710374342,
+          "percentage": 0.47667
         },
         "deemed": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 53832753,
+          "percentage": 0.03612
         },
         "direct": {
-          "amount": 1578231,
-          "percentage": 0.0003
+          "amount": 656541589,
+          "percentage": 0.44055
         }
       },
       "before": {
         "total": {
-          "amount": 1433959,
-          "percentage": 0.0002
+          "amount": 710302842,
+          "percentage": 0.47663
         },
         "deemed": {
-          "amount": 0,
-          "percentage": 0.0
+          "amount": 53832753,
+          "percentage": 0.03612
         },
         "direct": {
-          "amount": 1433959,
-          "percentage": 0.0002
+          "amount": 656470089,
+          "percentage": 0.44051
         }
       }
     },
-    "symbol": "A17U.SI",
+    "symbol": "H07.SI",
     "price_per_share": [
       {
-        "price": 2.0794,
-        "amount": 144272
+        "price": 0.49,
+        "amount": 71500
       }
     ],
     "holder_type": "insider",
-    "title": "CapitaLand Ascendas REIT Management Limited receives 144K CapitaLand Ascendas REIT units as management fees",
-    "body": "CapitaLand Ascendas REIT Management Limited received 144,272 units of CapitaLand Ascendas REIT as payment of management fees, valued at S$2.0794 per unit, or S$299,999 in total. Total interest rises from 1,433,959 units (0.02%) to 1,578,231 units (0.03%).",
-    "sector": "reit",
-    "sub_sector": "reit-industrial",
-    "tags": [
-      "management-fees"
-    ],
+    "title": "Ow Chio Kiat buys S$35,035 of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 71,500 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$35,035. Total interest rises from 710,302,842 shares (47.66%) to 710,374,342 shares (47.67%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Not applicable",
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
     "relationship_text": null,
-    "remarks_text": "Notes to this Part II - Transaction Details (i) In relation to item 7, CapitaLand Ascendas REIT Management Limited (\"CLARML\") is entitled to receive the 144,272 units in CapitaLand Ascendas REIT (\"Units\") as payment of acquisition fees in relation to the deferred consideration that was paid on 13 November 2026 for 5 Science Park Drive in Singapore. (ii) In relation to Table 1 of item 8, the percentage of total number of units \"Immediately before the transaction\" is based on 4,995,214,537 units in CapitaLand Ascendas REIT (\"Units\") as at 15 June 2026, and the percentage of total number of Units \"Immediately after the transaction\" is based on 4,995,358,809 Units as at 14 December 2026 following the issuance of 144,272 Units. (iii) The percentages are rounded down to the nearest 0.01%.",
-    "filing_type": "form_6",
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
     "notification_type": null,
-    "circumstance_key": "Securities as part of management",
+    "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
-    "company_name": "CapitaLand Ascendas REIT",
-    "transaction_reference": "688856643947265"
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "017503467116811"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/3LCXFSQH4K279G93/915128__Form_3_BlackRock-10.12.2026_final.pdf",
-    "timestamp": "2026-12-10",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/HJN2RC2RGME5Z2M4/915320__Form_3_BlackRock-11.12.2026_final.pdf",
+    "timestamp": "2026-12-11",
     "transaction_type": "others",
     "holder_name": "BlackRock, Inc",
     "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.0037,
-      "deemed": 0.0037,
+      "total": 0.0035,
+      "deemed": 0.0035,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 14699012,
-          "percentage": 0.0513
+          "amount": 13679158,
+          "percentage": 0.0477
         },
         "deemed": {
-          "amount": 14699012,
-          "percentage": 0.0513
+          "amount": 13679158,
+          "percentage": 0.0477
         },
         "direct": {
           "amount": 0,
@@ -227,12 +159,12 @@
       },
       "before": {
         "total": {
-          "amount": 13641567,
-          "percentage": 0.0476
+          "amount": 14677343,
+          "percentage": 0.0512
         },
         "deemed": {
-          "amount": 13641567,
-          "percentage": 0.0476
+          "amount": 14677343,
+          "percentage": 0.0512
         },
         "direct": {
           "amount": 0,
@@ -244,91 +176,1707 @@
     "price_per_share": [
       {
         "price": null,
-        "amount": 1057445
+        "amount": 998185
       }
     ],
     "holder_type": "institution",
-    "title": "BlackRock, Inc becomes substantial shareholder of Venture Corp Ltd with 5.13% stake",
-    "body": "BlackRock, Inc reported a change in deemed interest in Venture Corp Ltd. The filing attributes the change to an increase in shares held as collateral. The transaction involved 1,057,445 shares. No shares are held directly. Total interest rises from 13,641,567 shares (4.76%) to 14,699,012 shares (5.13%). With this, the holder becomes a substantial shareholder of Venture Corp Ltd.",
+    "title": "BlackRock, Inc ceases to be substantial shareholder of Venture Corp Ltd",
+    "body": "BlackRock, Inc reported a change in deemed interest in Venture Corp Ltd. The filing attributes the change to a decrease in shares held as collateral. The transaction involved 998,185 shares. No shares are held directly. Total interest falls from 14,677,343 shares (5.12%) to 13,679,158 shares (4.77%). With this, the holder ceases to be a substantial shareholder of Venture Corp Ltd.",
     "sector": "technology",
     "sub_sector": "hardware-electronics",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Financial Management, Inc. 3.BlackRock Investment Management (Australia) Limited 4.BlackRock (Luxembourg) S.A. 5.BlackRock (Netherlands) B.V. 6.BlackRock Fund Managers Ltd 7.BlackRock Life Limited 8.BlackRock Asset Management Canada Limited 9.BlackRock Asset Management Deutschland AG 10.BlackRock Asset Management Ireland Limited 11.BlackRock Asset Management North Asia Limited 12.BlackRock Asset Management Schweiz AG 13.BlackRock Fund Advisors 14.BlackRock Institutional Trust Company, N.A. 15.BlackRock Investment Management (UK) Ltd 16.BlackRock Japan Co Ltd",
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Financial Management, Inc. 3.BlackRock Investment Management (Australia) Limited 4.BlackRock (Luxembourg) S.A. 5.BlackRock (Netherlands) B.V. 6.BlackRock Fund Managers Ltd 7.BlackRock Life Limited 8.BlackRock Asset Management Canada Limited 9.BlackRock Asset Management Deutschland AG 10.BlackRock Asset Management Ireland Limited 11.BlackRock Asset Management North Asia Limited 12.BlackRock Asset Management Schweiz AG 13.BlackRock Fund Advisors 14.BlackRock Institutional Trust Company, N.A. 15.BlackRock Investment Management (UK) Ltd",
     "relationship_text": null,
     "remarks_text": null,
     "filing_type": "form_3_part_ii",
-    "notification_type": "becoming",
+    "notification_type": "ceasing",
     "circumstance_key": null,
-    "change_reason": "an increase in shares held as collateral",
+    "change_reason": "a decrease in shares held as collateral",
     "acting_party": null,
     "company_name": "Venture Corp Ltd",
     "transaction_reference": "558119145554795"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/2391NLMUWMOGGVBA/915121__20261214Form1_GSC.pdf",
-    "timestamp": "2026-12-14",
-    "transaction_type": "sell",
-    "holder_name": "Dato' Seri Gooi Soon Chai",
-    "transaction_value": null,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/AN6114X24I9ZL1M6/915289__Form%201%20-%20GLB%2015.12.2026.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "buy",
+    "holder_name": "Goh Lee Beng",
+    "transaction_value": 10100,
     "share_percentage_transaction": {
-      "total": 0.0001,
-      "deemed": 0.0001,
+      "total": 0.0,
+      "deemed": 0.0,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 102004091,
-          "percentage": 0.2154
+          "amount": 155799358,
+          "percentage": 0.4496
         },
         "deemed": {
-          "amount": 93687068,
-          "percentage": 0.1978
+          "amount": 147928654,
+          "percentage": 0.4269
         },
         "direct": {
-          "amount": 8317023,
-          "percentage": 0.0176
+          "amount": 7870704,
+          "percentage": 0.0227
         }
       },
       "before": {
         "total": {
-          "amount": 102014091,
-          "percentage": 0.2155
+          "amount": 155786458,
+          "percentage": 0.4496
         },
         "deemed": {
-          "amount": 93697068,
-          "percentage": 0.1979
+          "amount": 147915754,
+          "percentage": 0.4269
         },
         "direct": {
-          "amount": 8317023,
-          "percentage": 0.0176
+          "amount": 7870704,
+          "percentage": 0.0227
         }
       }
     },
-    "symbol": "E28.SI",
+    "symbol": "BEW.SI",
     "price_per_share": [
       {
-        "price": null,
-        "amount": 10000
+        "price": 0.783,
+        "amount": 12900
       }
     ],
     "holder_type": "insider",
-    "title": "Dato' Seri Gooi Soon Chai's deemed interest in Frencken Group Ltd falls after sale of 10,000 shares",
-    "body": "Dato' Seri Gooi Soon Chai's deemed interest in Frencken Group Ltd fell after the holder's family sold 10,000 shares. The direct holding is unchanged at 8,317,023 shares. Total interest falls from 102,014,091 shares (21.55%) to 102,004,091 shares (21.54%).",
-    "sector": "technology",
-    "sub_sector": "communication-instruments",
+    "title": "Goh Lee Beng's deemed interest in JB Foods Ltd rises after S$10,100 share purchase",
+    "body": "Goh Lee Beng's deemed interest in JB Foods Ltd rose after JB Cocoa Group Sdn Bhd bought 12,900 shares at S$0.783 per share, for a total of S$10,100. The direct holding is unchanged at 7,870,704 shares. Total interest rises from 155,786,458 to 155,799,358 shares, with the stake unchanged at 44.96%.",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Dato' Seri Gooi Soon Chai is deemed to have an interest in the 4,023,047 shares held by his family, 12,392,882 shares held by Prime Logic (M) Sdn. Bhd., 20,829,500 shares held by Sinn Hin Company Sdn. Bhd., 41,954,194 shares held by Precico Holdings Sdn. Bhd., and 14,487,445 shares held by Cayman Resources Sdn. Bhd. by virtue of Section 4 of the Securities and Futures Act (Chapter 289) and Section 7 of the Companies Act (Chapter 50).",
+    "deemed_interest_text": "Goh Lee Beng holds 14.0% of the issued and paid-up share capital of JB Cocoa Group Sdn. Bhd. (“JBC”), and is also deemed interested in the 56.0% of the issued and paid-up share capital of JBC held by her spouse, Tey How Keong, and is therefore deemed interested in the Shares in the Company held by JBC by virtue of Section 7 of the Companies Act 1967 and Section 4 of the Securities and Futures Act 2001.",
     "relationship_text": null,
-    "remarks_text": "The percentage of issued share capital is calculated based on 473,570,000 shares (excluding treasury shares).",
+    "remarks_text": "The shareholding percentage before and after the change in interest are computed based on the total number of issued shares of 346,514,246 shares (excluding treasury shares).",
     "filing_type": "form_1",
     "notification_type": null,
     "circumstance_key": null,
-    "change_reason": "the disposal of 10,000 shares by his family via market transaction",
-    "acting_party": "the holder's family",
-    "company_name": "Frencken Group Ltd",
-    "transaction_reference": "932498742942949"
+    "change_reason": "the acquisition of 12,900 ordinary shares",
+    "acting_party": "JB Cocoa Group Sdn Bhd",
+    "company_name": "JB Foods Ltd",
+    "transaction_reference": "618193046142465"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/XF1K1VW8EC0YC6NU/915287__Form%201%20-%20THK%2015.12.2026.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "buy",
+    "holder_name": "Tey How Keong",
+    "transaction_value": 10100,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 153913459,
+          "percentage": 0.4442
+        },
+        "deemed": {
+          "amount": 147928654,
+          "percentage": 0.4269
+        },
+        "direct": {
+          "amount": 5984805,
+          "percentage": 0.0173
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 153900559,
+          "percentage": 0.4442
+        },
+        "deemed": {
+          "amount": 147915754,
+          "percentage": 0.4269
+        },
+        "direct": {
+          "amount": 5984805,
+          "percentage": 0.0173
+        }
+      }
+    },
+    "symbol": "BEW.SI",
+    "price_per_share": [
+      {
+        "price": 0.783,
+        "amount": 12900
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Tey How Keong's deemed interest in JB Foods Ltd rises after S$10,100 share purchase",
+    "body": "Tey How Keong's deemed interest in JB Foods Ltd rose after JB Cocoa Group Sdn Bhd bought 12,900 shares at S$0.783 per share, for a total of S$10,100. The direct holding is unchanged at 5,984,805 shares. Total interest rises from 153,900,559 to 153,913,459 shares, with the stake unchanged at 44.42%.",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Tey How Keong holds 56.0% of the issued and paid-up share capital of JB Cocoa Group Sdn Bhd (“JBC”), and is also deemed interested in the 14.0% of the issued and paid-up share capital of JBC held by his spouse, Goh Lee Beng, and is therefore deemed interested in the Shares in the Company held by JBC by virtue of Section 7 of the Companies Act 1967 and Section 4 of the Securities and Futures Act 2001.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentage before and after the change in interest are computed based on the total number of issued shares of 346,514,246 shares (excluding treasury shares).",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the acquisition of 12,900 ordinary shares by JB Cocoa Group Sdn Bhd",
+    "acting_party": "JB Cocoa Group Sdn Bhd",
+    "company_name": "JB Foods Ltd",
+    "transaction_reference": "320796845043155"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/M5UN82BA90F5LKZR/915285__Form%203-%20JBC%20Group%20Sdn%20Bhd%2015.12.2026.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "buy",
+    "holder_name": "JB Cocoa Group Sdn Bhd",
+    "transaction_value": 10100,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 147928654,
+          "percentage": 0.4269
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 147928654,
+          "percentage": 0.4269
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 147915754,
+          "percentage": 0.4269
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 147915754,
+          "percentage": 0.4269
+        }
+      }
+    },
+    "symbol": "BEW.SI",
+    "price_per_share": [
+      {
+        "price": 0.783,
+        "amount": 12900
+      }
+    ],
+    "holder_type": "insider",
+    "title": "JB Cocoa Group Sdn Bhd buys S$10,100 of JB Foods Ltd shares",
+    "body": "JB Cocoa Group Sdn Bhd bought 12,900 shares of JB Foods Ltd in a market transaction at S$0.783 per share, for a total of S$10,100. Total interest rises from 147,915,754 to 147,928,654 shares, with the stake unchanged at 42.69%.",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N/A",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "JB Foods Ltd",
+    "transaction_reference": "161517945851381"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/UI0DRN9U13CT2VQ2/915274__eFORM6V2%20-%20CLARML%20-%2015Dec2026.pdf",
+    "timestamp": "2026-12-15",
+    "transaction_type": "others",
+    "holder_name": "CapitaLand Ascendas REIT Management Limited",
+    "transaction_value": 9943266,
+    "share_percentage_transaction": {
+      "total": 0.0009,
+      "deemed": 0.0,
+      "direct": 0.0009
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 6369243,
+          "percentage": 0.0012
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 6369243,
+          "percentage": 0.0012
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 1578231,
+          "percentage": 0.0003
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 1578231,
+          "percentage": 0.0003
+        }
+      }
+    },
+    "symbol": "A17U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0754,
+        "amount": 4791012
+      }
+    ],
+    "holder_type": "insider",
+    "title": "CapitaLand Ascendas REIT Management Limited receives 4.8M CapitaLand Ascendas REIT units as management fees",
+    "body": "CapitaLand Ascendas REIT Management Limited received 4,791,012 units of CapitaLand Ascendas REIT as payment of management fees, valued at S$2.0754 per unit, or S$9,943,266 in total. Total interest rises from 1,578,231 units (0.03%) to 6,369,243 units (0.12%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [
+      "management-fees"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": "Notes to this Part II - Transaction Details 1. In relation to Table 1 of item 8 of Transaction A, the percentage of total number of units \"Immediately before the transaction\" is based on 4,995,358,809 units in CapitaLand Ascendas REIT (\"Units\") as at 14 December 2026 and the percentage of total number of Units \"Immediately after the transaction\" is based on 5,000,149,821 Units as at 15 December 2026 following the issuance of 4,791,012 Units. 2. Please see item 12 in respect of Transaction B below for further details in relation to Transaction A.",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": "Securities as part of management",
+    "change_reason": "the issuance of 4,791,012 Units",
+    "acting_party": null,
+    "company_name": "CapitaLand Ascendas REIT",
+    "transaction_reference": "594457643045165"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/UI0DRN9U13CT2VQ2/915274__eFORM6V2%20-%20CLARML%20-%2015Dec2026.pdf",
+    "timestamp": "2026-12-15",
+    "transaction_type": "sell",
+    "holder_name": "CapitaLand Ascendas REIT Management Limited",
+    "transaction_value": 9216876,
+    "share_percentage_transaction": {
+      "total": 0.0009,
+      "deemed": 0.0,
+      "direct": 0.0009
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 1928231,
+          "percentage": 0.0003
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 1928231,
+          "percentage": 0.0003
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 6369243,
+          "percentage": 0.0012
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 6369243,
+          "percentage": 0.0012
+        }
+      }
+    },
+    "symbol": "A17U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0754,
+        "amount": 4441012
+      }
+    ],
+    "holder_type": "insider",
+    "title": "CapitaLand Ascendas REIT Management Limited sells S$9.2M of CapitaLand Ascendas REIT units received as management fees",
+    "body": "CapitaLand Ascendas REIT Management Limited sold 4,441,012 units of CapitaLand Ascendas REIT received as management fees at S$2.0754 per unit, for a total of S$9,216,876. Total interest falls from 6,369,243 units (0.12%) to 1,928,231 units (0.03%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [
+      "management-fees"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": "Notes to this Part II - Transaction Details 1. In relation to Table 1 of item 8 of Transaction B, the percentage of total number of ordinary voting units \"Immediately before the transaction\" and \"Immediately after the transaction\" is based on 5,000,149,821 Units as at 15 December 2026. 2. In relation to item 7 of Transaction A and Transaction B, CapitaLand Ascendas REIT Management Limited (“CLARML”) is entitled to receive the 4,791,012  Units at an issue price of S$2.0754 per Unit as payment of 20% of the base management fee for the period from 1 June 2026 to 30 November 2026. 3. CLARML has sold 4,441,012  Units which it is entitled to receive as payment of its management fee to CLI RE Fund Investments Pte. Ltd. (“CLIRE”), a related corporation of CLARML, and in connection with the sale, CLARML has directed that such Units be issued directly to CLIRE instead of CLARML. 4. The percentages are rounded down to the nearest 0.01%",
+    "filing_type": "form_6",
+    "notification_type": null,
+    "circumstance_key": "Securities via off-market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "CapitaLand Ascendas REIT",
+    "transaction_reference": "854503467181511"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "OUE Realty Pte. Ltd",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "OUE Realty Pte. Ltd's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "OUE Realty Pte. Ltd's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pursuant to the scheme of arrangement (the \"Scheme\") in accordance with Section 210 of the Companies Act 1967 of Singapore as set out in the scheme document dated 16 October 2026 electronically disseminated by OUEH to the shareholders of OUEH, Treasure International Holdings Pte. Ltd. (\"TIHPL\") has acquired all the shares in the issued share capital of OUEH (the “Shares”) (other than those held by TIHPL) (the \"Transaction\"). The Scheme became effective and binding in accordance with its terms on 11 December 2026 (the \"Effective Date\"), and TIHPL accordingly has a direct interest in 4,443,129,206 Shares of OUEH. TIHPL is a wholly-owned subsidiary of OUE Limited (\"OUE\"). Accordingly, OUE has a deemed interest in the 4,443,129,206 Shares in which TIHPL has an interest. OUE Realty Pte. Ltd. (\"OUER\") is the holding company of OUE. Accordingly, OUER has a deemed interest in the 4,443,129,206 Shares in which OUE has an interest.",
+    "relationship_text": "OUER is a subsidiary of Golden Concord Asia Limited (\"GCAL\").",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which TIHPL acquired all OUEH shares other than those it held",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Golden Concord Asia Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Golden Concord Asia Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Golden Concord Asia Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "GCAL is the holding company of OUER. Accordingly, GCAL has a deemed interest in the 4,443,129,206 Shares in which OUER has an interest.",
+    "relationship_text": "GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which TIHPL acquired all OUEH shares other than those it held",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Fortune Crane Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Fortune Crane Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Fortune Crane Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Fortune Crane Limited (\"FCL\") is the holding company of GCAL. GCAL is the holding company of OUER. Accordingly, FCL has a deemed interest in the 4,443,129,206 Shares in which OUER has an interest.",
+    "relationship_text": "FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which TIHPL acquired all OUEH shares other than those held by TIHPL",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Lippo ASM Asia Property Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Lippo ASM Asia Property Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Lippo ASM Asia Property Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Lippo ASM Asia Property Limited (\"LAAPL\") is the holding company of FCL, which in turn is the holding company of GCAL. GCAL is the holding company of OUER. Accordingly, LAAPL has a deemed interest in the 4,443,129,206 Shares in which OUER has an interest.",
+    "relationship_text": "LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of OUEH shares by TIHPL under the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "HKC Property Investment Holdings Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "HKC Property Investment Holdings Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "HKC Property Investment Holdings Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "HKC Property Investment Holdings Limited (\"HKC Property\") and Admiralty Station Management Limited (\"Admiralty\") jointly hold LAAPL. LAAPL is the holding company of FCL, which in turn is the holding company of GCAL. GCAL is the holding company of OUER. Accordingly, HKC Property has a deemed interest in the 4,443,129,206 Shares in which OUER has an interest.",
+    "relationship_text": "HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "TIHPL's acquisition of OUEH shares pursuant to the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Hongkong Chinese Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Hongkong Chinese Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Hongkong Chinese Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Hongkong Chinese Limited (“HCL”) is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL, which in turn is the holding company of GCAL. GCAL is the holding company of OUER. Accordingly, HCL has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which TIHPL acquired all OUEH shares other than those held by TIHPL",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Lippo Capital Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Lippo Capital Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Lippo Capital Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Lippo Capital Limited (\"LCL\") is an intermediate holding company of HKC Property. Accordingly, LCL has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "LCL is the holding company of HCL. HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme becoming effective and TIHPL acquiring all the shares in the issued share capital of OUEH",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Lippo Capital Holdings Company Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Lippo Capital Holdings Company Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Lippo Capital Holdings Company Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Lippo Capital Holdings Company Limited (\"LCH\") is an intermediate holding company of HKC Property. Accordingly, LCH has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "LCH is the holding company of LCL. LCL is the holding company of HCL. HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition under the Scheme of all OUEH shares other than those held by TIHPL",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Lippo Capital Group Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Lippo Capital Group Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Lippo Capital Group Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Lippo Capital Group Limited (“LCG”) is the holding company of LCH, which in turn is an intermediate holding company of HKC Property. Accordingly, LCG has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "LCG is the holding company of LCH. LCH is the holding company of LCL. LCL is the holding company of HCL. HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of OUEH shares under the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Dr. Stephen Riady",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Dr. Stephen Riady's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Dr. Stephen Riady's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Dr. Stephen Riady holds the entire issued share capital of LCG. LCG is the holding company of LCH, which in turn is an intermediate holding company of HKC Property. Accordingly, Dr. Stephen Riady has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "Dr. Stephen Riady holds the entire issued share capital of LCG.  LCG is the holding company of LCH. LCH is the holding company of LCL. LCL is the holding company of HCL. HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which TIHPL acquired OUEH shares",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "PT Trijaya Utama Mandiri",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "PT Trijaya Utama Mandiri's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "PT Trijaya Utama Mandiri's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "PT Trijaya Utama Mandiri (“PT Trijaya”) holds more than 20% of the shares in LCL, which in turn is an intermediate holding company of HKC Property. Accordingly, PT Trijaya has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "PT Trijaya holds more than 20% of the shares in LCL. LCL is the holding company of HCL. HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of OUEH shares pursuant to the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Mr. James Tjahaja Riady",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Mr. James Tjahaja Riady's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Mr. James Tjahaja Riady's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mr. James Tjahaja Riady effectively holds all the shares of PT Trijaya. PT Trijaya holds more than 20% of the shares in LCL, which in turn is an intermediate holding company of HKC Property. Accordingly, Mr. James Tjahaja Riady has a deemed interest in the 4,443,129,206 Shares in which HKC Property has an interest.",
+    "relationship_text": "Mr. James Tjahaja Riady effectively holds all the shares of PT Trijaya. PT Trijaya holds more than 20% of the shares in LCL. LCL is the holding company of HCL. HCL is the holding company of HKC Property. HKC Property and Admiralty jointly hold LAAPL. LAAPL is the holding company of FCL. FCL is the holding company of GCAL. GCAL is the holding company of OUER.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which all OUEH shares other than those held by TIHPL were acquired",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "592236643861283"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8TU1O1JZMBJO0MIG/915248__Form%203%20ASM%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Admiralty Station Management Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Admiralty Station Management Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Admiralty Station Management Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pursuant to the scheme of arrangement (the \"Scheme\") in accordance with Section 210 of the Companies Act 1967 of Singapore as set out in the scheme document dated 16 October 2026 electronically disseminated by OUEH to the shareholders of OUEH, Treasure International Holdings Pte. Ltd. (\"TIHPL\") has acquired all the shares in the issued share capital of OUEH (the “Shares”) (other than those held by TIHPL) (the \"Transaction\"). The Scheme became effective and binding in accordance with its terms on 11 December 2026 (the \"Effective Date\"), and TIHPL accordingly has a direct interest in 4,443,129,206 Shares of OUEH. TIHPL is a wholly-owned subsidiary of OUE Limited (\"OUE\"). Accordingly, OUE has a deemed interest in the 4,443,129,206 Shares in which TIHPL has an interest. OUE is a subsidiary of Lippo ASM Asia Property Limited (“LAAPL”), which is jointly held by Admiralty Station Management Limited (“Admiralty”) and HKC Property Investment Holdings Limited (“HKC Property”). Accordingly, Admiralty has a deemed interest in the 4,443,129,206 Shares in which OUE has an interest.",
+    "relationship_text": "Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of OUEH shares by TIHPL under the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "766983466321633"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8TU1O1JZMBJO0MIG/915248__Form%203%20ASM%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Argyle Street Management Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Argyle Street Management Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Argyle Street Management Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Argyle Street Management Limited (\"ASML\") has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL. Accordingly, ASML has a deemed interest in the 4,443,129,206 Shares in which OUE has an interest.",
+    "relationship_text": "ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the Scheme under which TIHPL acquired all OUEH shares other than those it held",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "766983466321633"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8TU1O1JZMBJO0MIG/915248__Form%203%20ASM%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Argyle Street Management Holdings Limited",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Argyle Street Management Holdings Limited's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Argyle Street Management Holdings Limited's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Argyle Street Management Holdings Limited (\"ASMHL\") is the holding company of ASML. ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL. Accordingly, ASMHL has a deemed interest in the 4,443,129,206 Shares in which OUE has an interest.",
+    "relationship_text": "ASMHL is the holding company of ASML. ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "TIHPL's acquisition of all OUEH shares other than those it held pursuant to the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "766983466321633"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8TU1O1JZMBJO0MIG/915248__Form%203%20ASM%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "Kin Chan",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Kin Chan's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "Kin Chan's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kin Chan is the beneficial owner of more than 20% of the issued share capital of ASMHL, which is the holding company of ASML. ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL. Accordingly, Kin Chan has a deemed interest in the 4,443,129,206 Shares in which OUE has an interest.",
+    "relationship_text": "Kin Chan is the beneficial owner of more than 20% of the issued share capital of ASMHL. ASMHL is the holding company of ASML. ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of OUEH shares by TIHPL under the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "766983466321633"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8TU1O1JZMBJO0MIG/915248__Form%203%20ASM%20PPCF%20approved.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "V-Nee Yeh",
+    "transaction_value": 22920010,
+    "share_percentage_transaction": {
+      "total": 0.1032,
+      "deemed": 0.1032,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "deemed": {
+          "amount": 4443129206,
+          "percentage": 1.0
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "deemed": {
+          "amount": 3984729000,
+          "percentage": 0.8968
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "5WA.SI",
+    "price_per_share": [
+      {
+        "price": 0.05,
+        "amount": 458400206
+      }
+    ],
+    "holder_type": "insider",
+    "title": "V-Nee Yeh's deemed interest in OUE Healthcare Ltd rises to 100.00% from 89.68% under takeover offer",
+    "body": "V-Nee Yeh's deemed interest in OUE Healthcare Ltd moved from 89.68% to 100.00% under a takeover offer. The transaction involved 458,400,206 shares at S$0.05 per share, for a total of S$22,920,010. No shares are held directly. Total interest rises from 3,984,729,000 shares (89.68%) to 4,443,129,206 shares (100.00%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [
+      "takeover"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "V-Nee Yeh is the beneficial owner of more than 20% of the issued share capital of ASMHL, which is the holding company of ASML. ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL. Accordingly, V-Nee Yeh has a deemed interest in the 4,443,129,206 Shares in which OUE has an interest.",
+    "relationship_text": "V-Nee Yeh is the beneficial owner of more than 20% of the issued share capital of ASMHL, which is the holding company of ASML. ASML has a controlling interest in Admiralty. Admiralty and HKC Property jointly hold LAAPL. OUE is the subsidiary of LAAPL.",
+    "remarks_text": "The percentage of shareholding set out above immediately before and after the Transaction is calculated on the basis of 4,443,129,206 Shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the acquisition of OUEH shares by TIHPL pursuant to the Scheme",
+    "acting_party": null,
+    "company_name": "OUE Healthcare Ltd",
+    "transaction_reference": "766983466321633"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/6PZIPNV9349UA5FV/915241__CICT%2020261211%20Form%203_final.pdf",
+    "timestamp": "2026-12-11",
+    "transaction_type": "others",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0012,
+      "deemed": 0.0012,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 645059260,
+          "percentage": 0.0809
+        },
+        "deemed": {
+          "amount": 645059260,
+          "percentage": 0.0809
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 635892359,
+          "percentage": 0.0797
+        },
+        "deemed": {
+          "amount": 635892359,
+          "percentage": 0.0797
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C38U.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 9166901
+      }
+    ],
+    "holder_type": "institution",
+    "title": "BlackRock, Inc reports change in deemed interest in CapitaLand Integrated Commercial Trust",
+    "body": "BlackRock, Inc reported a change in deemed interest in CapitaLand Integrated Commercial Trust. The filing attributes the change to an increase in shares held as collateral. The transaction involved 9,166,901 units. No units are held directly. Total interest rises from 635,892,359 units (7.97%) to 645,059,260 units (8.09%).",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Advisors, LLC 3.BlackRock Financial Management, Inc. 4.BlackRock France SAS 5.BlackRock Investment Management, LLC 6.BlackRock Investment Management (Australia) Limited 7.BlackRock (Luxembourg) S.A. 8.BlackRock (Netherlands) B.V. 9.BlackRock Fund Managers Ltd 10.BlackRock Life Limited 11.BlackRock Asset Management Canada Limited 12.BlackRock Asset Management Ireland Limited 13.BlackRock Asset Management North Asia Limited 14.BlackRock Asset Management Schweiz AG 15.BlackRock (Singapore) Limited 16.BlackRock Advisors (UK) Limited 17.BlackRock Fund Advisors 18.BlackRock Investment Management (Taiwan) Limited 19.BlackRock International Limited 20.BlackRock Institutional Trust Company, N.A. 21.BlackRock Japan Co Ltd 22.BlackRock Investment Management (UK) Ltd 23.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "an increase in shares held as collateral",
+    "acting_party": null,
+    "company_name": "CapitaLand Integrated Commercial Trust",
+    "transaction_reference": "381413345152001"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/09YI4WKSEG01Y79N/915237__Form%201%20-%20TWC.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "others",
+    "holder_name": "Tan Wang Cheow",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 138977520,
+          "percentage": 0.2128
+        },
+        "deemed": {
+          "amount": 138977520,
+          "percentage": 0.2128
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 138977520,
+          "percentage": 0.2128
+        },
+        "deemed": {
+          "amount": 138977520,
+          "percentage": 0.2128
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "F03.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Tan Wang Cheow reports change in interest in Food Empire Holdings Ltd after share transfer",
+    "body": "Tan Wang Cheow reported a change in interest in Food Empire Holdings Ltd following a transfer of shares. The number of shares held is unchanged at 138,977,520.",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mr Tan Wang Cheow is deemed to have an interest in (i) 76,049,520 ordinary shares held by his spouse, Mdm Tan Guek Ming, (ii) 39,000,000 ordinary shares held by United Overseas Bank Nominees (Private) Limited and (iii) 23,928,000 ordinary shares held by DBS Nominees (Private) Limited.",
+    "relationship_text": null,
+    "remarks_text": "The percentage shareholdings are computed based on 653,213,178 issued shares of the Company (excluding treasury shares of 9,058,188) as at 14 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the transfer of 10,000,000 ordinary shares held by his spouse to DBS Nominees (Private) Limited",
+    "acting_party": null,
+    "company_name": "Food Empire Holdings Ltd",
+    "transaction_reference": "209893346642961"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/HK1S73EP8VWV7R9U/915235__Form%201%20-%20TGM.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "others",
+    "holder_name": "Tan Guek Ming",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0152,
+      "direct": 0.0152
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 138977520,
+          "percentage": 0.2128
+        },
+        "deemed": {
+          "amount": 127920640,
+          "percentage": 0.1958
+        },
+        "direct": {
+          "amount": 11056880,
+          "percentage": 0.017
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 138977520,
+          "percentage": 0.2128
+        },
+        "deemed": {
+          "amount": 117920640,
+          "percentage": 0.1806
+        },
+        "direct": {
+          "amount": 21056880,
+          "percentage": 0.0322
+        }
+      }
+    },
+    "symbol": "F03.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Tan Guek Ming reports change in interest in Food Empire Holdings Ltd after share transfer",
+    "body": "Tan Guek Ming reported a change in interest in Food Empire Holdings Ltd following a transfer of shares. The direct interest moved from 21,056,880 to 11,056,880 shares and the deemed interest from 117,920,640 to 127,920,640 shares. The number of shares held is unchanged at 138,977,520.",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mdm Tan Guek Ming is deemed to have an interest in (i) 62,928,000 ordinary shares held by her spouse, Mr Tan Wang Cheow and (ii) 64,992,640 ordinary shares held by DBS Nominees (Private) Limited.",
+    "relationship_text": null,
+    "remarks_text": "The percentage shareholdings are computed based on 653,213,178 issued shares of the Company (excluding treasury shares of 9,058,188) as at 14 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the transfer of 10,000,000 ordinary shares from her own name to DBS Nominees (Private) Limited",
+    "acting_party": null,
+    "company_name": "Food Empire Holdings Ltd",
+    "transaction_reference": "998893346642338"
   }
 ]
