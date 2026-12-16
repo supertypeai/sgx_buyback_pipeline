@@ -1,4 +1,31 @@
 {
+  "I99": {
+    "name": "Tafa Holding Ltd",
+    "symbol": "I99",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "education-training-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "PWPR": {
+    "name": "PWPR",
+    "symbol": "PWPR",
+    "sector": "unknown",
+    "sub_sector": "unknown",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "Q96R": {
+    "name": "Q96R",
+    "symbol": "Q96R",
+    "sector": "unknown",
+    "sub_sector": "unknown",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "BHK": {
     "name": "SIIC Environment Holdings Ltd",
     "symbol": "BHK",
@@ -175,33 +202,6 @@
       }
     ]
   },
-  "PWPR": {
-    "name": "PWPR",
-    "symbol": "PWPR",
-    "sector": "unknown",
-    "sub_sector": "unknown",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "Q96R": {
-    "name": "Q96R",
-    "symbol": "Q96R",
-    "sector": "unknown",
-    "sub_sector": "unknown",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "I99": {
-    "name": "Tafa Holding Ltd",
-    "symbol": "I99",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "education-training-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "OU8": {
     "name": "Centurion Corp Ltd",
     "symbol": "OU8",
@@ -346,6 +346,632 @@
       }
     ]
   },
+  "F86": {
+    "name": "MYP Ltd",
+    "symbol": "F86",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "BTP": {
+    "name": "Baker Technology Ltd",
+    "symbol": "BTP",
+    "sector": "energy",
+    "sub_sector": "oil-gas-operations-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "HQU": {
+    "name": "Oiltek International Ltd",
+    "symbol": "HQU",
+    "sector": "industrials",
+    "sub_sector": "industrial-machinery-parts",
+    "shareholders": [
+      {
+        "name": "Koh Brothers Eco Engineering Limited",
+        "share_amount": 97445805.0,
+        "share_percentage": 0.6814
+      },
+      {
+        "name": "OCBC Securities Private Limited",
+        "share_amount": 7664200.0,
+        "share_percentage": 0.0536
+      },
+      {
+        "name": "UOB Kay Hian Private Limited",
+        "share_amount": 5162049.0,
+        "share_percentage": 0.0361
+      },
+      {
+        "name": "Lai Weng Kay",
+        "share_amount": 2756600.0,
+        "share_percentage": 0.0193
+      },
+      {
+        "name": "Maybank Securities Pte Ltd",
+        "share_amount": 2178400.0,
+        "share_percentage": 0.0152
+      }
+    ],
+    "management": [
+      {
+        "age": null,
+        "name": "Hew Koon Chan",
+        "position": "Non-Executive Chairman and Independent Director",
+        "start_date": "2021-12-30"
+      },
+      {
+        "age": null,
+        "name": "Yong Khai Weng",
+        "position": "Executive Director and Chief Executive Officer",
+        "start_date": "2021-12-29"
+      },
+      {
+        "age": null,
+        "name": "Koh Keng Siang",
+        "position": "Non-Executive Director",
+        "start_date": "2013-02-28"
+      },
+      {
+        "age": null,
+        "name": "Bernard Wong Ee Yu",
+        "position": "Non-Executive Director",
+        "start_date": "2013-05-01"
+      },
+      {
+        "age": null,
+        "name": "Lai Wai Kit Andrew",
+        "position": "Independent Director",
+        "start_date": "2021-12-30"
+      },
+      {
+        "age": null,
+        "name": "Tan Yee Peng",
+        "position": "Independent Director",
+        "start_date": "2019-04-25"
+      },
+      {
+        "age": null,
+        "name": "Tay Tze Wen",
+        "position": "Alternate Director to Mr. Koh Keng Siang",
+        "start_date": "2023-03-01"
+      }
+    ],
+    "former_management": null
+  },
+  "1AZ": {
+    "name": "Audience Analytics Ltd",
+    "symbol": "1AZ",
+    "sector": "industrials",
+    "sub_sector": "business-employment-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "C2PU": {
+    "name": "Parkway Life Real Estate Investment Trust",
+    "symbol": "C2PU",
+    "sector": "reit",
+    "sub_sector": "reit-healthcare",
+    "shareholders": [
+      {
+        "name": "Parkway Investments Pte Ltd",
+        "share_amount": 213257000.0,
+        "share_percentage": 0.3268
+      },
+      {
+        "name": "DBSN Services Pte Ltd",
+        "share_amount": 22348881.0,
+        "share_percentage": 0.0342
+      },
+      {
+        "name": "ABN AMRO Clearing Bank NV",
+        "share_amount": 7095496.0,
+        "share_percentage": 0.0109
+      },
+      {
+        "name": "iFAST Financial Pte Ltd",
+        "share_amount": 5585092.0,
+        "share_percentage": 0.0086
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 4763910.0,
+        "share_percentage": 0.0073
+      },
+      {
+        "name": "Yean Chau Yong",
+        "share_amount": 76400,
+        "share_percentage": 0.0001
+      },
+      {
+        "name": "Parkway Trust Management Limited",
+        "share_amount": 1516268,
+        "share_percentage": 0.00232
+      }
+    ],
+    "management": [
+      {
+        "age": 67,
+        "name": "Robin Hu Yee Cheng",
+        "position": "Independent Director and Chairman of the Board of Directors and Member of the Audit and Risk Committee",
+        "start_date": "2025-07-01"
+      },
+      {
+        "age": 64,
+        "name": "Theresa Goh Cheng Keow",
+        "position": "Independent Director and Chairman of the Nominating and Remuneration Committee and Member of the Audit and Risk Committee",
+        "start_date": "2024-10-25"
+      },
+      {
+        "age": 67,
+        "name": "Eng-Kwok Seat Moey",
+        "position": "Independent Director and Chairman of the Audit and Risk Committee and Member of the Nominating and Remuneration Committee",
+        "start_date": "2025-10-20"
+      },
+      {
+        "age": 50,
+        "name": "Tomo Nagahiro",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2023-11-17"
+      },
+      {
+        "age": 65,
+        "name": "Prem Kumar Nair",
+        "position": "Non-Independent Non-Executive Director and Member of Nominating and Remuneration Committee",
+        "start_date": "2023-11-17"
+      },
+      {
+        "age": 66,
+        "name": "Muthanna Bin Abdullah",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2023-11-17"
+      },
+      {
+        "age": 51,
+        "name": "Chow Chorng Ann Peter",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2023-12-05"
+      },
+      {
+        "age": 60,
+        "name": "Yong Yean Chau",
+        "position": "Chief Executive Officer and Executive Director",
+        "start_date": "2009-01-29"
+      },
+      {
+        "age": 51,
+        "name": "Dilip Kadambi",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2026-07-14"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "66",
+        "name": "Dato' Sri Muthanna bin Abdullah",
+        "end_date": "2026-07-14",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2023-11-17"
+      },
+      {
+        "age": "54",
+        "name": "Cheah Sui Ling",
+        "end_date": "2026-02-27",
+        "position": "Independent Director, Chairperson of Audit and Risk Committee, Member of Nominating and Remuneration Committee",
+        "start_date": "2017-04-24"
+      },
+      {
+        "age": "80",
+        "name": "Ho Kian Guan",
+        "end_date": "2025-10-20",
+        "position": "Independent Director, Chairman of Board of Directors, Member of the Audit and Risk Committee",
+        "start_date": "2016-10-21"
+      },
+      {
+        "age": "72",
+        "name": "Dr Jennifer Lee Gek Choo",
+        "end_date": "2025-02-21",
+        "position": "Independent Director, Chairperson of Nominating and Remuneration Committee, Member of Audit and Risk Committee",
+        "start_date": "2016-06-30"
+      },
+      {
+        "age": "55",
+        "name": "Joerg Ayrle",
+        "end_date": "2023-10-02",
+        "position": "Non-Executive Director",
+        "start_date": "2021-04-23"
+      },
+      {
+        "age": "51",
+        "name": "Sim Heng Joo Joe (Shen Hengyi Joe)",
+        "end_date": "2023-09-28",
+        "position": "Non-Executive Director, Member of Nominating and Remuneration Committee",
+        "start_date": "2019-11-30"
+      },
+      {
+        "age": "46",
+        "name": "Liu Chen Yin",
+        "end_date": "2023-07-12",
+        "position": "Vice President, Asset Management",
+        "start_date": "2009-12-11"
+      },
+      {
+        "age": "49",
+        "name": "Dr. Kelvin Loh Chi-Keon",
+        "end_date": "2023-02-22",
+        "position": "Non-Executive Director, Member of Nominating and Remuneration Committee",
+        "start_date": "2019-10-01"
+      },
+      {
+        "age": "51",
+        "name": "Takeshi Saito",
+        "end_date": "2023-02-13",
+        "position": "Non-Executive Director",
+        "start_date": "2021-08-11"
+      }
+    ]
+  },
+  "AVP": {
+    "name": "AvePoint Inc",
+    "symbol": "AVP",
+    "sector": "technology",
+    "sub_sector": "hardware-electronics",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "YK9": {
+    "name": "YKGI Ltd",
+    "symbol": "YK9",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "restaurants-food-retail",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "TCPD": {
+    "name": "CP All PCL DRC",
+    "symbol": "TCPD",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-retail-production",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "N02": {
+    "name": "NSL Ltd",
+    "symbol": "N02",
+    "sector": "basic-materials",
+    "sub_sector": "building-materials",
+    "shareholders": [
+      {
+        "name": "Ytl Cement Singapore Pte Ltd",
+        "share_amount": 330493875.0,
+        "share_percentage": 0.8847
+      },
+      {
+        "name": "Maybank Securities Pte Ltd",
+        "share_amount": 15043934.0,
+        "share_percentage": 0.0403
+      },
+      {
+        "name": "Tun Keng Hing",
+        "share_amount": 733000.0,
+        "share_percentage": 0.002
+      },
+      {
+        "name": "Lo Kai Leong @ Loh Kai Leong",
+        "share_amount": 540000.0,
+        "share_percentage": 0.0014
+      },
+      {
+        "name": "Mohan A/L Perumal",
+        "share_amount": 535300.0,
+        "share_percentage": 0.0014
+      },
+      {
+        "name": "Yang Eng Huat",
+        "share_amount": 472000.0,
+        "share_percentage": 0.0013
+      }
+    ],
+    "management": [
+      {
+        "age": null,
+        "name": "Tan Sri (Sir) Yeoh Sock Ping, PSM, KBE",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "1984-06-24"
+      },
+      {
+        "age": null,
+        "name": "Dato' Seri Yeoh Seok Hong",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2024-12-01"
+      },
+      {
+        "age": null,
+        "name": "Dato' Yeoh Seok Kian",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "null"
+      },
+      {
+        "age": null,
+        "name": "Dato' Yeoh Soo Keng",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2024-11-05"
+      },
+      {
+        "age": null,
+        "name": "Dato' Sri Yeoh Sock Siong",
+        "position": "Managing Director",
+        "start_date": "null"
+      },
+      {
+        "age": null,
+        "name": "Yeoh Pei Jen",
+        "position": "Executive Director",
+        "start_date": "null"
+      },
+      {
+        "age": null,
+        "name": "Choo Eng Chuan",
+        "position": "Lead Independent Director",
+        "start_date": "2024-11-05"
+      },
+      {
+        "age": null,
+        "name": "Anand Kumar",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2024-04-29"
+      },
+      {
+        "age": null,
+        "name": "Edmund Lee Yu Chiang",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2024-11-05"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "49",
+        "name": "Vigneswaran Sellakannu",
+        "end_date": "2024-12-31",
+        "position": "Non-Executive and Independent Director, Chairman of the Audit Committee, Chairman of the Nominating Committee, Member of the Remuneration Committee",
+        "start_date": "2024-04-29"
+      },
+      {
+        "age": "63",
+        "name": "Fu Kuo Chen David",
+        "end_date": "2024-10-25",
+        "position": "Non-Executive Director, Member of the Nominating Committee, Member of the Remuneration Committee",
+        "start_date": "2003-01-25"
+      },
+      {
+        "age": "80",
+        "name": "Ban Song Long",
+        "end_date": "2024-10-25",
+        "position": "Non-Executive Director, Member of Audit Committee",
+        "start_date": "2003-01-25"
+      },
+      {
+        "age": "77",
+        "name": "Dr Tan Tat Wai",
+        "end_date": "2024-04-29",
+        "position": "Non-Executive and Independent Director, Member of Audit Committee, Member of Nominating Committee, Member of Remuneration Committee",
+        "start_date": "1993-02-15"
+      },
+      {
+        "age": "68",
+        "name": "John Koh Tiong Lu",
+        "end_date": "2024-04-29",
+        "position": "Non-Executive and Independent Director, Chairman of Audit Committee, Member of Remuneration Committee, Member of Nominating Committee",
+        "start_date": "2003-01-30"
+      },
+      {
+        "age": "84",
+        "name": "Prof Cham Tao Soon",
+        "end_date": "2024-04-29",
+        "position": "Non-Executive and Independent Director, Chairman of the Board of Directors, Chairman of Nominating and Remuneration Committees, Member of Audit Committee",
+        "start_date": "1988-05-26"
+      },
+      {
+        "age": "66",
+        "name": "Dr Low Chin Nam",
+        "end_date": "2024-04-19",
+        "position": "Executive Director",
+        "start_date": "2016-08-01"
+      }
+    ]
+  },
+  "S59": {
+    "name": "SIA Engineering Co Ltd",
+    "symbol": "S59",
+    "sector": "infrastructures",
+    "sub_sector": "heavy-construction-transport-infrastructure",
+    "shareholders": [
+      {
+        "name": "Singapore Airlines Limited",
+        "share_amount": 870000000.0,
+        "share_percentage": 0.7782
+      },
+      {
+        "name": "DBSN Services Pte Ltd",
+        "share_amount": 13976369.0,
+        "share_percentage": 0.0125
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 3301585.0,
+        "share_percentage": 0.0029
+      },
+      {
+        "name": "Ocbc Securities Private Limited",
+        "share_amount": 1991040.0,
+        "share_percentage": 0.0017
+      },
+      {
+        "name": "Wong Ket Seong @ Wong Ket Yin",
+        "share_amount": 1500000.0,
+        "share_percentage": 0.0013
+      },
+      {
+        "name": "Chin Yau Seng",
+        "share_amount": 495193,
+        "share_percentage": 0.00044
+      }
+    ],
+    "management": [
+      {
+        "age": 66,
+        "name": "Lim Serh Ghee",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2026-01-01"
+      },
+      {
+        "age": 54,
+        "name": "Chin Yau Seng",
+        "position": "Non-Independent Director and Chief Executive Officer",
+        "start_date": "2018-10-08"
+      },
+      {
+        "age": 60,
+        "name": "Ng Chee Khern",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2025-02-01"
+      },
+      {
+        "age": 65,
+        "name": "Tang Kin Fei",
+        "position": "Chairman, Non-Executive and Independent Director",
+        "start_date": "2017-05-08"
+      },
+      {
+        "age": 69,
+        "name": "Chua Bin Hwee",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2021-04-01"
+      },
+      {
+        "age": 69,
+        "name": "Lim Kong Puay",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2021-08-01"
+      },
+      {
+        "age": 62,
+        "name": "Goh Choon Phong",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2011-01-01"
+      },
+      {
+        "age": 63,
+        "name": "Chong Chuan Neo",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2022-10-01"
+      },
+      {
+        "age": 61,
+        "name": "Tan Tze Gay",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2022-10-28"
+      },
+      {
+        "age": 53,
+        "name": "Tan Kai Ping",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2023-09-10"
+      },
+      {
+        "age": 75,
+        "name": "Tang Kin Fei",
+        "position": "Non-Executive and Non-Independent DirectorChairman, Board of DirectorsChairman, Executive CommitteeMember, Nominating Committee",
+        "start_date": "2026-07-23"
+      },
+      {
+        "age": 67,
+        "name": "Lim Sim Seng",
+        "position": "Deputy ChairmanLead Independent DirectorChairman, Compensation & HR CommitteeChairman, Nominating CommitteeMember, Executive Committee",
+        "start_date": "2026-07-23"
+      },
+      {
+        "age": "49",
+        "name": "Chua Siew Hwi",
+        "position": "Chief Financial Officer-Designate",
+        "start_date": "2027-02-01"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "61",
+        "name": "Rajendran Thampuran",
+        "end_date": "2025-05-30",
+        "position": "Independent, Non-Executive Director, Chairman, Technology Advisory Committee, Member, Audit Committee, Member, Board Safety & Risk Committee",
+        "start_date": "2016-09-01"
+      },
+      {
+        "age": "62",
+        "name": "Mak Swee Wah",
+        "end_date": "2023-09-10",
+        "position": "Non-Independent, Non-Executive Director, Member of the Nominating Committee, Member of the Board Safety & Risk Committee",
+        "start_date": "2020-04-01"
+      },
+      {
+        "age": "62",
+        "name": "Ng Chin Hwee",
+        "end_date": "2023-10-01",
+        "position": "CEO, Executive Director, Member, Executive Committee Member, Technology Advisory Committee Member, Board Sustainability Committee",
+        "start_date": "2020-04-01"
+      },
+      {
+        "age": "71",
+        "name": "Christina Hong Kwee Fong (Christina Ong)",
+        "end_date": "2023-01-01",
+        "position": "Independent, Non-Executive Director, Chairman, Nominating Committee, Chairman, Board Sustainability Committee, Member, Audit Committee",
+        "start_date": "2014-01-01"
+      },
+      {
+        "age": "70",
+        "name": "Chew Teck Soon",
+        "end_date": "2022-05-01",
+        "position": "Independent Non-Executive Director, Chairman of the Audit Committee, Member of the Executive Committee, Member of the Nominating Committee",
+        "start_date": "2013-05-01"
+      },
+      {
+        "age": "62",
+        "name": "Khiatani Manoham Ramesh (Manohar Khiatani)",
+        "end_date": "2022-04-01",
+        "position": "Independent Non-Executive Director, Chairman of the Board Safety & Risk Committee, Member of the Audit Committee",
+        "start_date": "2013-04-01"
+      },
+      {
+        "age": "63",
+        "name": "Ivan Neo Seok Kok",
+        "end_date": "2022-03-31",
+        "position": "Executive Vice President Operations",
+        "start_date": "2016-04-01"
+      },
+      {
+        "age": 65,
+        "name": "Wee Siew Kim",
+        "end_date": "2026-07-23",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2017-05-08"
+      }
+    ]
+  },
+  "42R": {
+    "name": "Jumbo Group Ltd",
+    "symbol": "42R",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "restaurants-food-retail",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "546": {
     "name": "Medtecs International Corp Ltd",
     "symbol": "546",
@@ -354,6 +980,338 @@
     "shareholders": null,
     "management": null,
     "former_management": null
+  },
+  "AW9U": {
+    "name": "First Real Estate Investment Trust",
+    "symbol": "AW9U",
+    "sector": "reit",
+    "sub_sector": "reit-healthcare",
+    "shareholders": [
+      {
+        "name": "OLH Healthcare Investments Pte Ltd",
+        "share_amount": 480000000.0,
+        "share_percentage": 0.2287
+      },
+      {
+        "name": "First Reit Management Limited",
+        "share_amount": 100820475.0,
+        "share_percentage": 0.048
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 34889981.0,
+        "share_percentage": 0.0166
+      },
+      {
+        "name": "DBSN Services Pte Ltd",
+        "share_amount": 27176247.0,
+        "share_percentage": 0.0129
+      },
+      {
+        "name": "iFAST Financial Pte Ltd",
+        "share_amount": 21337550.0,
+        "share_percentage": 0.0102
+      }
+    ],
+    "management": [
+      {
+        "age": 67,
+        "name": "Christopher James Williams",
+        "position": "Chairman and Non-Independent Non-Executive Director",
+        "start_date": "2018-10-26"
+      },
+      {
+        "age": 59,
+        "name": "Tan Kok Mian Victor",
+        "position": "Chief Executive Officer and Executive Director",
+        "start_date": "2017-05-19"
+      },
+      {
+        "age": 62,
+        "name": "Chan Peng Ee Adrian",
+        "position": "Lead Independent Director",
+        "start_date": "2018-10-26"
+      },
+      {
+        "age": 72,
+        "name": "Ferris Charles Bye",
+        "position": "Independent Director",
+        "start_date": "2018-10-26"
+      },
+      {
+        "age": 57,
+        "name": "Martin Lechner",
+        "position": "Independent Director",
+        "start_date": "2018-01-08"
+      },
+      {
+        "age": 64,
+        "name": "Minny Riady",
+        "position": "Non-Independent Non-Executive Director",
+        "start_date": "2019-04-10"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "69",
+        "name": "Tan Chuan Lye",
+        "end_date": "2026-04-05",
+        "position": "Independent Director, member of the ARC, member of the NRC",
+        "start_date": "2017-04-05"
+      }
+    ]
+  },
+  "5DM": {
+    "name": "Ying Li International Real Estate Ltd",
+    "symbol": "5DM",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "C33": {
+    "name": "Chuan Hup Holdings Ltd",
+    "symbol": "C33",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "shareholders": [
+      {
+        "name": "Morph Investments Ltd",
+        "share_amount": 5924900.0,
+        "share_percentage": 0.0069
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 4316391.0,
+        "share_percentage": 0.005
+      },
+      {
+        "name": "Lim Meng Kong",
+        "share_amount": 4220000.0,
+        "share_percentage": 0.0049
+      },
+      {
+        "name": "OCBC Securities Private Ltd",
+        "share_amount": 4005800.0,
+        "share_percentage": 0.0047
+      },
+      {
+        "name": "Leong Hein Hak",
+        "share_amount": 3250000.0,
+        "share_percentage": 0.0038
+      }
+    ],
+    "management": null,
+    "former_management": null
+  },
+  "BBW": {
+    "name": "Azeus Systems Holdings Ltd",
+    "symbol": "BBW",
+    "sector": "technology",
+    "sub_sector": "software-it-services",
+    "shareholders": [
+      {
+        "name": "MU XIA LTD",
+        "share_amount": 15300000.0,
+        "share_percentage": 0.51
+      },
+      {
+        "name": "Lee Wan Lik",
+        "share_amount": 8032132.0,
+        "share_percentage": 0.2677
+      },
+      {
+        "name": "Estate of Lam Pui Wan, Deceased",
+        "share_amount": 1400000.0,
+        "share_percentage": 0.0467
+      },
+      {
+        "name": "ABN AMRO Clearing Bank NV",
+        "share_amount": 1153147.0,
+        "share_percentage": 0.0384
+      },
+      {
+        "name": "Ong Su Pin",
+        "share_amount": 618000.0,
+        "share_percentage": 0.0206
+      }
+    ],
+    "management": [
+      {
+        "age": null,
+        "name": "Lee Wan Lik",
+        "position": "Executive Chairman and Director",
+        "start_date": "2004-05-12"
+      },
+      {
+        "age": null,
+        "name": "Michael Yap Kiam Siew",
+        "position": "Chief Executive Officer and Deputy Chairman",
+        "start_date": "2020-04-20"
+      },
+      {
+        "age": null,
+        "name": "Stephen Ho ChiMing",
+        "position": "Lead Independent Director",
+        "start_date": "2020-04-20"
+      },
+      {
+        "age": null,
+        "name": "Chee Yeow Meng",
+        "position": "Independent Director",
+        "start_date": "2023-09-06"
+      },
+      {
+        "age": null,
+        "name": "Pan Kit Kuan",
+        "position": "Independent Director",
+        "start_date": "2024-09-20"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "89",
+        "name": "Chan Ching Chuen",
+        "end_date": "2024-07-30",
+        "position": "Independent Director, Chairman of the Nominating Committee, Member of the Audit Committee, Member of the Remuneration Committee",
+        "start_date": "2008-02-01"
+      },
+      {
+        "age": "74",
+        "name": "Koji Miura",
+        "end_date": "2023-07-31",
+        "position": "Independent Director, Chairman of the Audit Committee, Member of the Remuneration Committee",
+        "start_date": "2004-09-14"
+      },
+      {
+        "age": "62",
+        "name": "Lam Pui Wan",
+        "end_date": "2022-05-06",
+        "position": "Executive Director",
+        "start_date": "2004-05-12"
+      },
+      {
+        "age": "60",
+        "name": "Lee Wan Lik",
+        "end_date": "2022-03-15",
+        "position": "Executive Chairman, member of the Nominating Committee",
+        "start_date": "2004-05-12"
+      },
+      {
+        "age": "62",
+        "name": "Mary Rose T. Tan",
+        "end_date": "2022-01-31",
+        "position": "President of Azeus Systems Philippines Limited (a wholly owned subsidiary of Azeus Systems Holdings Ltd)",
+        "start_date": "1999-10-01"
+      }
+    ]
+  },
+  "P15": {
+    "name": "Pacific Century Regional Developments Ltd",
+    "symbol": "P15",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "shareholders": [
+      {
+        "name": "Yu Poh Suan",
+        "share_amount": 6468600.0,
+        "share_percentage": 0.0024
+      },
+      {
+        "name": "Leong Chee Tong",
+        "share_amount": 6336000.0,
+        "share_percentage": 0.0024
+      },
+      {
+        "name": "Morph Investments Ltd",
+        "share_amount": 6012000.0,
+        "share_percentage": 0.0023
+      },
+      {
+        "name": "DBS Vickers Securities (Singapore) Pte Ltd",
+        "share_amount": 5761000.0,
+        "share_percentage": 0.0022
+      },
+      {
+        "name": "Peter A Allen",
+        "share_amount": 5000000.0,
+        "share_percentage": 0.0019
+      }
+    ],
+    "management": [
+      {
+        "age": null,
+        "name": "Richard Li Tzar Kai",
+        "position": "Chairman, Executive Director and Chairman of the Executive Committee",
+        "start_date": "1994-09-07"
+      },
+      {
+        "age": null,
+        "name": "Francis Yuen Tin Fan",
+        "position": "Non-Independent Non Executive Deputy Chairman",
+        "start_date": "2005-03-15"
+      },
+      {
+        "age": null,
+        "name": "Peter A. Allen",
+        "position": "Executive Director and Group Managing Director",
+        "start_date": "1997-11-01"
+      },
+      {
+        "age": null,
+        "name": "Christopher John Fossick",
+        "position": "Independent Director and Lead Independent Director",
+        "start_date": "2018-08-13"
+      },
+      {
+        "age": null,
+        "name": "Yeo Wee Kiong",
+        "position": "Independent Director",
+        "start_date": "2020-05-29"
+      },
+      {
+        "age": null,
+        "name": "Charlene Dawes",
+        "position": "Independent Director",
+        "start_date": "2022-12-05"
+      },
+      {
+        "age": null,
+        "name": "Clara Tiong Siew EE",
+        "position": "Independent Director",
+        "start_date": "2024-03-04"
+      },
+      {
+        "age": 60,
+        "name": "David John Korunic",
+        "position": "Non-Independent Non-Executive Director, Member of the Audit Committee",
+        "start_date": "2026-06-01"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "48",
+        "name": "Laura Raquel Deal-Lacey",
+        "end_date": "2024-04-16",
+        "position": "Independent Non-Executive Director, member of the Nominating Committee, member of the Remuneration Committee",
+        "start_date": "2015-02-12"
+      },
+      {
+        "age": "70",
+        "name": "Wayne Michael Verge",
+        "end_date": "2023-04-21",
+        "position": "Non-Executive Director",
+        "start_date": "2017-08-11"
+      },
+      {
+        "age": "61",
+        "name": "Frances Wong Waikwun",
+        "end_date": "2023-04-21",
+        "position": "Independent Non-Executive Director, Chairwoman of the Nominating Committee, member of the Audit Committee",
+        "start_date": "2013-06-01"
+      }
+    ]
   },
   "D05": {
     "name": "DBS Group Holdings Ltd",
@@ -535,6 +1493,165 @@
       }
     ]
   },
+  "BQD": {
+    "name": "Envictus International Holdings Ltd",
+    "symbol": "BQD",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "BHU": {
+    "name": "SUTL Enterprise Ltd",
+    "symbol": "BHU",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "AWM": {
+    "name": "Shanghai Turbo Enterprises Ltd",
+    "symbol": "AWM",
+    "sector": "industrials",
+    "sub_sector": "industrial-machinery-parts",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "G13": {
+    "name": "Genting Singapore Ltd",
+    "symbol": "G13",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "shareholders": [
+      {
+        "name": "Genting Overseas Holdings Limited",
+        "share_amount": 6353685269.0,
+        "share_percentage": 0.5257
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 324359267.0,
+        "share_percentage": 0.0268
+      },
+      {
+        "name": "DBSN Services Pte Ltd",
+        "share_amount": 319731084.0,
+        "share_percentage": 0.0265
+      },
+      {
+        "name": "OCBC Securities Private Limited",
+        "share_amount": 155275128.0,
+        "share_percentage": 0.0128
+      },
+      {
+        "name": "CGS International Securities Singapore Pte Ltd",
+        "share_amount": 84681577.0,
+        "share_percentage": 0.007
+      }
+    ],
+    "management": [
+      {
+        "age": 71,
+        "name": "Winston Hauw Sze Shiung",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2020-07-31"
+      },
+      {
+        "age": 65,
+        "name": "Tan Wah Yeow",
+        "position": "Lead Independent Director",
+        "start_date": "2017-11-01"
+      },
+      {
+        "age": 74,
+        "name": "Tan Sri Lim Kok Thay",
+        "position": "Executive Chairman and Acting Chief Executive Officer",
+        "start_date": "1986-10-24"
+      },
+      {
+        "age": 70,
+        "name": "Jonathan Asherson",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2017-05-12"
+      },
+      {
+        "age": 62,
+        "name": "Wong Chien Chien",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2024-05-01"
+      },
+      {
+        "age": 68,
+        "name": "Helen Chen",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2026-03-01"
+      },
+      {
+        "age": 67,
+        "name": "Chong Kin Leong",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2026-03-01"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "50",
+        "name": "Nanami Kasasaki",
+        "end_date": "2025-07-31",
+        "position": "CCO of the Company, Director of RWS",
+        "start_date": "2019-06-01"
+      },
+      {
+        "age": "69",
+        "name": "Tan Hee Teck",
+        "end_date": "2025-05-31",
+        "position": "CEO, Director of the Company, Chairman, CEO, Director of RWS",
+        "start_date": "2022-05-01"
+      },
+      {
+        "age": "63",
+        "name": "Chan Swee Liang Carolina",
+        "end_date": "2025-04-14",
+        "position": "Lead Independent Director, Chairman of the Nominating Committee, Member of the Audit and Risk Committee",
+        "start_date": "2018-05-01"
+      },
+      {
+        "age": "65",
+        "name": "Andrew MacDonald",
+        "end_date": "2024-11-01",
+        "position": "Director, Chief Casino Officer of RWS",
+        "start_date": "2024-02-22"
+      },
+      {
+        "age": "50",
+        "name": "Lam Yi Young",
+        "end_date": "2023-06-30",
+        "position": "Deputy Chief Executive Officer of RWS",
+        "start_date": "2023-01-01"
+      }
+    ]
+  },
+  "MET": {
+    "name": "Metasurface Technologies Holdings Ltd",
+    "symbol": "MET",
+    "sector": "industrials",
+    "sub_sector": "industrial-machinery-parts",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "C76": {
+    "name": "Creative Technology Ltd",
+    "symbol": "C76",
+    "sector": "technology",
+    "sub_sector": "hardware-electronics",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "XZL": {
     "name": "Acrophyte Hospitality Trust",
     "symbol": "XZL",
@@ -549,6 +1666,195 @@
     "symbol": "Q0X",
     "sector": "industrials",
     "sub_sector": "engineering-construction-building-products",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "J69U": {
+    "name": "Frasers Centrepoint Trust",
+    "symbol": "J69U",
+    "sector": "reit",
+    "sub_sector": "reit-retail",
+    "shareholders": [
+      {
+        "name": "Frasers Property Retail Trust Holdings Pte Ltd",
+        "share_amount": 658417517.0,
+        "share_percentage": 0.3236
+      },
+      {
+        "name": "Frasers Centrepoint Asset Management Ltd",
+        "share_amount": 117093850.0,
+        "share_percentage": 0.0575
+      },
+      {
+        "name": "DBSN Services Pte Ltd",
+        "share_amount": 109154954.0,
+        "share_percentage": 0.0536
+      },
+      {
+        "name": "ABN AMRO Clearing Bank NV",
+        "share_amount": 19160686.0,
+        "share_percentage": 0.0094
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 15242256.0,
+        "share_percentage": 0.0075
+      },
+      {
+        "name": "Richard Ng",
+        "share_amount": 440833,
+        "share_percentage": 0.00022
+      }
+    ],
+    "management": [
+      {
+        "age": 67,
+        "name": "Koh Choon Fah",
+        "position": "Chairman, Non-Executive and Independent Director",
+        "start_date": "2019-10-01"
+      },
+      {
+        "age": 64,
+        "name": "Ho Chee Hwee, Simon",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2017-02-09"
+      },
+      {
+        "age": 63,
+        "name": "Ho Kin San",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2023-07-18"
+      },
+      {
+        "age": 65,
+        "name": "Soon Su Lin",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2022-03-01"
+      },
+      {
+        "age": 54,
+        "name": "Tan Siew Peng (Darren)",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2023-09-26"
+      },
+      {
+        "age": "55",
+        "name": "Tan Wee Hsien",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2026-12-01"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "66",
+        "name": "Ho Chai Seng",
+        "end_date": "2026-06-29",
+        "position": "Non-Executive and Independent Director, Chairman, Nominating and Remuneration Committee, Member, Audit, Risk and Compliance Committee",
+        "start_date": "2017-06-30"
+      },
+      {
+        "age": "49",
+        "name": "Tan Loo Ming Audrey",
+        "end_date": "2024-08-09",
+        "position": "Chief Financial Officer",
+        "start_date": "2021-07-24"
+      },
+      {
+        "age": "82",
+        "name": "Cheong Choong Kong",
+        "end_date": "2023-11-01",
+        "position": "Chairman, Non-Executive and Independent Director, member of the ARCC, member of the NRC",
+        "start_date": "2016-05-18"
+      },
+      {
+        "age": "58",
+        "name": "Low Chee Wah",
+        "end_date": "2024-01-01",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2020-01-03"
+      },
+      {
+        "age": "61",
+        "name": "Christopher Tang Kok Kai",
+        "end_date": "2022-01-01",
+        "position": "Non-Executive and Non-Independent Director, member of the Nominating and Remuneration Committee",
+        "start_date": "2006-01-27"
+      }
+    ]
+  },
+  "WPC": {
+    "name": "Vallianz Holdings Ltd",
+    "symbol": "WPC",
+    "sector": "industrials",
+    "sub_sector": "supply-chain-freight-infrastructure",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "585": {
+    "name": "Asian Micro Holdings Ltd",
+    "symbol": "585",
+    "sector": "energy",
+    "sub_sector": "oil-gas-operations-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "NEX": {
+    "name": "Reclaims Global Ltd",
+    "symbol": "NEX",
+    "sector": "industrials",
+    "sub_sector": "waste-management-pollution-control",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "5HV": {
+    "name": "Koh Brothers Eco Engineering Ltd",
+    "symbol": "5HV",
+    "sector": "industrials",
+    "sub_sector": "engineering-construction-building-products",
+    "shareholders": [
+      {
+        "name": "Koh Brothers Group Ltd",
+        "share_amount": 1544627607.0,
+        "share_percentage": 0.548
+      },
+      {
+        "name": "Penta-Ocean Construction Co Ltd",
+        "share_amount": 810000000.0,
+        "share_percentage": 0.287
+      },
+      {
+        "name": "Lai Weng Kay",
+        "share_amount": 39894600.0,
+        "share_percentage": 0.014
+      },
+      {
+        "name": "Koh Keng Siang",
+        "share_amount": 15234800.0,
+        "share_percentage": 0.005
+      },
+      {
+        "name": "UOB Kay Hian Ltd",
+        "share_amount": 10485310.0,
+        "share_percentage": 0.004
+      },
+      {
+        "name": "Shin Yong Seub",
+        "share_amount": 1644020,
+        "share_percentage": 0.00058
+      }
+    ],
+    "management": null,
+    "former_management": null
+  },
+  "43E": {
+    "name": "VCPlus Ltd",
+    "symbol": "43E",
+    "sector": "industrials",
+    "sub_sector": "business-employment-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -657,6 +1963,24 @@
         "start_date": "2017-06-01"
       }
     ]
+  },
+  "Y06": {
+    "name": "Green Build Technology Ltd",
+    "symbol": "Y06",
+    "sector": "industrials",
+    "sub_sector": "engineering-construction-building-products",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "5FX": {
+    "name": "New Wave Holdings Ltd",
+    "symbol": "5FX",
+    "sector": "basic-materials",
+    "sub_sector": "metals-mining",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
   },
   "S08": {
     "name": "Singapore Post Ltd",
@@ -1211,20 +2535,20 @@
       }
     ]
   },
-  "F86": {
-    "name": "MYP Ltd",
-    "symbol": "F86",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "40T": {
     "name": "ISEC Healthcare Ltd",
     "symbol": "40T",
     "sector": "healthcare",
     "sub_sector": "healthcare-facilities-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "S29": {
+    "name": "Stamford Tyres Corp Ltd",
+    "symbol": "S29",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "automotive",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -1356,6 +2680,24 @@
         "start_date": "2017-11-16"
       }
     ]
+  },
+  "BFK": {
+    "name": "Pharmesis International Ltd",
+    "symbol": "BFK",
+    "sector": "healthcare",
+    "sub_sector": "pharmaceuticals-research",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "N32": {
+    "name": "Nippecraft Ltd",
+    "symbol": "N32",
+    "sector": "basic-materials",
+    "sub_sector": "paper-forest-products",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
   },
   "M03": {
     "name": "Miyoshi Ltd",
@@ -1508,6 +2850,170 @@
       }
     ]
   },
+  "G92": {
+    "name": "China Aviation Oil (Singapore) Corp Ltd",
+    "symbol": "G92",
+    "sector": "energy",
+    "sub_sector": "oil-gas-operations-services",
+    "shareholders": [
+      {
+        "name": "China National Aviation Fuel Group Limited",
+        "share_amount": 441332912.0,
+        "share_percentage": 0.5131
+      },
+      {
+        "name": "BP Investments Asia Limited",
+        "share_amount": 173476942.0,
+        "share_percentage": 0.2017
+      },
+      {
+        "name": "DBSN Services Pte Ltd",
+        "share_amount": 9317245.0,
+        "share_percentage": 0.0108
+      },
+      {
+        "name": "Maybank Securities Pte Ltd",
+        "share_amount": 8621953.0,
+        "share_percentage": 0.01
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 4474647.0,
+        "share_percentage": 0.0052
+      },
+      {
+        "name": "OCBC Securities Private Limited",
+        "share_amount": 3870933.0,
+        "share_percentage": 0.005
+      },
+      {
+        "name": "iFAST Financial Pte Ltd",
+        "share_amount": 3370239.0,
+        "share_percentage": 0.004
+      }
+    ],
+    "management": [
+      {
+        "age": 58,
+        "name": "Xu Guohong",
+        "position": "Executive Chairman",
+        "start_date": "2025-08-14"
+      },
+      {
+        "age": 57,
+        "name": "Teo Ser Luck",
+        "position": "Lead Independent Director",
+        "start_date": "2019-04-24"
+      },
+      {
+        "age": 52,
+        "name": "Zhang Yuchen",
+        "position": "Non-Executive, Non-Independent Director",
+        "start_date": "2020-11-01"
+      },
+      {
+        "age": 61,
+        "name": "Shi Lei",
+        "position": "Non-Executive, Non-Independent Director",
+        "start_date": "2021-09-01"
+      },
+      {
+        "age": 56,
+        "name": "Lin Yi",
+        "position": "Chief Executive Officer/Executive Director",
+        "start_date": "2023-03-15"
+      },
+      {
+        "age": 71,
+        "name": "Hee Theng Fong",
+        "position": "Independent Director",
+        "start_date": "2019-04-24"
+      },
+      {
+        "age": 48,
+        "name": "Fu Xingran",
+        "position": "Non-Executive, Independent Director",
+        "start_date": "2021-09-30"
+      },
+      {
+        "age": 57,
+        "name": "Jeffrey Goh Mau Seong",
+        "position": "Non-Executive, Independent Director",
+        "start_date": "2021-12-31"
+      },
+      {
+        "age": 56,
+        "name": "Richard Yang Minghui",
+        "position": "Non-Executive, Non-Independent Director",
+        "start_date": "2021-05-31"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "63",
+        "name": "Doreen Nah",
+        "end_date": "2025-12-01",
+        "position": "Company Secretary, General Counsel, Head of Legal & Compliance",
+        "start_date": "2007-05-11"
+      },
+      {
+        "age": "53",
+        "name": "Shi Yanliang",
+        "end_date": "2025-08-14",
+        "position": "Executive Chairman",
+        "start_date": "2023-12-15"
+      },
+      {
+        "age": "58",
+        "name": "Gong Feng",
+        "end_date": "2023-12-15",
+        "position": "Non-Executive, Non-Independent Chairman, Non-Independent Director",
+        "start_date": "2020-12-09"
+      },
+      {
+        "age": "59",
+        "name": "Wang Yanjun",
+        "end_date": "2023-03-15",
+        "position": "Executive Director",
+        "start_date": "2018-02-05"
+      },
+      {
+        "age": "54",
+        "name": "Xu Guohong",
+        "end_date": "2022-09-15",
+        "position": "Chief Financial Officer",
+        "start_date": "2017-12-11"
+      },
+      {
+        "age": "59",
+        "name": "Wang Yanjun",
+        "end_date": "2022-09-15",
+        "position": "Chief Executive Officer, Executive Director",
+        "start_date": "2018-09-12"
+      },
+      {
+        "age": "63",
+        "name": "Conrad F.J. Clifford",
+        "end_date": "2021-12-31",
+        "position": "Non-Executive, Independent Director, Chairman of Remuneration Committee, Member of Nominating Committee, Member of Risk Management Committee",
+        "start_date": "2021-02-19"
+      },
+      {
+        "age": "69",
+        "name": "Li Runsheng",
+        "end_date": "2021-09-30",
+        "position": "Non-Executive, Independent Director, Chairman of Nominating Committee, Member of Audit Committee, Member of Remuneration Committee",
+        "start_date": "2014-04-24"
+      },
+      {
+        "age": "53",
+        "name": "Li Yongji",
+        "end_date": "2021-09-01",
+        "position": "Non-Executive, Non-Independent Director, Vice Chairman of AC and Risk Management Committee, Member of NC",
+        "start_date": "2018-02-05"
+      }
+    ]
+  },
   "42F": {
     "name": "Totm Technologies Ltd",
     "symbol": "42F",
@@ -1656,15 +3162,6 @@
         "start_date": "2006-05-31"
       }
     ]
-  },
-  "BTP": {
-    "name": "Baker Technology Ltd",
-    "symbol": "BTP",
-    "sector": "energy",
-    "sub_sector": "oil-gas-operations-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
   },
   "WJP": {
     "name": "Vicom Ltd",
@@ -1817,6 +3314,15 @@
     "symbol": "BAZ",
     "sector": "basic-materials",
     "sub_sector": "building-materials",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "5PF": {
+    "name": "Jason Marine Group Ltd",
+    "symbol": "5PF",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -2128,83 +3634,214 @@
     "management": null,
     "former_management": null
   },
-  "HQU": {
-    "name": "Oiltek International Ltd",
-    "symbol": "HQU",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
+  "AJ2": {
+    "name": "Ouhua Energy Holdings Ltd",
+    "symbol": "AJ2",
+    "sector": "utilities",
+    "sub_sector": "utilities-regulated",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "TQ5": {
+    "name": "Frasers Property Ltd",
+    "symbol": "TQ5",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-diversified",
     "shareholders": [
       {
-        "name": "Koh Brothers Eco Engineering Limited",
-        "share_amount": 97445805.0,
-        "share_percentage": 0.6814
+        "name": "DBS Vickers Securities (Singapore) Pte Ltd",
+        "share_amount": 22502410.0,
+        "share_percentage": 0.0057
       },
       {
-        "name": "OCBC Securities Private Limited",
-        "share_amount": 7664200.0,
-        "share_percentage": 0.0536
+        "name": "UOB Kay Hian Pte Ltd",
+        "share_amount": 11570271.0,
+        "share_percentage": 0.0029
       },
       {
-        "name": "UOB Kay Hian Private Limited",
-        "share_amount": 5162049.0,
-        "share_percentage": 0.0361
+        "name": "Wong Ghan Or Wong Shi Hao",
+        "share_amount": 9832404.0,
+        "share_percentage": 0.0025
       },
       {
-        "name": "Lai Weng Kay",
-        "share_amount": 2756600.0,
-        "share_percentage": 0.0193
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 6631325.0,
+        "share_percentage": 0.0017
       },
       {
-        "name": "Maybank Securities Pte Ltd",
-        "share_amount": 2178400.0,
-        "share_percentage": 0.0152
+        "name": "OCBC Securities Private Ltd",
+        "share_amount": 4961481.0,
+        "share_percentage": 0.0013
       }
     ],
     "management": [
       {
-        "age": null,
-        "name": "Hew Koon Chan",
-        "position": "Non-Executive Chairman and Independent Director",
-        "start_date": "2021-12-30"
+        "age": 78,
+        "name": "Chumpol NaLamlieng",
+        "position": "Non-Executive and Independent Chairman",
+        "start_date": "2025-02-08"
       },
       {
-        "age": null,
-        "name": "Yong Khai Weng",
-        "position": "Executive Director and Chief Executive Officer",
-        "start_date": "2021-12-29"
+        "age": 47,
+        "name": "Panote Sirivadhanabhakdi",
+        "position": "Group Chief Executive Officer Executive and Non-Independent Director",
+        "start_date": "2013-03-08"
       },
       {
-        "age": null,
-        "name": "Koh Keng Siang",
-        "position": "Non-Executive Director",
-        "start_date": "2013-02-28"
+        "age": 73,
+        "name": "Chin Yoke Choong",
+        "position": "Non-Executive and Lead Independent Director",
+        "start_date": "2022-09-19"
       },
       {
-        "age": null,
-        "name": "Bernard Wong Ee Yu",
-        "position": "Non-Executive Director",
-        "start_date": "2013-05-01"
+        "age": 59,
+        "name": "Pramoad Phornprapha",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2022-10-17"
       },
       {
-        "age": null,
-        "name": "Lai Wai Kit Andrew",
-        "position": "Independent Director",
-        "start_date": "2021-12-30"
+        "age": 59,
+        "name": "Nithinart Sinthudeacha",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2025-02-08"
       },
       {
-        "age": null,
-        "name": "Tan Yee Peng",
-        "position": "Independent Director",
-        "start_date": "2019-04-25"
+        "age": 57,
+        "name": "Phau Yee Meng Pearlyn",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2025-04-02"
       },
       {
-        "age": null,
-        "name": "Tay Tze Wen",
-        "position": "Alternate Director to Mr. Koh Keng Siang",
-        "start_date": "2023-03-01"
+        "age": 72,
+        "name": "David Wong See Hong",
+        "position": "Non-Executive and Independent Director",
+        "start_date": "2023-07-05"
+      },
+      {
+        "age": 78,
+        "name": "Wee Joo Yeow",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2014-03-10"
+      },
+      {
+        "age": 50,
+        "name": "Thapana Sirivadhanabhakdi",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2023-01-01"
+      },
+      {
+        "age": 54,
+        "name": "Prapakon Thongtheppairot",
+        "position": "Non-Executive and Non-Independent Director",
+        "start_date": "2025-11-10"
+      },
+      {
+        "age": "46",
+        "name": "Jaikumar Kamlesh Mirpuri",
+        "position": "CEO, Frasers Property Industrial",
+        "start_date": "2027-01-11"
+      },
+      {
+        "age": "54",
+        "name": "Kulaya Tantitemit",
+        "position": "Non-Executive and Independent Director of FPL",
+        "start_date": "2026-12-07"
       }
     ],
-    "former_management": null
+    "former_management": [
+      {
+        "age": "71",
+        "name": "Sithichai Chaikriangkrai",
+        "end_date": "2025-08-01",
+        "position": "Non-Executive and Non-Independent Director, member of the AC, member of the Exco, member of the SRMC of FPL",
+        "start_date": "2013-08-07"
+      },
+      {
+        "age": "76",
+        "name": "Siripen Sitasuwan",
+        "end_date": "2025-04-02",
+        "position": "Non-Executive and Independent Director, member of the Audit Committee of FPL",
+        "start_date": "2022-10-17"
+      },
+      {
+        "age": "67",
+        "name": "Tan Pheng Hock",
+        "end_date": "2025-02-08",
+        "position": "Non-Executive and Independent Director, member of the Sustainability and Risk Management Committee of FPL",
+        "start_date": "2017-03-20"
+      },
+      {
+        "age": "80",
+        "name": "Charoen Sirivadhanabhakdi",
+        "end_date": "2025-02-08",
+        "position": "Chairman of the Board, Non-Executive and Non-Independent Director",
+        "start_date": "2013-10-25"
+      },
+      {
+        "age": "47",
+        "name": "Anthony Boyd",
+        "end_date": "2024-02-01",
+        "position": "Chief Executive Officer, Frasers Property Australia",
+        "start_date": "2020-10-01"
+      },
+      {
+        "age": "52",
+        "name": "Chia Khong Shoong",
+        "end_date": "2024-03-01",
+        "position": "Group Chief Corporate Officer",
+        "start_date": "2016-07-01"
+      },
+      {
+        "age": "79",
+        "name": "Khunying Wanna Sirivadhanabhakdi",
+        "end_date": "2023-03-17",
+        "position": "Non-Executive and Non-Independent Vice-Chairman of the Board",
+        "start_date": "2014-01-07"
+      },
+      {
+        "age": "59",
+        "name": "Chotiphat Bijananda",
+        "end_date": "2023-01-01",
+        "position": "Non-Executive and Non-Independent Director, Chairman of the SRMC, Vice Chairman of the Exco, member of the NC of FPL",
+        "start_date": "2013-03-08"
+      },
+      {
+        "age": "64",
+        "name": "Weerawong Chittmittrapap",
+        "end_date": "2023-01-01",
+        "position": "Non-Executive and Non-Independent Director, Chairman of the NC, member of the SRMC of FPL",
+        "start_date": "2013-10-25"
+      },
+      {
+        "age": "76",
+        "name": "Philip Eng Heng Nee",
+        "end_date": "2023-01-01",
+        "position": "Non-Executive and Non-Independent Director, Chairman of the RC, member of the Exco of FPL",
+        "start_date": "2013-10-25"
+      },
+      {
+        "age": "76",
+        "name": "Chan Heng Wing",
+        "end_date": "2023-01-01",
+        "position": "Non-Executive and Non-Independent Director, member of the NC, member of the RC, member of the SRMC of FPL",
+        "start_date": "2013-10-25"
+      },
+      {
+        "age": "70",
+        "name": "Charles Mak Ming Ying",
+        "end_date": "2023-01-01",
+        "position": "Non-Executive and Non-Independent Director, Vice Chairman of the Exco, member of the RC, member of the NC, member of the SRMC of FPL",
+        "start_date": "2013-10-25"
+      },
+      {
+        "age": "48",
+        "name": "Uten Lohachitpitaks",
+        "end_date": "2022-01-01",
+        "position": "Group Chief Investment Officer",
+        "start_date": "2013-10-01"
+      }
+    ]
   },
   "FHH": {
     "name": "FHH",
@@ -2747,15 +4384,6 @@
       }
     ]
   },
-  "Y06": {
-    "name": "Green Build Technology Ltd",
-    "symbol": "Y06",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "O5RU": {
     "name": "AIMS APAC REIT",
     "symbol": "O5RU",
@@ -2824,12 +4452,6 @@
         "start_date": "2023-02-01"
       },
       {
-        "age": "47",
-        "name": "Lim Joo Lee",
-        "position": "Chief Executive Officer",
-        "start_date": "2026-10-01"
-      },
-      {
         "age": "42",
         "name": "Ong Zhi Hao Gary",
         "position": "Chief Financial Officer and Company Secretary",
@@ -2871,6 +4493,13 @@
         "end_date": "2026-12-14",
         "position": "Chief Executive Officer",
         "start_date": "2021-10-23"
+      },
+      {
+        "age": "47",
+        "name": "Lim Joo Lee",
+        "end_date": "2026-12-14",
+        "position": "Chief Executive Officer",
+        "start_date": "2021-10-23"
       }
     ]
   },
@@ -2879,6 +4508,15 @@
     "symbol": "RXS",
     "sector": "industrials",
     "sub_sector": "supply-chain-freight-infrastructure",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "KJ5": {
+    "name": "BBR Holdings (S) Ltd",
+    "symbol": "KJ5",
+    "sector": "industrials",
+    "sub_sector": "engineering-construction-building-products",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -3155,15 +4793,6 @@
       }
     ]
   },
-  "BFK": {
-    "name": "Pharmesis International Ltd",
-    "symbol": "BFK",
-    "sector": "healthcare",
-    "sub_sector": "pharmaceuticals-research",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "CJLU": {
     "name": "NetLink NBN Trust",
     "symbol": "CJLU",
@@ -3423,15 +5052,6 @@
         "start_date": "2021-05-08"
       }
     ]
-  },
-  "1AZ": {
-    "name": "Audience Analytics Ltd",
-    "symbol": "1AZ",
-    "sector": "industrials",
-    "sub_sector": "business-employment-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
   },
   "U96": {
     "name": "Sembcorp Industries Ltd",
@@ -4178,6 +5798,15 @@
     "management": null,
     "former_management": null
   },
+  "5HG": {
+    "name": "Edition Ltd",
+    "symbol": "5HG",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "42E": {
     "name": "Choo Chiang Holdings Ltd",
     "symbol": "42E",
@@ -4381,15 +6010,6 @@
     "symbol": "43B",
     "sector": "industrials",
     "sub_sector": "rental-leasing-security-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "AJ2": {
-    "name": "Ouhua Energy Holdings Ltd",
-    "symbol": "AJ2",
-    "sector": "utilities",
-    "sub_sector": "utilities-regulated",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -4986,24 +6606,6 @@
     "management": null,
     "former_management": null
   },
-  "KJ5": {
-    "name": "BBR Holdings (S) Ltd",
-    "symbol": "KJ5",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "AVP": {
-    "name": "AvePoint Inc",
-    "symbol": "AVP",
-    "sector": "technology",
-    "sub_sector": "hardware-electronics",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "BEH": {
     "name": "China International Holdings Ltd",
     "symbol": "BEH",
@@ -5018,6 +6620,15 @@
     "symbol": "41B",
     "sector": "industrials",
     "sub_sector": "engineering-construction-building-products",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "B49": {
+    "name": "World Precision Machinery Ltd",
+    "symbol": "B49",
+    "sector": "industrials",
+    "sub_sector": "industrial-machinery-parts",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -5187,9 +6798,9 @@
     "management": null,
     "former_management": null
   },
-  "YK9": {
-    "name": "YKGI Ltd",
-    "symbol": "YK9",
+  "5KI": {
+    "name": "Soup Holdings Ltd",
+    "symbol": "5KI",
     "sector": "consumer-cyclicals",
     "sub_sector": "restaurants-food-retail",
     "shareholders": null,
@@ -5294,15 +6905,6 @@
         "start_date": "2009-06-01"
       }
     ]
-  },
-  "TCPD": {
-    "name": "CP All PCL DRC",
-    "symbol": "TCPD",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-beverage-retail-production",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
   },
   "B58": {
     "name": "Banyan Tree Holdings Ltd",
@@ -5580,150 +7182,14 @@
     "management": null,
     "former_management": null
   },
-  "N02": {
-    "name": "NSL Ltd",
-    "symbol": "N02",
-    "sector": "basic-materials",
-    "sub_sector": "building-materials",
-    "shareholders": [
-      {
-        "name": "Ytl Cement Singapore Pte Ltd",
-        "share_amount": 330493875.0,
-        "share_percentage": 0.8847
-      },
-      {
-        "name": "Maybank Securities Pte Ltd",
-        "share_amount": 15043934.0,
-        "share_percentage": 0.0403
-      },
-      {
-        "name": "Tun Keng Hing",
-        "share_amount": 733000.0,
-        "share_percentage": 0.002
-      },
-      {
-        "name": "Lo Kai Leong @ Loh Kai Leong",
-        "share_amount": 540000.0,
-        "share_percentage": 0.0014
-      },
-      {
-        "name": "Mohan A/L Perumal",
-        "share_amount": 535300.0,
-        "share_percentage": 0.0014
-      },
-      {
-        "name": "Yang Eng Huat",
-        "share_amount": 472000.0,
-        "share_percentage": 0.0013
-      }
-    ],
-    "management": [
-      {
-        "age": null,
-        "name": "Tan Sri (Sir) Yeoh Sock Ping, PSM, KBE",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "1984-06-24"
-      },
-      {
-        "age": null,
-        "name": "Dato' Seri Yeoh Seok Hong",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2024-12-01"
-      },
-      {
-        "age": null,
-        "name": "Dato' Yeoh Seok Kian",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "null"
-      },
-      {
-        "age": null,
-        "name": "Dato' Yeoh Soo Keng",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2024-11-05"
-      },
-      {
-        "age": null,
-        "name": "Dato' Sri Yeoh Sock Siong",
-        "position": "Managing Director",
-        "start_date": "null"
-      },
-      {
-        "age": null,
-        "name": "Yeoh Pei Jen",
-        "position": "Executive Director",
-        "start_date": "null"
-      },
-      {
-        "age": null,
-        "name": "Choo Eng Chuan",
-        "position": "Lead Independent Director",
-        "start_date": "2024-11-05"
-      },
-      {
-        "age": null,
-        "name": "Anand Kumar",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2024-04-29"
-      },
-      {
-        "age": null,
-        "name": "Edmund Lee Yu Chiang",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2024-11-05"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "49",
-        "name": "Vigneswaran Sellakannu",
-        "end_date": "2024-12-31",
-        "position": "Non-Executive and Independent Director, Chairman of the Audit Committee, Chairman of the Nominating Committee, Member of the Remuneration Committee",
-        "start_date": "2024-04-29"
-      },
-      {
-        "age": "63",
-        "name": "Fu Kuo Chen David",
-        "end_date": "2024-10-25",
-        "position": "Non-Executive Director, Member of the Nominating Committee, Member of the Remuneration Committee",
-        "start_date": "2003-01-25"
-      },
-      {
-        "age": "80",
-        "name": "Ban Song Long",
-        "end_date": "2024-10-25",
-        "position": "Non-Executive Director, Member of Audit Committee",
-        "start_date": "2003-01-25"
-      },
-      {
-        "age": "77",
-        "name": "Dr Tan Tat Wai",
-        "end_date": "2024-04-29",
-        "position": "Non-Executive and Independent Director, Member of Audit Committee, Member of Nominating Committee, Member of Remuneration Committee",
-        "start_date": "1993-02-15"
-      },
-      {
-        "age": "68",
-        "name": "John Koh Tiong Lu",
-        "end_date": "2024-04-29",
-        "position": "Non-Executive and Independent Director, Chairman of Audit Committee, Member of Remuneration Committee, Member of Nominating Committee",
-        "start_date": "2003-01-30"
-      },
-      {
-        "age": "84",
-        "name": "Prof Cham Tao Soon",
-        "end_date": "2024-04-29",
-        "position": "Non-Executive and Independent Director, Chairman of the Board of Directors, Chairman of Nominating and Remuneration Committees, Member of Audit Committee",
-        "start_date": "1988-05-26"
-      },
-      {
-        "age": "66",
-        "name": "Dr Low Chin Nam",
-        "end_date": "2024-04-19",
-        "position": "Executive Director",
-        "start_date": "2016-08-01"
-      }
-    ]
+  "LMS": {
+    "name": "Lms Compliance Ltd",
+    "symbol": "LMS",
+    "sector": "industrials",
+    "sub_sector": "business-employment-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
   },
   "KUX": {
     "name": "OIO Holdings Ltd",
@@ -5733,86 +7199,6 @@
     "shareholders": null,
     "management": null,
     "former_management": null
-  },
-  "AW9U": {
-    "name": "First Real Estate Investment Trust",
-    "symbol": "AW9U",
-    "sector": "reit",
-    "sub_sector": "reit-healthcare",
-    "shareholders": [
-      {
-        "name": "OLH Healthcare Investments Pte Ltd",
-        "share_amount": 480000000.0,
-        "share_percentage": 0.2287
-      },
-      {
-        "name": "First Reit Management Limited",
-        "share_amount": 100820475.0,
-        "share_percentage": 0.048
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 34889981.0,
-        "share_percentage": 0.0166
-      },
-      {
-        "name": "DBSN Services Pte Ltd",
-        "share_amount": 27176247.0,
-        "share_percentage": 0.0129
-      },
-      {
-        "name": "iFAST Financial Pte Ltd",
-        "share_amount": 21337550.0,
-        "share_percentage": 0.0102
-      }
-    ],
-    "management": [
-      {
-        "age": 67,
-        "name": "Christopher James Williams",
-        "position": "Chairman and Non-Independent Non-Executive Director",
-        "start_date": "2018-10-26"
-      },
-      {
-        "age": 59,
-        "name": "Tan Kok Mian Victor",
-        "position": "Chief Executive Officer and Executive Director",
-        "start_date": "2017-05-19"
-      },
-      {
-        "age": 62,
-        "name": "Chan Peng Ee Adrian",
-        "position": "Lead Independent Director",
-        "start_date": "2018-10-26"
-      },
-      {
-        "age": 72,
-        "name": "Ferris Charles Bye",
-        "position": "Independent Director",
-        "start_date": "2018-10-26"
-      },
-      {
-        "age": 57,
-        "name": "Martin Lechner",
-        "position": "Independent Director",
-        "start_date": "2018-01-08"
-      },
-      {
-        "age": 64,
-        "name": "Minny Riady",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2019-04-10"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "69",
-        "name": "Tan Chuan Lye",
-        "end_date": "2026-04-05",
-        "position": "Independent Director, member of the ARC, member of the NRC",
-        "start_date": "2017-04-05"
-      }
-    ]
   },
   "EH5": {
     "name": "United Overseas Australia Ltd",
@@ -5964,15 +7350,6 @@
     "management": null,
     "former_management": null
   },
-  "5HG": {
-    "name": "Edition Ltd",
-    "symbol": "5HG",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-beverage-production",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "Y8E": {
     "name": "Samurai 2K Aerosol Ltd",
     "symbol": "Y8E",
@@ -5987,6 +7364,15 @@
     "symbol": "JFQ",
     "sector": "energy",
     "sub_sector": "oil-gas-operations-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "5VC": {
+    "name": "Kori Holdings Ltd",
+    "symbol": "5VC",
+    "sector": "industrials",
+    "sub_sector": "engineering-construction-building-products",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -6809,15 +8195,6 @@
     "management": null,
     "former_management": null
   },
-  "B49": {
-    "name": "World Precision Machinery Ltd",
-    "symbol": "B49",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "T12": {
     "name": "Tat Seng Packaging Group Ltd",
     "symbol": "T12",
@@ -6923,56 +8300,12 @@
     "management": null,
     "former_management": null
   },
-  "5KI": {
-    "name": "Soup Holdings Ltd",
-    "symbol": "5KI",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "restaurants-food-retail",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "C70": {
     "name": "City Developments Ltd Pref",
     "symbol": "C70",
     "sector": "properties-real-estate",
     "sub_sector": "real-estate-development",
     "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "C33": {
-    "name": "Chuan Hup Holdings Ltd",
-    "symbol": "C33",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-development",
-    "shareholders": [
-      {
-        "name": "Morph Investments Ltd",
-        "share_amount": 5924900.0,
-        "share_percentage": 0.0069
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 4316391.0,
-        "share_percentage": 0.005
-      },
-      {
-        "name": "Lim Meng Kong",
-        "share_amount": 4220000.0,
-        "share_percentage": 0.0049
-      },
-      {
-        "name": "OCBC Securities Private Ltd",
-        "share_amount": 4005800.0,
-        "share_percentage": 0.0047
-      },
-      {
-        "name": "Leong Hein Hak",
-        "share_amount": 3250000.0,
-        "share_percentage": 0.0038
-      }
-    ],
     "management": null,
     "former_management": null
   },
@@ -6985,11 +8318,11 @@
     "management": null,
     "former_management": null
   },
-  "BQD": {
-    "name": "Envictus International Holdings Ltd",
-    "symbol": "BQD",
+  "5EV": {
+    "name": "Hosen Group Ltd",
+    "symbol": "5EV",
     "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-beverage-production",
+    "sub_sector": "food-distribution",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -7147,15 +8480,6 @@
         "start_date": "2023-05-01"
       }
     ]
-  },
-  "LMS": {
-    "name": "Lms Compliance Ltd",
-    "symbol": "LMS",
-    "sector": "industrials",
-    "sub_sector": "business-employment-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
   },
   "BDX": {
     "name": "GSH Corp Ltd",
@@ -7533,120 +8857,6 @@
     "management": null,
     "former_management": null
   },
-  "G13": {
-    "name": "Genting Singapore Ltd",
-    "symbol": "G13",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "hotels-resorts-leisure",
-    "shareholders": [
-      {
-        "name": "Genting Overseas Holdings Limited",
-        "share_amount": 6353685269.0,
-        "share_percentage": 0.5257
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 324359267.0,
-        "share_percentage": 0.0268
-      },
-      {
-        "name": "DBSN Services Pte Ltd",
-        "share_amount": 319731084.0,
-        "share_percentage": 0.0265
-      },
-      {
-        "name": "OCBC Securities Private Limited",
-        "share_amount": 155275128.0,
-        "share_percentage": 0.0128
-      },
-      {
-        "name": "CGS International Securities Singapore Pte Ltd",
-        "share_amount": 84681577.0,
-        "share_percentage": 0.007
-      }
-    ],
-    "management": [
-      {
-        "age": 71,
-        "name": "Winston Hauw Sze Shiung",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2020-07-31"
-      },
-      {
-        "age": 65,
-        "name": "Tan Wah Yeow",
-        "position": "Lead Independent Director",
-        "start_date": "2017-11-01"
-      },
-      {
-        "age": 74,
-        "name": "Tan Sri Lim Kok Thay",
-        "position": "Executive Chairman and Acting Chief Executive Officer",
-        "start_date": "1986-10-24"
-      },
-      {
-        "age": 70,
-        "name": "Jonathan Asherson",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2017-05-12"
-      },
-      {
-        "age": 62,
-        "name": "Wong Chien Chien",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2024-05-01"
-      },
-      {
-        "age": 68,
-        "name": "Helen Chen",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2026-03-01"
-      },
-      {
-        "age": 67,
-        "name": "Chong Kin Leong",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2026-03-01"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "50",
-        "name": "Nanami Kasasaki",
-        "end_date": "2025-07-31",
-        "position": "CCO of the Company, Director of RWS",
-        "start_date": "2019-06-01"
-      },
-      {
-        "age": "69",
-        "name": "Tan Hee Teck",
-        "end_date": "2025-05-31",
-        "position": "CEO, Director of the Company, Chairman, CEO, Director of RWS",
-        "start_date": "2022-05-01"
-      },
-      {
-        "age": "63",
-        "name": "Chan Swee Liang Carolina",
-        "end_date": "2025-04-14",
-        "position": "Lead Independent Director, Chairman of the Nominating Committee, Member of the Audit and Risk Committee",
-        "start_date": "2018-05-01"
-      },
-      {
-        "age": "65",
-        "name": "Andrew MacDonald",
-        "end_date": "2024-11-01",
-        "position": "Director, Chief Casino Officer of RWS",
-        "start_date": "2024-02-22"
-      },
-      {
-        "age": "50",
-        "name": "Lam Yi Young",
-        "end_date": "2023-06-30",
-        "position": "Deputy Chief Executive Officer of RWS",
-        "start_date": "2023-01-01"
-      }
-    ]
-  },
   "E27": {
     "name": "The Place Holdings Ltd",
     "symbol": "E27",
@@ -7655,108 +8865,6 @@
     "shareholders": null,
     "management": null,
     "former_management": null
-  },
-  "BBW": {
-    "name": "Azeus Systems Holdings Ltd",
-    "symbol": "BBW",
-    "sector": "technology",
-    "sub_sector": "software-it-services",
-    "shareholders": [
-      {
-        "name": "MU XIA LTD",
-        "share_amount": 15300000.0,
-        "share_percentage": 0.51
-      },
-      {
-        "name": "Lee Wan Lik",
-        "share_amount": 8032132.0,
-        "share_percentage": 0.2677
-      },
-      {
-        "name": "Estate of Lam Pui Wan, Deceased",
-        "share_amount": 1400000.0,
-        "share_percentage": 0.0467
-      },
-      {
-        "name": "ABN AMRO Clearing Bank NV",
-        "share_amount": 1153147.0,
-        "share_percentage": 0.0384
-      },
-      {
-        "name": "Ong Su Pin",
-        "share_amount": 618000.0,
-        "share_percentage": 0.0206
-      }
-    ],
-    "management": [
-      {
-        "age": null,
-        "name": "Lee Wan Lik",
-        "position": "Executive Chairman and Director",
-        "start_date": "2004-05-12"
-      },
-      {
-        "age": null,
-        "name": "Michael Yap Kiam Siew",
-        "position": "Chief Executive Officer and Deputy Chairman",
-        "start_date": "2020-04-20"
-      },
-      {
-        "age": null,
-        "name": "Stephen Ho ChiMing",
-        "position": "Lead Independent Director",
-        "start_date": "2020-04-20"
-      },
-      {
-        "age": null,
-        "name": "Chee Yeow Meng",
-        "position": "Independent Director",
-        "start_date": "2023-09-06"
-      },
-      {
-        "age": null,
-        "name": "Pan Kit Kuan",
-        "position": "Independent Director",
-        "start_date": "2024-09-20"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "89",
-        "name": "Chan Ching Chuen",
-        "end_date": "2024-07-30",
-        "position": "Independent Director, Chairman of the Nominating Committee, Member of the Audit Committee, Member of the Remuneration Committee",
-        "start_date": "2008-02-01"
-      },
-      {
-        "age": "74",
-        "name": "Koji Miura",
-        "end_date": "2023-07-31",
-        "position": "Independent Director, Chairman of the Audit Committee, Member of the Remuneration Committee",
-        "start_date": "2004-09-14"
-      },
-      {
-        "age": "62",
-        "name": "Lam Pui Wan",
-        "end_date": "2022-05-06",
-        "position": "Executive Director",
-        "start_date": "2004-05-12"
-      },
-      {
-        "age": "60",
-        "name": "Lee Wan Lik",
-        "end_date": "2022-03-15",
-        "position": "Executive Chairman, member of the Nominating Committee",
-        "start_date": "2004-05-12"
-      },
-      {
-        "age": "62",
-        "name": "Mary Rose T. Tan",
-        "end_date": "2022-01-31",
-        "position": "President of Azeus Systems Philippines Limited (a wholly owned subsidiary of Azeus Systems Holdings Ltd)",
-        "start_date": "1999-10-01"
-      }
-    ]
   },
   "DU4": {
     "name": "Mermaid Maritime PCL",
@@ -7772,121 +8880,6 @@
     "symbol": "9QX",
     "sector": "healthcare",
     "sub_sector": "healthcare-facilities-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "P15": {
-    "name": "Pacific Century Regional Developments Ltd",
-    "symbol": "P15",
-    "sector": "financial-services",
-    "sub_sector": "asset-management-investment",
-    "shareholders": [
-      {
-        "name": "Yu Poh Suan",
-        "share_amount": 6468600.0,
-        "share_percentage": 0.0024
-      },
-      {
-        "name": "Leong Chee Tong",
-        "share_amount": 6336000.0,
-        "share_percentage": 0.0024
-      },
-      {
-        "name": "Morph Investments Ltd",
-        "share_amount": 6012000.0,
-        "share_percentage": 0.0023
-      },
-      {
-        "name": "DBS Vickers Securities (Singapore) Pte Ltd",
-        "share_amount": 5761000.0,
-        "share_percentage": 0.0022
-      },
-      {
-        "name": "Peter A Allen",
-        "share_amount": 5000000.0,
-        "share_percentage": 0.0019
-      }
-    ],
-    "management": [
-      {
-        "age": null,
-        "name": "Richard Li Tzar Kai",
-        "position": "Chairman, Executive Director and Chairman of the Executive Committee",
-        "start_date": "1994-09-07"
-      },
-      {
-        "age": null,
-        "name": "Francis Yuen Tin Fan",
-        "position": "Non-Independent Non Executive Deputy Chairman",
-        "start_date": "2005-03-15"
-      },
-      {
-        "age": null,
-        "name": "Peter A. Allen",
-        "position": "Executive Director and Group Managing Director",
-        "start_date": "1997-11-01"
-      },
-      {
-        "age": null,
-        "name": "Christopher John Fossick",
-        "position": "Independent Director and Lead Independent Director",
-        "start_date": "2018-08-13"
-      },
-      {
-        "age": null,
-        "name": "Yeo Wee Kiong",
-        "position": "Independent Director",
-        "start_date": "2020-05-29"
-      },
-      {
-        "age": null,
-        "name": "Charlene Dawes",
-        "position": "Independent Director",
-        "start_date": "2022-12-05"
-      },
-      {
-        "age": null,
-        "name": "Clara Tiong Siew EE",
-        "position": "Independent Director",
-        "start_date": "2024-03-04"
-      },
-      {
-        "age": 60,
-        "name": "David John Korunic",
-        "position": "Non-Independent Non-Executive Director, Member of the Audit Committee",
-        "start_date": "2026-06-01"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "48",
-        "name": "Laura Raquel Deal-Lacey",
-        "end_date": "2024-04-16",
-        "position": "Independent Non-Executive Director, member of the Nominating Committee, member of the Remuneration Committee",
-        "start_date": "2015-02-12"
-      },
-      {
-        "age": "70",
-        "name": "Wayne Michael Verge",
-        "end_date": "2023-04-21",
-        "position": "Non-Executive Director",
-        "start_date": "2017-08-11"
-      },
-      {
-        "age": "61",
-        "name": "Frances Wong Waikwun",
-        "end_date": "2023-04-21",
-        "position": "Independent Non-Executive Director, Chairwoman of the Nominating Committee, member of the Audit Committee",
-        "start_date": "2013-06-01"
-      }
-    ]
-  },
-  "5VC": {
-    "name": "Kori Holdings Ltd",
-    "symbol": "5VC",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -8177,6 +9170,15 @@
     "management": null,
     "former_management": null
   },
+  "XJB": {
+    "name": "GHY Culture & Media Holding Co Ltd",
+    "symbol": "XJB",
+    "sector": "communication-services",
+    "sub_sector": "media-entertainment",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "1V3": {
     "name": "Mooreast Holdings Ltd",
     "symbol": "1V3",
@@ -8344,6 +9346,15 @@
     "management": null,
     "former_management": null
   },
+  "BXE": {
+    "name": "CDW Holding Ltd",
+    "symbol": "BXE",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "A33": {
     "name": "Southern Archipelago Ltd",
     "symbol": "A33",
@@ -8353,142 +9364,11 @@
     "management": null,
     "former_management": null
   },
-  "J69U": {
-    "name": "Frasers Centrepoint Trust",
-    "symbol": "J69U",
-    "sector": "reit",
-    "sub_sector": "reit-retail",
-    "shareholders": [
-      {
-        "name": "Frasers Property Retail Trust Holdings Pte Ltd",
-        "share_amount": 658417517.0,
-        "share_percentage": 0.3236
-      },
-      {
-        "name": "Frasers Centrepoint Asset Management Ltd",
-        "share_amount": 117093850.0,
-        "share_percentage": 0.0575
-      },
-      {
-        "name": "DBSN Services Pte Ltd",
-        "share_amount": 109154954.0,
-        "share_percentage": 0.0536
-      },
-      {
-        "name": "ABN AMRO Clearing Bank NV",
-        "share_amount": 19160686.0,
-        "share_percentage": 0.0094
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 15242256.0,
-        "share_percentage": 0.0075
-      },
-      {
-        "name": "Richard Ng",
-        "share_amount": 440833,
-        "share_percentage": 0.00022
-      }
-    ],
-    "management": [
-      {
-        "age": 67,
-        "name": "Koh Choon Fah",
-        "position": "Chairman, Non-Executive and Independent Director",
-        "start_date": "2019-10-01"
-      },
-      {
-        "age": 64,
-        "name": "Ho Chee Hwee, Simon",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2017-02-09"
-      },
-      {
-        "age": 63,
-        "name": "Ho Kin San",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2023-07-18"
-      },
-      {
-        "age": 65,
-        "name": "Soon Su Lin",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2022-03-01"
-      },
-      {
-        "age": 54,
-        "name": "Tan Siew Peng (Darren)",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2023-09-26"
-      },
-      {
-        "age": "55",
-        "name": "Tan Wee Hsien",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2026-12-01"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "66",
-        "name": "Ho Chai Seng",
-        "end_date": "2026-06-29",
-        "position": "Non-Executive and Independent Director, Chairman, Nominating and Remuneration Committee, Member, Audit, Risk and Compliance Committee",
-        "start_date": "2017-06-30"
-      },
-      {
-        "age": "49",
-        "name": "Tan Loo Ming Audrey",
-        "end_date": "2024-08-09",
-        "position": "Chief Financial Officer",
-        "start_date": "2021-07-24"
-      },
-      {
-        "age": "82",
-        "name": "Cheong Choong Kong",
-        "end_date": "2023-11-01",
-        "position": "Chairman, Non-Executive and Independent Director, member of the ARCC, member of the NRC",
-        "start_date": "2016-05-18"
-      },
-      {
-        "age": "58",
-        "name": "Low Chee Wah",
-        "end_date": "2024-01-01",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2020-01-03"
-      },
-      {
-        "age": "61",
-        "name": "Christopher Tang Kok Kai",
-        "end_date": "2022-01-01",
-        "position": "Non-Executive and Non-Independent Director, member of the Nominating and Remuneration Committee",
-        "start_date": "2006-01-27"
-      }
-    ]
-  },
   "C04": {
     "name": "Casa Holdings Ltd",
     "symbol": "C04",
     "sector": "consumer-cyclicals",
     "sub_sector": "furnishings-fixtures-appliances",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "5EV": {
-    "name": "Hosen Group Ltd",
-    "symbol": "5EV",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-distribution",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "585": {
-    "name": "Asian Micro Holdings Ltd",
-    "symbol": "585",
-    "sector": "energy",
-    "sub_sector": "oil-gas-operations-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -8511,6 +9391,15 @@
     "management": null,
     "former_management": null
   },
+  "BQC": {
+    "name": "A-Smart Holdings Ltd",
+    "symbol": "BQC",
+    "sector": "industrials",
+    "sub_sector": "business-employment-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "43F": {
     "name": "AcroMeta Group Ltd",
     "symbol": "43F",
@@ -8525,15 +9414,6 @@
     "symbol": "AYN",
     "sector": "technology",
     "sub_sector": "semiconductors-equipment",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "MET": {
-    "name": "Metasurface Technologies Holdings Ltd",
-    "symbol": "MET",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -8679,15 +9559,6 @@
     "management": null,
     "former_management": null
   },
-  "XJB": {
-    "name": "GHY Culture & Media Holding Co Ltd",
-    "symbol": "XJB",
-    "sector": "communication-services",
-    "sub_sector": "media-entertainment",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "9SY": {
     "name": "9SY",
     "symbol": "9SY",
@@ -8702,15 +9573,6 @@
     "symbol": "BKX",
     "sector": "industrials",
     "sub_sector": "industrial-machinery-parts",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "C76": {
-    "name": "Creative Technology Ltd",
-    "symbol": "C76",
-    "sector": "technology",
-    "sub_sector": "hardware-electronics",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -8937,15 +9799,6 @@
       }
     ]
   },
-  "BXE": {
-    "name": "CDW Holding Ltd",
-    "symbol": "BXE",
-    "sector": "technology",
-    "sub_sector": "semiconductors-equipment",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "42L": {
     "name": "Taka Jewellery Holdings Ltd",
     "symbol": "42L",
@@ -8964,29 +9817,11 @@
     "management": null,
     "former_management": null
   },
-  "NEX": {
-    "name": "Reclaims Global Ltd",
-    "symbol": "NEX",
-    "sector": "industrials",
-    "sub_sector": "waste-management-pollution-control",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "BLZ": {
     "name": "Advanced Holdings Ltd",
     "symbol": "BLZ",
     "sector": "energy",
     "sub_sector": "oil-gas-operations-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "BQC": {
-    "name": "A-Smart Holdings Ltd",
-    "symbol": "BQC",
-    "sector": "industrials",
-    "sub_sector": "business-employment-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -9053,43 +9888,12 @@
     "management": null,
     "former_management": null
   },
-  "5HV": {
-    "name": "Koh Brothers Eco Engineering Ltd",
-    "symbol": "5HV",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
-    "shareholders": [
-      {
-        "name": "Koh Brothers Group Ltd",
-        "share_amount": 1544627607.0,
-        "share_percentage": 0.548
-      },
-      {
-        "name": "Penta-Ocean Construction Co Ltd",
-        "share_amount": 810000000.0,
-        "share_percentage": 0.287
-      },
-      {
-        "name": "Lai Weng Kay",
-        "share_amount": 39894600.0,
-        "share_percentage": 0.014
-      },
-      {
-        "name": "Koh Keng Siang",
-        "share_amount": 15234800.0,
-        "share_percentage": 0.005
-      },
-      {
-        "name": "UOB Kay Hian Ltd",
-        "share_amount": 10485310.0,
-        "share_percentage": 0.004
-      },
-      {
-        "name": "Shin Yong Seub",
-        "share_amount": 1644020,
-        "share_percentage": 0.00058
-      }
-    ],
+  "BKZ": {
+    "name": "Suntar Eco-City Ltd",
+    "symbol": "BKZ",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-beverage-production",
+    "shareholders": null,
     "management": null,
     "former_management": null
   },
@@ -9260,6 +10064,15 @@
     "symbol": "1C0",
     "sector": "properties-real-estate",
     "sub_sector": "real-estate-development",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "BAI": {
+    "name": "Digilife Technologies Ltd",
+    "symbol": "BAI",
+    "sector": "communication-services",
+    "sub_sector": "telecom-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -9711,15 +10524,6 @@
       }
     ]
   },
-  "BKZ": {
-    "name": "Suntar Eco-City Ltd",
-    "symbol": "BKZ",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-beverage-production",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "594": {
     "name": "CapAllianz Holdings Ltd",
     "symbol": "594",
@@ -9845,24 +10649,6 @@
     "symbol": "UD1U",
     "sector": "reit",
     "sub_sector": "reit-diversified",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "5FX": {
-    "name": "New Wave Holdings Ltd",
-    "symbol": "5FX",
-    "sector": "basic-materials",
-    "sub_sector": "metals-mining",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "BAI": {
-    "name": "Digilife Technologies Ltd",
-    "symbol": "BAI",
-    "sector": "communication-services",
-    "sub_sector": "telecom-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -10001,11 +10787,11 @@
       }
     ]
   },
-  "BHU": {
-    "name": "SUTL Enterprise Ltd",
-    "symbol": "BHU",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "hotels-resorts-leisure",
+  "M11": {
+    "name": "Manufacturing Integration Technology Ltd",
+    "symbol": "M11",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -10015,15 +10801,6 @@
     "symbol": "8YY",
     "sector": "healthcare",
     "sub_sector": "pharmaceuticals-research",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "S29": {
-    "name": "Stamford Tyres Corp Ltd",
-    "symbol": "S29",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "automotive",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -10078,15 +10855,6 @@
         "share_percentage": 0.0323
       }
     ],
-    "management": null,
-    "former_management": null
-  },
-  "N32": {
-    "name": "Nippecraft Ltd",
-    "symbol": "N32",
-    "sector": "basic-materials",
-    "sub_sector": "paper-forest-products",
-    "shareholders": null,
     "management": null,
     "former_management": null
   },
@@ -10195,15 +10963,6 @@
     "symbol": "WKS",
     "sector": "communication-services",
     "sub_sector": "media-entertainment",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "M11": {
-    "name": "Manufacturing Integration Technology Ltd",
-    "symbol": "M11",
-    "sector": "technology",
-    "sub_sector": "semiconductors-equipment",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -10696,6 +11455,15 @@
     "management": null,
     "former_management": null
   },
+  "42N": {
+    "name": "IPS Securex Holdings Ltd",
+    "symbol": "42N",
+    "sector": "industrials",
+    "sub_sector": "rental-leasing-security-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "V3M": {
     "name": "Metech International Ltd",
     "symbol": "V3M",
@@ -10713,170 +11481,6 @@
     "shareholders": null,
     "management": null,
     "former_management": null
-  },
-  "G92": {
-    "name": "China Aviation Oil (Singapore) Corp Ltd",
-    "symbol": "G92",
-    "sector": "energy",
-    "sub_sector": "oil-gas-operations-services",
-    "shareholders": [
-      {
-        "name": "China National Aviation Fuel Group Limited",
-        "share_amount": 441332912.0,
-        "share_percentage": 0.5131
-      },
-      {
-        "name": "BP Investments Asia Limited",
-        "share_amount": 173476942.0,
-        "share_percentage": 0.2017
-      },
-      {
-        "name": "DBSN Services Pte Ltd",
-        "share_amount": 9317245.0,
-        "share_percentage": 0.0108
-      },
-      {
-        "name": "Maybank Securities Pte Ltd",
-        "share_amount": 8621953.0,
-        "share_percentage": 0.01
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 4474647.0,
-        "share_percentage": 0.0052
-      },
-      {
-        "name": "OCBC Securities Private Limited",
-        "share_amount": 3870933.0,
-        "share_percentage": 0.005
-      },
-      {
-        "name": "iFAST Financial Pte Ltd",
-        "share_amount": 3370239.0,
-        "share_percentage": 0.004
-      }
-    ],
-    "management": [
-      {
-        "age": 58,
-        "name": "Xu Guohong",
-        "position": "Executive Chairman",
-        "start_date": "2025-08-14"
-      },
-      {
-        "age": 57,
-        "name": "Teo Ser Luck",
-        "position": "Lead Independent Director",
-        "start_date": "2019-04-24"
-      },
-      {
-        "age": 52,
-        "name": "Zhang Yuchen",
-        "position": "Non-Executive, Non-Independent Director",
-        "start_date": "2020-11-01"
-      },
-      {
-        "age": 61,
-        "name": "Shi Lei",
-        "position": "Non-Executive, Non-Independent Director",
-        "start_date": "2021-09-01"
-      },
-      {
-        "age": 56,
-        "name": "Lin Yi",
-        "position": "Chief Executive Officer/Executive Director",
-        "start_date": "2023-03-15"
-      },
-      {
-        "age": 71,
-        "name": "Hee Theng Fong",
-        "position": "Independent Director",
-        "start_date": "2019-04-24"
-      },
-      {
-        "age": 48,
-        "name": "Fu Xingran",
-        "position": "Non-Executive, Independent Director",
-        "start_date": "2021-09-30"
-      },
-      {
-        "age": 57,
-        "name": "Jeffrey Goh Mau Seong",
-        "position": "Non-Executive, Independent Director",
-        "start_date": "2021-12-31"
-      },
-      {
-        "age": 56,
-        "name": "Richard Yang Minghui",
-        "position": "Non-Executive, Non-Independent Director",
-        "start_date": "2021-05-31"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "63",
-        "name": "Doreen Nah",
-        "end_date": "2025-12-01",
-        "position": "Company Secretary, General Counsel, Head of Legal & Compliance",
-        "start_date": "2007-05-11"
-      },
-      {
-        "age": "53",
-        "name": "Shi Yanliang",
-        "end_date": "2025-08-14",
-        "position": "Executive Chairman",
-        "start_date": "2023-12-15"
-      },
-      {
-        "age": "58",
-        "name": "Gong Feng",
-        "end_date": "2023-12-15",
-        "position": "Non-Executive, Non-Independent Chairman, Non-Independent Director",
-        "start_date": "2020-12-09"
-      },
-      {
-        "age": "59",
-        "name": "Wang Yanjun",
-        "end_date": "2023-03-15",
-        "position": "Executive Director",
-        "start_date": "2018-02-05"
-      },
-      {
-        "age": "54",
-        "name": "Xu Guohong",
-        "end_date": "2022-09-15",
-        "position": "Chief Financial Officer",
-        "start_date": "2017-12-11"
-      },
-      {
-        "age": "59",
-        "name": "Wang Yanjun",
-        "end_date": "2022-09-15",
-        "position": "Chief Executive Officer, Executive Director",
-        "start_date": "2018-09-12"
-      },
-      {
-        "age": "63",
-        "name": "Conrad F.J. Clifford",
-        "end_date": "2021-12-31",
-        "position": "Non-Executive, Independent Director, Chairman of Remuneration Committee, Member of Nominating Committee, Member of Risk Management Committee",
-        "start_date": "2021-02-19"
-      },
-      {
-        "age": "69",
-        "name": "Li Runsheng",
-        "end_date": "2021-09-30",
-        "position": "Non-Executive, Independent Director, Chairman of Nominating Committee, Member of Audit Committee, Member of Remuneration Committee",
-        "start_date": "2014-04-24"
-      },
-      {
-        "age": "53",
-        "name": "Li Yongji",
-        "end_date": "2021-09-01",
-        "position": "Non-Executive, Non-Independent Director, Vice Chairman of AC and Risk Management Committee, Member of NC",
-        "start_date": "2018-02-05"
-      }
-    ]
   },
   "BIX": {
     "name": "Ellipsiz Ltd",
@@ -11132,15 +11736,6 @@
         "start_date": "2017-07-28"
       }
     ]
-  },
-  "42N": {
-    "name": "IPS Securex Holdings Ltd",
-    "symbol": "42N",
-    "sector": "industrials",
-    "sub_sector": "rental-leasing-security-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
   },
   "BSL": {
     "name": "Raffles Medical Group Ltd",
@@ -11425,6 +12020,15 @@
       }
     ]
   },
+  "1F3": {
+    "name": "Aspen (Group) Holdings Ltd",
+    "symbol": "1F3",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "KYB": {
     "name": "Food Innovators Holdings Ltd",
     "symbol": "KYB",
@@ -11547,11 +12151,11 @@
       }
     ]
   },
-  "5PF": {
-    "name": "Jason Marine Group Ltd",
-    "symbol": "5PF",
+  "Y3D": {
+    "name": "mDR Ltd",
+    "symbol": "Y3D",
     "sector": "technology",
-    "sub_sector": "communication-instruments",
+    "sub_sector": "hardware-electronics",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -11827,29 +12431,11 @@
       }
     ]
   },
-  "1F3": {
-    "name": "Aspen (Group) Holdings Ltd",
-    "symbol": "1F3",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-development",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "BBP": {
     "name": "Hor Kew Corp Ltd",
     "symbol": "BBP",
     "sector": "industrials",
     "sub_sector": "engineering-construction-building-products",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "Y3D": {
-    "name": "mDR Ltd",
-    "symbol": "Y3D",
-    "sector": "technology",
-    "sub_sector": "hardware-electronics",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -12154,6 +12740,15 @@
     "management": null,
     "former_management": null
   },
+  "AAJ": {
+    "name": "Sunmoon Food Co Ltd",
+    "symbol": "AAJ",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-distribution",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "PRH": {
     "name": "Livingstone Health Holdings Ltd",
     "symbol": "PRH",
@@ -12162,6 +12757,108 @@
     "shareholders": null,
     "management": null,
     "former_management": null
+  },
+  "ADN": {
+    "name": "First Sponsor Group Ltd",
+    "symbol": "ADN",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "shareholders": [
+      {
+        "name": "Republic Hotels & Resorts Limited",
+        "share_amount": 351436987.0,
+        "share_percentage": 0.3111
+      },
+      {
+        "name": "First Sponsor Capital Limited",
+        "share_amount": 344121000.0,
+        "share_percentage": 0.3046
+      },
+      {
+        "name": "Tai Tak Asia Properties Ltd",
+        "share_amount": 57244770.0,
+        "share_percentage": 0.0507
+      },
+      {
+        "name": "Phillip Securities Pte Ltd",
+        "share_amount": 49883650.0,
+        "share_percentage": 0.0442
+      },
+      {
+        "name": "M&C Hospitality International Limited",
+        "share_amount": 44138222.0,
+        "share_percentage": 0.0391
+      }
+    ],
+    "management": [
+      {
+        "age": 74,
+        "name": "Ho Han Leong Calvin",
+        "position": "Non-Executive Chairman",
+        "start_date": "2007-10-01"
+      },
+      {
+        "age": 64,
+        "name": "Ho Han Khoon Alvin",
+        "position": "Alternate Director to Non-Executive Chairman",
+        "start_date": "2014-05-19"
+      },
+      {
+        "age": 55,
+        "name": "Neo Teck Pheng",
+        "position": "Group Chief Executive Officer and Executive Director",
+        "start_date": "2007-10-01"
+      },
+      {
+        "age": 52,
+        "name": "Tan Yee Peng",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2023-03-15"
+      },
+      {
+        "age": 62,
+        "name": "Low Beng Lan",
+        "position": "Independent Non-Executive Director",
+        "start_date": "2024-03-15"
+      }
+    ],
+    "former_management": [
+      {
+        "age": "45",
+        "name": "Kingston Kwek Eik Huih",
+        "end_date": "2026-08-02",
+        "position": "Non-Executive Director",
+        "start_date": "2019-03-05"
+      },
+      {
+        "age": "55",
+        "name": "Wee Guan Oei Desmond",
+        "end_date": "2026-04-27",
+        "position": "Lead Independent Director, Chairman of the Nominating Committee, Chairman of the Remuneration Committee",
+        "start_date": "2017-02-06"
+      },
+      {
+        "age": "52",
+        "name": "Yee Chia Hsing",
+        "end_date": "2024-04-25",
+        "position": "Lead Independent Director, Member of Nominating Committee",
+        "start_date": "2014-05-19"
+      },
+      {
+        "age": "68",
+        "name": "Ting Ping Ee Joan Maria",
+        "end_date": "2024-04-25",
+        "position": "Independent Director, Chairperson of the Nominating Committee, Member of the Remuneration Committee, Member of the Audit and Risk Committee",
+        "start_date": "2014-05-19"
+      },
+      {
+        "age": "51",
+        "name": "Yee Chia Hsing",
+        "end_date": "2023-03-15",
+        "position": "Lead Independent Director, Chairman of Audit and Risk Committee, Member of the Nominating Committee",
+        "start_date": "2014-05-19"
+      }
+    ]
   },
   "8YZ": {
     "name": "Yangzijiang Maritime Development Ltd",
@@ -12235,206 +12932,6 @@
         "end_date": "2026-03-20",
         "position": "Financial Controller",
         "start_date": "2025-10-31"
-      }
-    ]
-  },
-  "TQ5": {
-    "name": "Frasers Property Ltd",
-    "symbol": "TQ5",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-diversified",
-    "shareholders": [
-      {
-        "name": "DBS Vickers Securities (Singapore) Pte Ltd",
-        "share_amount": 22502410.0,
-        "share_percentage": 0.0057
-      },
-      {
-        "name": "UOB Kay Hian Pte Ltd",
-        "share_amount": 11570271.0,
-        "share_percentage": 0.0029
-      },
-      {
-        "name": "Wong Ghan Or Wong Shi Hao",
-        "share_amount": 9832404.0,
-        "share_percentage": 0.0025
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 6631325.0,
-        "share_percentage": 0.0017
-      },
-      {
-        "name": "OCBC Securities Private Ltd",
-        "share_amount": 4961481.0,
-        "share_percentage": 0.0013
-      }
-    ],
-    "management": [
-      {
-        "age": 78,
-        "name": "Chumpol NaLamlieng",
-        "position": "Non-Executive and Independent Chairman",
-        "start_date": "2025-02-08"
-      },
-      {
-        "age": 47,
-        "name": "Panote Sirivadhanabhakdi",
-        "position": "Group Chief Executive Officer Executive and Non-Independent Director",
-        "start_date": "2013-03-08"
-      },
-      {
-        "age": 73,
-        "name": "Chin Yoke Choong",
-        "position": "Non-Executive and Lead Independent Director",
-        "start_date": "2022-09-19"
-      },
-      {
-        "age": 59,
-        "name": "Pramoad Phornprapha",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2022-10-17"
-      },
-      {
-        "age": 59,
-        "name": "Nithinart Sinthudeacha",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2025-02-08"
-      },
-      {
-        "age": 57,
-        "name": "Phau Yee Meng Pearlyn",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2025-04-02"
-      },
-      {
-        "age": 72,
-        "name": "David Wong See Hong",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2023-07-05"
-      },
-      {
-        "age": 78,
-        "name": "Wee Joo Yeow",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2014-03-10"
-      },
-      {
-        "age": 50,
-        "name": "Thapana Sirivadhanabhakdi",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2023-01-01"
-      },
-      {
-        "age": 54,
-        "name": "Prapakon Thongtheppairot",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2025-11-10"
-      },
-      {
-        "age": "46",
-        "name": "Jaikumar Kamlesh Mirpuri",
-        "position": "CEO, Frasers Property Industrial",
-        "start_date": "2027-01-11"
-      },
-      {
-        "age": "54",
-        "name": "Kulaya Tantitemit",
-        "position": "Non-Executive and Independent Director of FPL",
-        "start_date": "2026-12-07"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "71",
-        "name": "Sithichai Chaikriangkrai",
-        "end_date": "2025-08-01",
-        "position": "Non-Executive and Non-Independent Director, member of the AC, member of the Exco, member of the SRMC of FPL",
-        "start_date": "2013-08-07"
-      },
-      {
-        "age": "76",
-        "name": "Siripen Sitasuwan",
-        "end_date": "2025-04-02",
-        "position": "Non-Executive and Independent Director, member of the Audit Committee of FPL",
-        "start_date": "2022-10-17"
-      },
-      {
-        "age": "67",
-        "name": "Tan Pheng Hock",
-        "end_date": "2025-02-08",
-        "position": "Non-Executive and Independent Director, member of the Sustainability and Risk Management Committee of FPL",
-        "start_date": "2017-03-20"
-      },
-      {
-        "age": "80",
-        "name": "Charoen Sirivadhanabhakdi",
-        "end_date": "2025-02-08",
-        "position": "Chairman of the Board, Non-Executive and Non-Independent Director",
-        "start_date": "2013-10-25"
-      },
-      {
-        "age": "47",
-        "name": "Anthony Boyd",
-        "end_date": "2024-02-01",
-        "position": "Chief Executive Officer, Frasers Property Australia",
-        "start_date": "2020-10-01"
-      },
-      {
-        "age": "52",
-        "name": "Chia Khong Shoong",
-        "end_date": "2024-03-01",
-        "position": "Group Chief Corporate Officer",
-        "start_date": "2016-07-01"
-      },
-      {
-        "age": "79",
-        "name": "Khunying Wanna Sirivadhanabhakdi",
-        "end_date": "2023-03-17",
-        "position": "Non-Executive and Non-Independent Vice-Chairman of the Board",
-        "start_date": "2014-01-07"
-      },
-      {
-        "age": "59",
-        "name": "Chotiphat Bijananda",
-        "end_date": "2023-01-01",
-        "position": "Non-Executive and Non-Independent Director, Chairman of the SRMC, Vice Chairman of the Exco, member of the NC of FPL",
-        "start_date": "2013-03-08"
-      },
-      {
-        "age": "64",
-        "name": "Weerawong Chittmittrapap",
-        "end_date": "2023-01-01",
-        "position": "Non-Executive and Non-Independent Director, Chairman of the NC, member of the SRMC of FPL",
-        "start_date": "2013-10-25"
-      },
-      {
-        "age": "76",
-        "name": "Philip Eng Heng Nee",
-        "end_date": "2023-01-01",
-        "position": "Non-Executive and Non-Independent Director, Chairman of the RC, member of the Exco of FPL",
-        "start_date": "2013-10-25"
-      },
-      {
-        "age": "76",
-        "name": "Chan Heng Wing",
-        "end_date": "2023-01-01",
-        "position": "Non-Executive and Non-Independent Director, member of the NC, member of the RC, member of the SRMC of FPL",
-        "start_date": "2013-10-25"
-      },
-      {
-        "age": "70",
-        "name": "Charles Mak Ming Ying",
-        "end_date": "2023-01-01",
-        "position": "Non-Executive and Non-Independent Director, Vice Chairman of the Exco, member of the RC, member of the NC, member of the SRMC of FPL",
-        "start_date": "2013-10-25"
-      },
-      {
-        "age": "48",
-        "name": "Uten Lohachitpitaks",
-        "end_date": "2022-01-01",
-        "position": "Group Chief Investment Officer",
-        "start_date": "2013-10-01"
       }
     ]
   },
@@ -12563,281 +13060,6 @@
     "shareholders": null,
     "management": null,
     "former_management": null
-  },
-  "AAJ": {
-    "name": "Sunmoon Food Co Ltd",
-    "symbol": "AAJ",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-distribution",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "C2PU": {
-    "name": "Parkway Life Real Estate Investment Trust",
-    "symbol": "C2PU",
-    "sector": "reit",
-    "sub_sector": "reit-healthcare",
-    "shareholders": [
-      {
-        "name": "Parkway Investments Pte Ltd",
-        "share_amount": 213257000.0,
-        "share_percentage": 0.3268
-      },
-      {
-        "name": "DBSN Services Pte Ltd",
-        "share_amount": 22348881.0,
-        "share_percentage": 0.0342
-      },
-      {
-        "name": "ABN AMRO Clearing Bank NV",
-        "share_amount": 7095496.0,
-        "share_percentage": 0.0109
-      },
-      {
-        "name": "iFAST Financial Pte Ltd",
-        "share_amount": 5585092.0,
-        "share_percentage": 0.0086
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 4763910.0,
-        "share_percentage": 0.0073
-      },
-      {
-        "name": "Yean Chau Yong",
-        "share_amount": 76400,
-        "share_percentage": 0.0001
-      },
-      {
-        "name": "Parkway Trust Management Limited",
-        "share_amount": 1516268,
-        "share_percentage": 0.00232
-      }
-    ],
-    "management": [
-      {
-        "age": 67,
-        "name": "Robin Hu Yee Cheng",
-        "position": "Independent Director and Chairman of the Board of Directors and Member of the Audit and Risk Committee",
-        "start_date": "2025-07-01"
-      },
-      {
-        "age": 64,
-        "name": "Theresa Goh Cheng Keow",
-        "position": "Independent Director and Chairman of the Nominating and Remuneration Committee and Member of the Audit and Risk Committee",
-        "start_date": "2024-10-25"
-      },
-      {
-        "age": 67,
-        "name": "Eng-Kwok Seat Moey",
-        "position": "Independent Director and Chairman of the Audit and Risk Committee and Member of the Nominating and Remuneration Committee",
-        "start_date": "2025-10-20"
-      },
-      {
-        "age": 50,
-        "name": "Tomo Nagahiro",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2023-11-17"
-      },
-      {
-        "age": 65,
-        "name": "Prem Kumar Nair",
-        "position": "Non-Independent Non-Executive Director and Member of Nominating and Remuneration Committee",
-        "start_date": "2023-11-17"
-      },
-      {
-        "age": 66,
-        "name": "Muthanna Bin Abdullah",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2023-11-17"
-      },
-      {
-        "age": 51,
-        "name": "Chow Chorng Ann Peter",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2023-12-05"
-      },
-      {
-        "age": 60,
-        "name": "Yong Yean Chau",
-        "position": "Chief Executive Officer and Executive Director",
-        "start_date": "2009-01-29"
-      },
-      {
-        "age": 51,
-        "name": "Dilip Kadambi",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2026-07-14"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "66",
-        "name": "Dato' Sri Muthanna bin Abdullah",
-        "end_date": "2026-07-14",
-        "position": "Non-Independent Non-Executive Director",
-        "start_date": "2023-11-17"
-      },
-      {
-        "age": "54",
-        "name": "Cheah Sui Ling",
-        "end_date": "2026-02-27",
-        "position": "Independent Director, Chairperson of Audit and Risk Committee, Member of Nominating and Remuneration Committee",
-        "start_date": "2017-04-24"
-      },
-      {
-        "age": "80",
-        "name": "Ho Kian Guan",
-        "end_date": "2025-10-20",
-        "position": "Independent Director, Chairman of Board of Directors, Member of the Audit and Risk Committee",
-        "start_date": "2016-10-21"
-      },
-      {
-        "age": "72",
-        "name": "Dr Jennifer Lee Gek Choo",
-        "end_date": "2025-02-21",
-        "position": "Independent Director, Chairperson of Nominating and Remuneration Committee, Member of Audit and Risk Committee",
-        "start_date": "2016-06-30"
-      },
-      {
-        "age": "55",
-        "name": "Joerg Ayrle",
-        "end_date": "2023-10-02",
-        "position": "Non-Executive Director",
-        "start_date": "2021-04-23"
-      },
-      {
-        "age": "51",
-        "name": "Sim Heng Joo Joe (Shen Hengyi Joe)",
-        "end_date": "2023-09-28",
-        "position": "Non-Executive Director, Member of Nominating and Remuneration Committee",
-        "start_date": "2019-11-30"
-      },
-      {
-        "age": "46",
-        "name": "Liu Chen Yin",
-        "end_date": "2023-07-12",
-        "position": "Vice President, Asset Management",
-        "start_date": "2009-12-11"
-      },
-      {
-        "age": "49",
-        "name": "Dr. Kelvin Loh Chi-Keon",
-        "end_date": "2023-02-22",
-        "position": "Non-Executive Director, Member of Nominating and Remuneration Committee",
-        "start_date": "2019-10-01"
-      },
-      {
-        "age": "51",
-        "name": "Takeshi Saito",
-        "end_date": "2023-02-13",
-        "position": "Non-Executive Director",
-        "start_date": "2021-08-11"
-      }
-    ]
-  },
-  "ADN": {
-    "name": "First Sponsor Group Ltd",
-    "symbol": "ADN",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-development",
-    "shareholders": [
-      {
-        "name": "Republic Hotels & Resorts Limited",
-        "share_amount": 351436987.0,
-        "share_percentage": 0.3111
-      },
-      {
-        "name": "First Sponsor Capital Limited",
-        "share_amount": 344121000.0,
-        "share_percentage": 0.3046
-      },
-      {
-        "name": "Tai Tak Asia Properties Ltd",
-        "share_amount": 57244770.0,
-        "share_percentage": 0.0507
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 49883650.0,
-        "share_percentage": 0.0442
-      },
-      {
-        "name": "M&C Hospitality International Limited",
-        "share_amount": 44138222.0,
-        "share_percentage": 0.0391
-      }
-    ],
-    "management": [
-      {
-        "age": 74,
-        "name": "Ho Han Leong Calvin",
-        "position": "Non-Executive Chairman",
-        "start_date": "2007-10-01"
-      },
-      {
-        "age": 64,
-        "name": "Ho Han Khoon Alvin",
-        "position": "Alternate Director to Non-Executive Chairman",
-        "start_date": "2014-05-19"
-      },
-      {
-        "age": 55,
-        "name": "Neo Teck Pheng",
-        "position": "Group Chief Executive Officer and Executive Director",
-        "start_date": "2007-10-01"
-      },
-      {
-        "age": 52,
-        "name": "Tan Yee Peng",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2023-03-15"
-      },
-      {
-        "age": 62,
-        "name": "Low Beng Lan",
-        "position": "Independent Non-Executive Director",
-        "start_date": "2024-03-15"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "45",
-        "name": "Kingston Kwek Eik Huih",
-        "end_date": "2026-08-02",
-        "position": "Non-Executive Director",
-        "start_date": "2019-03-05"
-      },
-      {
-        "age": "55",
-        "name": "Wee Guan Oei Desmond",
-        "end_date": "2026-04-27",
-        "position": "Lead Independent Director, Chairman of the Nominating Committee, Chairman of the Remuneration Committee",
-        "start_date": "2017-02-06"
-      },
-      {
-        "age": "52",
-        "name": "Yee Chia Hsing",
-        "end_date": "2024-04-25",
-        "position": "Lead Independent Director, Member of Nominating Committee",
-        "start_date": "2014-05-19"
-      },
-      {
-        "age": "68",
-        "name": "Ting Ping Ee Joan Maria",
-        "end_date": "2024-04-25",
-        "position": "Independent Director, Chairperson of the Nominating Committee, Member of the Remuneration Committee, Member of the Audit and Risk Committee",
-        "start_date": "2014-05-19"
-      },
-      {
-        "age": "51",
-        "name": "Yee Chia Hsing",
-        "end_date": "2023-03-15",
-        "position": "Lead Independent Director, Chairman of Audit and Risk Committee, Member of the Nominating Committee",
-        "start_date": "2014-05-19"
-      }
-    ]
   },
   "K71U": {
     "name": "Keppel REIT",
@@ -13194,6 +13416,15 @@
     "management": null,
     "former_management": null
   },
+  "541": {
+    "name": "Abundance International Ltd",
+    "symbol": "541",
+    "sector": "basic-materials",
+    "sub_sector": "chemicals",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "NS8U": {
     "name": "Hutchison Port Holdings Trust",
     "symbol": "NS8U",
@@ -13285,6 +13516,12 @@
         "name": "SEAH BEE ENG (ALIAS JENNIFER LOH)",
         "position": "Independent Non-executive Director",
         "start_date": "2023-04-26"
+      },
+      {
+        "age": "57",
+        "name": "Chan Shan Shan",
+        "position": "Independent Non-executive Director and a member of the Remuneration Committee",
+        "start_date": "2027-01-01"
       }
     ],
     "former_management": [
@@ -13463,15 +13700,6 @@
     "symbol": "VI2",
     "sector": "consumer-cyclicals",
     "sub_sector": "automotive",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "541": {
-    "name": "Abundance International Ltd",
-    "symbol": "541",
-    "sector": "basic-materials",
-    "sub_sector": "chemicals",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -13977,181 +14205,14 @@
       }
     ]
   },
-  "S59": {
-    "name": "SIA Engineering Co Ltd",
-    "symbol": "S59",
-    "sector": "infrastructures",
-    "sub_sector": "heavy-construction-transport-infrastructure",
-    "shareholders": [
-      {
-        "name": "Singapore Airlines Limited",
-        "share_amount": 870000000.0,
-        "share_percentage": 0.7782
-      },
-      {
-        "name": "DBSN Services Pte Ltd",
-        "share_amount": 13976369.0,
-        "share_percentage": 0.0125
-      },
-      {
-        "name": "Phillip Securities Pte Ltd",
-        "share_amount": 3301585.0,
-        "share_percentage": 0.0029
-      },
-      {
-        "name": "Ocbc Securities Private Limited",
-        "share_amount": 1991040.0,
-        "share_percentage": 0.0017
-      },
-      {
-        "name": "Wong Ket Seong @ Wong Ket Yin",
-        "share_amount": 1500000.0,
-        "share_percentage": 0.0013
-      },
-      {
-        "name": "Chin Yau Seng",
-        "share_amount": 495193,
-        "share_percentage": 0.00044
-      }
-    ],
-    "management": [
-      {
-        "age": 66,
-        "name": "Lim Serh Ghee",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2026-01-01"
-      },
-      {
-        "age": 54,
-        "name": "Chin Yau Seng",
-        "position": "Non-Independent Director and Chief Executive Officer",
-        "start_date": "2018-10-08"
-      },
-      {
-        "age": 60,
-        "name": "Ng Chee Khern",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2025-02-01"
-      },
-      {
-        "age": 65,
-        "name": "Tang Kin Fei",
-        "position": "Chairman, Non-Executive and Independent Director",
-        "start_date": "2017-05-08"
-      },
-      {
-        "age": 69,
-        "name": "Chua Bin Hwee",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2021-04-01"
-      },
-      {
-        "age": 69,
-        "name": "Lim Kong Puay",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2021-08-01"
-      },
-      {
-        "age": 62,
-        "name": "Goh Choon Phong",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2011-01-01"
-      },
-      {
-        "age": 63,
-        "name": "Chong Chuan Neo",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2022-10-01"
-      },
-      {
-        "age": 61,
-        "name": "Tan Tze Gay",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2022-10-28"
-      },
-      {
-        "age": 53,
-        "name": "Tan Kai Ping",
-        "position": "Non-Executive and Non-Independent Director",
-        "start_date": "2023-09-10"
-      },
-      {
-        "age": 75,
-        "name": "Tang Kin Fei",
-        "position": "Non-Executive and Non-Independent DirectorChairman, Board of DirectorsChairman, Executive CommitteeMember, Nominating Committee",
-        "start_date": "2026-07-23"
-      },
-      {
-        "age": 67,
-        "name": "Lim Sim Seng",
-        "position": "Deputy ChairmanLead Independent DirectorChairman, Compensation & HR CommitteeChairman, Nominating CommitteeMember, Executive Committee",
-        "start_date": "2026-07-23"
-      },
-      {
-        "age": "49",
-        "name": "Chua Siew Hwi",
-        "position": "Chief Financial Officer-Designate",
-        "start_date": "2027-02-01"
-      }
-    ],
-    "former_management": [
-      {
-        "age": "61",
-        "name": "Rajendran Thampuran",
-        "end_date": "2025-05-30",
-        "position": "Independent, Non-Executive Director, Chairman, Technology Advisory Committee, Member, Audit Committee, Member, Board Safety & Risk Committee",
-        "start_date": "2016-09-01"
-      },
-      {
-        "age": "62",
-        "name": "Mak Swee Wah",
-        "end_date": "2023-09-10",
-        "position": "Non-Independent, Non-Executive Director, Member of the Nominating Committee, Member of the Board Safety & Risk Committee",
-        "start_date": "2020-04-01"
-      },
-      {
-        "age": "62",
-        "name": "Ng Chin Hwee",
-        "end_date": "2023-10-01",
-        "position": "CEO, Executive Director, Member, Executive Committee Member, Technology Advisory Committee Member, Board Sustainability Committee",
-        "start_date": "2020-04-01"
-      },
-      {
-        "age": "71",
-        "name": "Christina Hong Kwee Fong (Christina Ong)",
-        "end_date": "2023-01-01",
-        "position": "Independent, Non-Executive Director, Chairman, Nominating Committee, Chairman, Board Sustainability Committee, Member, Audit Committee",
-        "start_date": "2014-01-01"
-      },
-      {
-        "age": "70",
-        "name": "Chew Teck Soon",
-        "end_date": "2022-05-01",
-        "position": "Independent Non-Executive Director, Chairman of the Audit Committee, Member of the Executive Committee, Member of the Nominating Committee",
-        "start_date": "2013-05-01"
-      },
-      {
-        "age": "62",
-        "name": "Khiatani Manoham Ramesh (Manohar Khiatani)",
-        "end_date": "2022-04-01",
-        "position": "Independent Non-Executive Director, Chairman of the Board Safety & Risk Committee, Member of the Audit Committee",
-        "start_date": "2013-04-01"
-      },
-      {
-        "age": "63",
-        "name": "Ivan Neo Seok Kok",
-        "end_date": "2022-03-31",
-        "position": "Executive Vice President Operations",
-        "start_date": "2016-04-01"
-      },
-      {
-        "age": 65,
-        "name": "Wee Siew Kim",
-        "end_date": "2026-07-23",
-        "position": "Non-Executive and Independent Director",
-        "start_date": "2017-05-08"
-      }
-    ]
+  "579": {
+    "name": "Oceanus Group Ltd",
+    "symbol": "579",
+    "sector": "consumer-non-cyclicals",
+    "sub_sector": "food-distribution",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
   },
   "CHJ": {
     "name": "Uni-Asia Group Ltd",
@@ -14167,15 +14228,6 @@
     "symbol": "1F0",
     "sector": "communication-services",
     "sub_sector": "media-entertainment",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "579": {
-    "name": "Oceanus Group Ltd",
-    "symbol": "579",
-    "sector": "consumer-non-cyclicals",
-    "sub_sector": "food-distribution",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -14225,20 +14277,20 @@
     "management": null,
     "former_management": null
   },
-  "5DM": {
-    "name": "Ying Li International Real Estate Ltd",
-    "symbol": "5DM",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "B73": {
     "name": "Global Investments Ltd",
     "symbol": "B73",
     "sector": "financial-services",
     "sub_sector": "asset-management-investment",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "E9L": {
+    "name": "Joyas International Holdings Ltd",
+    "symbol": "E9L",
+    "sector": "financial-services",
+    "sub_sector": "banks-credit-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -14514,15 +14566,6 @@
     "management": null,
     "former_management": null
   },
-  "E9L": {
-    "name": "Joyas International Holdings Ltd",
-    "symbol": "E9L",
-    "sector": "financial-services",
-    "sub_sector": "banks-credit-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "544": {
     "name": "CSE Global Ltd",
     "symbol": "544",
@@ -14669,15 +14712,6 @@
       }
     ]
   },
-  "8A1": {
-    "name": "Heptamax International Ltd",
-    "symbol": "8A1",
-    "sector": "financial-services",
-    "sub_sector": "asset-management-investment",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "Z77": {
     "name": "Singapore Telecommunications Ltd",
     "symbol": "Z77",
@@ -14715,6 +14749,15 @@
         "share_percentage": 0.002
       }
     ],
+    "management": null,
+    "former_management": null
+  },
+  "8A1": {
+    "name": "Heptamax International Ltd",
+    "symbol": "8A1",
+    "sector": "financial-services",
+    "sub_sector": "asset-management-investment",
+    "shareholders": null,
     "management": null,
     "former_management": null
   },
@@ -14793,29 +14836,20 @@
     ],
     "former_management": null
   },
-  "SES": {
-    "name": "Shanaya Ltd",
-    "symbol": "SES",
-    "sector": "industrials",
-    "sub_sector": "waste-management-pollution-control",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "42R": {
-    "name": "Jumbo Group Ltd",
-    "symbol": "42R",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "restaurants-food-retail",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "GU5": {
     "name": "China Kunda Technology Holdings Ltd",
     "symbol": "GU5",
     "sector": "industrials",
     "sub_sector": "industrial-machinery-parts",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "SES": {
+    "name": "Shanaya Ltd",
+    "symbol": "SES",
+    "sector": "industrials",
+    "sub_sector": "waste-management-pollution-control",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -15167,6 +15201,15 @@
     "management": null,
     "former_management": null
   },
+  "BDU": {
+    "name": "Federal International (2000) Ltd",
+    "symbol": "BDU",
+    "sector": "energy",
+    "sub_sector": "oil-gas-operations-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "5EB": {
     "name": "CFM Holdings Ltd",
     "symbol": "5EB",
@@ -15357,15 +15400,6 @@
     "symbol": "583",
     "sector": "industrials",
     "sub_sector": "engineering-construction-building-products",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "BDU": {
-    "name": "Federal International (2000) Ltd",
-    "symbol": "BDU",
-    "sector": "energy",
-    "sub_sector": "oil-gas-operations-services",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -15720,20 +15754,20 @@
     "management": null,
     "former_management": null
   },
-  "AWM": {
-    "name": "Shanghai Turbo Enterprises Ltd",
-    "symbol": "AWM",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "540": {
     "name": "Tung Lok Restaurants(2000) Ltd",
     "symbol": "540",
     "sector": "consumer-cyclicals",
     "sub_sector": "restaurants-food-retail",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "5UL": {
+    "name": "Atlantic Navigation Holdings (Singapore) Ltd",
+    "symbol": "5UL",
+    "sector": "industrials",
+    "sub_sector": "supply-chain-freight-infrastructure",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -16457,15 +16491,6 @@
       }
     ]
   },
-  "5UL": {
-    "name": "Atlantic Navigation Holdings (Singapore) Ltd",
-    "symbol": "5UL",
-    "sector": "industrials",
-    "sub_sector": "supply-chain-freight-infrastructure",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "5LE": {
     "name": "Sitra Holdings (International) Ltd",
     "symbol": "5LE",
@@ -16904,6 +16929,15 @@
     "management": null,
     "former_management": null
   },
+  "BIP": {
+    "name": "Vibrant Group Ltd",
+    "symbol": "BIP",
+    "sector": "industrials",
+    "sub_sector": "supply-chain-freight-infrastructure",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "L23": {
     "name": "Enviro-Hub Holdings Ltd",
     "symbol": "L23",
@@ -17144,15 +17178,6 @@
     "symbol": "532",
     "sector": "technology",
     "sub_sector": "software-it-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "WPC": {
-    "name": "Vallianz Holdings Ltd",
-    "symbol": "WPC",
-    "sector": "industrials",
-    "sub_sector": "supply-chain-freight-infrastructure",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -17401,15 +17426,6 @@
     "symbol": "F13",
     "sector": "industrials",
     "sub_sector": "industrial-machinery-parts",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "BIP": {
-    "name": "Vibrant Group Ltd",
-    "symbol": "BIP",
-    "sector": "industrials",
-    "sub_sector": "supply-chain-freight-infrastructure",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -18654,15 +18670,6 @@
     "management": null,
     "former_management": null
   },
-  "43E": {
-    "name": "VCPlus Ltd",
-    "symbol": "43E",
-    "sector": "industrials",
-    "sub_sector": "business-employment-services",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "M14": {
     "name": "InnoTek Ltd",
     "symbol": "M14",
@@ -18672,11 +18679,29 @@
     "management": null,
     "former_management": null
   },
+  "VIN": {
+    "name": "Vins Holdings Ltd",
+    "symbol": "VIN",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "automotive",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
   "5QY": {
     "name": "Net Pacific Holdings Ltd",
     "symbol": "5QY",
     "sector": "financial-services",
     "sub_sector": "banks-credit-services",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "1J7": {
+    "name": "Jawala Inc",
+    "symbol": "1J7",
+    "sector": "basic-materials",
+    "sub_sector": "paper-forest-products",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -19084,15 +19109,6 @@
         "start_date": "2011-01-24"
       }
     ]
-  },
-  "1J7": {
-    "name": "Jawala Inc",
-    "symbol": "1J7",
-    "sector": "basic-materials",
-    "sub_sector": "paper-forest-products",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
   },
   "Q01": {
     "name": "QAF Ltd",
@@ -20261,15 +20277,6 @@
     "symbol": "ALK",
     "sector": "industrials",
     "sub_sector": "supply-chain-freight-infrastructure",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
-  "VIN": {
-    "name": "Vins Holdings Ltd",
-    "symbol": "VIN",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "automotive",
     "shareholders": null,
     "management": null,
     "former_management": null
@@ -21657,20 +21664,20 @@
     "management": null,
     "former_management": null
   },
-  "C06": {
-    "name": "CSC Holdings Ltd",
-    "symbol": "C06",
-    "sector": "industrials",
-    "sub_sector": "engineering-construction-building-products",
-    "shareholders": null,
-    "management": null,
-    "former_management": null
-  },
   "42W": {
     "name": "Zixin Group Holdings Ltd",
     "symbol": "42W",
     "sector": "consumer-non-cyclicals",
     "sub_sector": "food-beverage-production",
+    "shareholders": null,
+    "management": null,
+    "former_management": null
+  },
+  "C06": {
+    "name": "CSC Holdings Ltd",
+    "symbol": "C06",
+    "sector": "industrials",
+    "sub_sector": "engineering-construction-building-products",
     "shareholders": null,
     "management": null,
     "former_management": null
