@@ -1,156 +1,24 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/S8QW77QUQOHTP7YJ/915389__eForm%203%20-%20Zhao%20ZhiChao.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
     "timestamp": "2026-12-14",
-    "transaction_type": "buy",
-    "holder_name": "Zhao ZhiChao",
-    "transaction_value": 3920000,
+    "transaction_type": "sell",
+    "holder_name": "Pandanus Associates Inc",
+    "transaction_value": 982463,
     "share_percentage_transaction": {
-      "total": 0.0021,
-      "deemed": 0.0021,
+      "total": 0.0005,
+      "deemed": 0.0005,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 241047679,
-          "percentage": 0.0714
+          "amount": 132527400,
+          "percentage": 0.0766
         },
         "deemed": {
-          "amount": 138148384,
-          "percentage": 0.0409
-        },
-        "direct": {
-          "amount": 102899295,
-          "percentage": 0.0305
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 234047679,
-          "percentage": 0.0693
-        },
-        "deemed": {
-          "amount": 131148384,
-          "percentage": 0.0388
-        },
-        "direct": {
-          "amount": 102899295,
-          "percentage": 0.0305
-        }
-      }
-    },
-    "symbol": "JYEU.SI",
-    "price_per_share": [
-      {
-        "price": 0.56,
-        "amount": 7000000
-      }
-    ],
-    "holder_type": "institution",
-    "title": "Zhao ZhiChao's deemed interest in Lendlease Global Commercial REIT rises after S$3.9M unit purchase",
-    "body": "Zhao ZhiChao's deemed interest in Lendlease Global Commercial REIT rose after Zhao YingYing bought 7,000,000 units in a market transaction at S$0.56 per unit, for a total of S$3,920,000. The direct holding is unchanged at 102,899,295 units. Total interest rises from 234,047,679 units (6.93%) to 241,047,679 units (7.14%).",
-    "sector": "reit",
-    "sub_sector": "reit-diversified",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore, Zhao ZhiChao is deemed interested in the units held by Zhao YingYing (his daughter) as Zhao ZhiChao has authority (whether formal or informal, or express or implied) to dispose of, or to exercise control over the disposal of, those units.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of unit holding held before and after the transaction are calculated based on the total number of 3,378,307,685 units in Lendlease Global Commercial REIT, and rounded to two (2) decimal places.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": "Zhao YingYing",
-    "company_name": "Lendlease Global Commercial REIT",
-    "transaction_reference": "015857643018565"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/W27WOK3ZU6S3W16E/915387__eForm%203%20-%20Zhao%20YingYing.pdf",
-    "timestamp": "2026-12-14",
-    "transaction_type": "buy",
-    "holder_name": "Zhao YingYing",
-    "transaction_value": 3920000,
-    "share_percentage_transaction": {
-      "total": 0.0021,
-      "deemed": 0.0,
-      "direct": 0.0021
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 241047679,
-          "percentage": 0.0714
-        },
-        "deemed": {
-          "amount": 102899295,
-          "percentage": 0.0305
-        },
-        "direct": {
-          "amount": 138148384,
-          "percentage": 0.0409
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 234047679,
-          "percentage": 0.0693
-        },
-        "deemed": {
-          "amount": 102899295,
-          "percentage": 0.0305
-        },
-        "direct": {
-          "amount": 131148384,
-          "percentage": 0.0388
-        }
-      }
-    },
-    "symbol": "JYEU.SI",
-    "price_per_share": [
-      {
-        "price": 0.56,
-        "amount": 7000000
-      }
-    ],
-    "holder_type": "institution",
-    "title": "Zhao YingYing buys S$3.9M of Lendlease Global Commercial REIT units",
-    "body": "Zhao YingYing bought 7,000,000 units of Lendlease Global Commercial REIT in a market transaction at S$0.56 per unit, for a total of S$3,920,000. Total interest rises from 234,047,679 units (6.93%) to 241,047,679 units (7.14%).",
-    "sector": "reit",
-    "sub_sector": "reit-diversified",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore, Zhao YingYing is deemed interested in the units held by Zhao ZhiChao (her father) as Zhao YingYing has authority (whether formal or informal, or express or implied) to dispose of, or to exercise control over the disposal of, those units.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of unit holding held before and after the transaction are calculated based on the total number of 3,378,307,685 units in Lendlease Global Commercial REIT, and rounded to two (2) decimal places.",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "Lendlease Global Commercial REIT",
-    "transaction_reference": "686110346751999"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DGR8J58BDLBBKS2X/915357__CICT%2020261214%20Form%203_final.pdf",
-    "timestamp": "2026-12-14",
-    "transaction_type": "others",
-    "holder_name": "BlackRock, Inc",
-    "transaction_value": null,
-    "share_percentage_transaction": {
-      "total": 0.001,
-      "deemed": 0.001,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 637124959,
-          "percentage": 0.0799
-        },
-        "deemed": {
-          "amount": 637124959,
-          "percentage": 0.0799
+          "amount": 132527400,
+          "percentage": 0.0766
         },
         "direct": {
           "amount": 0,
@@ -159,12 +27,12 @@
       },
       "before": {
         "total": {
-          "amount": 645199459,
-          "percentage": 0.0809
+          "amount": 133484500,
+          "percentage": 0.0771
         },
         "deemed": {
-          "amount": 645199459,
-          "percentage": 0.0809
+          "amount": 133484500,
+          "percentage": 0.0771
         },
         "direct": {
           "amount": 0,
@@ -172,29 +40,557 @@
         }
       }
     },
-    "symbol": "C38U.SI",
+    "symbol": "8C8U.SI",
     "price_per_share": [
       {
-        "price": null,
-        "amount": 8074500
+        "price": 1.0265,
+        "amount": 957100
       }
     ],
     "holder_type": "institution",
-    "title": "BlackRock, Inc reports change in deemed interest in CapitaLand Integrated Commercial Trust",
-    "body": "BlackRock, Inc reported a change in deemed interest in CapitaLand Integrated Commercial Trust. The filing attributes the change to a decrease in shares held as collateral. The transaction involved 8,074,500 units. No units are held directly. Total interest falls from 645,199,459 units (8.09%) to 637,124,959 units (7.99%).",
+    "title": "Pandanus Associates Inc's deemed interest in Centurion Accommodation REIT falls after S$982K unit sale",
+    "body": "Pandanus Associates Inc's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 957,100 units in a market transaction at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 133,484,500 units (7.71%) to 132,527,400 units (7.66%).",
     "sector": "reit",
-    "sub_sector": "reit-diversified",
+    "sub_sector": "reit-hospitality",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Advisors, LLC 3.BlackRock Financial Management, Inc. 4.BlackRock France SAS 5.BlackRock Investment Management, LLC 6.BlackRock Investment Management (Australia) Limited 7.BlackRock (Luxembourg) S.A. 8.BlackRock (Netherlands) B.V. 9.BlackRock Fund Managers Ltd 10.BlackRock Life Limited 11.BlackRock Asset Management Canada Limited 12.BlackRock Asset Management Ireland Limited 13.BlackRock Asset Management North Asia Limited 14.BlackRock Asset Management Schweiz AG 15.BlackRock (Singapore) Limited 16.BlackRock Advisors (UK) Limited 17.BlackRock Fund Advisors 18.BlackRock Investment Management (Taiwan) Limited 19.BlackRock International Limited 20.BlackRock Institutional Trust Company, N.A. 21.BlackRock Japan Co Ltd 22.BlackRock Investment Management (UK) Ltd 23.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
-    "relationship_text": null,
+    "deemed_interest_text": "Pandanus Associates Inc. is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT through its interest in the voting shares of Pandanus Partners L.P., pursuant to Section 4(5) of the SFA.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
     "remarks_text": null,
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
-    "circumstance_key": null,
-    "change_reason": "a decrease in shares held as collateral",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
-    "company_name": "CapitaLand Integrated Commercial Trust",
-    "transaction_reference": "381413345152001"
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "Pandanus Partners L.P.",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0005,
+      "deemed": 0.0005,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "deemed": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "deemed": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Pandanus Partners L.P.'s deemed interest in Centurion Accommodation REIT falls after S$982K unit sale",
+    "body": "Pandanus Partners L.P.'s deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 957,100 units in a market transaction at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 133,484,500 units (7.71%) to 132,527,400 units (7.66%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Pandanus Partners L.P. is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT through its interest in the voting shares of FIL Limited, pursuant to Section 4(5) of the SFA.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "FIL Limited",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0005,
+      "deemed": 0.0005,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "deemed": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "deemed": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Limited's deemed interest in Centurion Accommodation REIT falls after S$982K unit sale",
+    "body": "FIL Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 957,100 units in a market transaction at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 133,484,500 units (7.71%) to 132,527,400 units (7.66%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Limited interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by one or more of FIL Limited's direct and indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "FIL Financial Services Holdings Limited",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0005,
+      "deemed": 0.0005,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "deemed": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "deemed": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Financial Services Holdings Limited's deemed interest in Centurion Accommodation REIT falls after S$982K unit sale",
+    "body": "FIL Financial Services Holdings Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 957,100 units in a market transaction at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 133,484,500 units (7.71%) to 132,527,400 units (7.66%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Financial Services Holdings Limited’s interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests. FIL Financial Services Holdings Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT  because such shares are held by funds and/or accounts managed by one or more of FIL Financial Services Holdings’ indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "FIL Financial Services Holdings 2 Limited",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0005,
+      "deemed": 0.0005,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "deemed": {
+          "amount": 132527400,
+          "percentage": 0.0766
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "deemed": {
+          "amount": 133484500,
+          "percentage": 0.0771
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Financial Services Holdings 2 Limited's deemed interest in Centurion Accommodation REIT falls after S$982K unit sale",
+    "body": "FIL Financial Services Holdings 2 Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold 957,100 units in a market transaction at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 133,484,500 units (7.71%) to 132,527,400 units (7.66%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Financial Services Holdings 2 Limited’s interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests. FIL Financial Services Holdings 2 Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT  because such shares are held by funds and/or accounts managed by one or more of FIL Financial Services Holdings 2’s direct or indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "FIL Asia Holdings Pte Limited",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0006,
+      "deemed": 0.0006,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 130550800,
+          "percentage": 0.0754
+        },
+        "deemed": {
+          "amount": 130550800,
+          "percentage": 0.0754
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 131485700,
+          "percentage": 0.076
+        },
+        "deemed": {
+          "amount": 131485700,
+          "percentage": 0.076
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Asia Holdings Pte Limited's deemed interest in Centurion Accommodation REIT falls after unit sale",
+    "body": "FIL Asia Holdings Pte Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 957,100 units at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 131,485,700 units (7.60%) to 130,550,800 units (7.54%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Asia Holdings Pte Limited's interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Asia Holdings Pte Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by one or more of FIL Asia Holdings Pte Limited’s direct or indirect subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "FIL Holdings (Luxembourg) S.a r.l.",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0004,
+      "deemed": 0.0004,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 103191100,
+          "percentage": 0.0596
+        },
+        "deemed": {
+          "amount": 103191100,
+          "percentage": 0.0596
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 103878000,
+          "percentage": 0.06
+        },
+        "deemed": {
+          "amount": 103878000,
+          "percentage": 0.06
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Holdings (Luxembourg) S.a r.l.'s deemed interest in Centurion Accommodation REIT falls after unit sale",
+    "body": "FIL Holdings (Luxembourg) S.a r.l.'s deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 957,100 units at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 103,878,000 units (6.00%) to 103,191,100 units (5.96%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Holdings (Luxembourg) S.a r.l.'s interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Holdings (Luxembourg) S.a r.l. is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by one or more of FIL Holdings (Luxembourg) S.a r.l.’s direct  subsidiaries, which are fund managers.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "FIL Investment Management (Singapore) Limited",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0003,
+      "deemed": 0.0003,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 94798100,
+          "percentage": 0.0548
+        },
+        "deemed": {
+          "amount": 94798100,
+          "percentage": 0.0548
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 95337800,
+          "percentage": 0.0551
+        },
+        "deemed": {
+          "amount": 95337800,
+          "percentage": 0.0551
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "FIL Investment Management (Singapore) Limited's deemed interest in Centurion Accommodation REIT falls after unit sale",
+    "body": "FIL Investment Management (Singapore) Limited's deemed interest in Centurion Accommodation REIT fell after a party linked to the holder sold units in a market transaction. The holders giving notice together sold 957,100 units at S$1.0265 per unit, for a total of S$982,463. No units are held directly. Total interest falls from 95,337,800 units (5.51%) to 94,798,100 units (5.48%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "FIL Investment Management (Singapore) Limited's interests in the shares of CENTURION ACCOMMODATION REIT are currently entirely comprised as deemed interests.  FIL Investment Management (Singapore) Limited is deemed to have interests in the shares of CENTURION ACCOMMODATION REIT because such shares are held by funds and/or accounts managed by FIL Investment Management (Singapore) Limited, which is the fund manager.",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JCEZ006XNJ30DNHC/916437__eFORM3V2_final%2016Dec2026.pdf",
+    "timestamp": "2026-12-14",
+    "transaction_type": "sell",
+    "holder_name": "Fidelity Funds",
+    "transaction_value": 982463,
+    "share_percentage_transaction": {
+      "total": 0.0004,
+      "deemed": 0.0,
+      "direct": 0.0004
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 95048800,
+          "percentage": 0.0549
+        },
+        "deemed": {
+          "amount": null,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 95048800,
+          "percentage": 0.0549
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 95692400,
+          "percentage": 0.0553
+        },
+        "deemed": {
+          "amount": null,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 95692400,
+          "percentage": 0.0553
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0265,
+        "amount": 957100
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Fidelity Funds sells units of Centurion Accommodation REIT",
+    "body": "Fidelity Funds sold units of Centurion Accommodation REIT in a market transaction. The holders giving notice together sold 957,100 units at S$1.0265 per unit, for a total of S$982,463. Total interest falls from 95,692,400 units (5.53%) to 95,048,800 units (5.49%).",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N/A",
+    "relationship_text": "Fidelity Funds is interested in the shares of CENTURION ACCOMMODATION REIT in its capacity as beneficial owner. FIL Investment Management (Singapore) Limited and FIL Holdings (Luxembourg) S.a r.l. are deemed interested in the shares in its capacity as investment advisor of various funds and accounts.  FIL Investment Management (Singapore) Limited is wholly-owned subsidiaries of FIL Asia Holdings Pte Limited. FIL Holdings (Luxembourg) S.a r.l. is a wholly-owned subsidiary of FIL Limited. FIL Asia Holdings Pte Limited is a wholly- owned subsidiary of FIL Financial Services Holdings 2 Limited. FIL Financial Services Holdings 2 Limited is deemed interested in the direct and/or deemed interests of its direct and indirect subsidiaries. FIL Financial Services Holdings 2 Limited is 93.62% owned by FIL Financial Services Holdings Limited, a direct subsidiary of FIL Limited, and 6.38% directly owned by FIL Limited. FIL Limited and FIL Financial Services Holdings Limited are privately owned companies incorporated under the laws of Bermuda. Pandanus Partners L.P. is deemed interested in the shares held by FIL Limited. Pandanus Associates Inc. is deemed interested in the shares held by Pandanus Partners L.P.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "473037643129583"
   }
 ]
