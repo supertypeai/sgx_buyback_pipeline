@@ -1,5 +1,242 @@
 [
   {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/T1EFG2B4E32XCIUB/c67674ac7341e4bbefcb698563f195bd012c0c443e9708e26fc86b6d5f39a3d0",
+    "reference": "SG261217OTHR41J4",
+    "symbol": "S59",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Share Buy Back - Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "highest": 2.74,
+      "lowest": 2.72
+    },
+    "total_value": 228205.48,
+    "total_shares_purchased": 83400,
+    "treasury_shares_after_purchase": 5859056,
+    "mandate": {
+      "mandate_total": 22429204,
+      "cumulative_purchased": 3205500,
+      "mandate_remaining": 19223704,
+      "mandate_start": "2026-07-23",
+      "mandate_end": "2027-07-23"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/2QBUDEMKRJJ62CWQ/385ee7102e5ffe3e4b91017bea3ad149ede5980c04bf3d1821f237cbf0b45d59",
+    "reference": "SG261217OTHR10TJ",
+    "symbol": "AWI",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 1.7
+    },
+    "total_value": 110594.95,
+    "total_shares_purchased": 64900,
+    "treasury_shares_after_purchase": 1655300,
+    "mandate": {
+      "mandate_total": 12787031,
+      "cumulative_purchased": 1655300,
+      "mandate_remaining": 11131731,
+      "mandate_start": "2026-04-30",
+      "mandate_end": "2027-04-30"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LTGM3ZMUB03H5EOM/a99eb27d0799adc72dd7c85269a51f4339c3fbbd5220dc9f8240a696f50482c0",
+    "reference": "SG261217OTHRAPGX",
+    "symbol": "5TP",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "highest": 0.825,
+      "lowest": 0.82
+    },
+    "total_value": 18146.49,
+    "total_shares_purchased": 22000,
+    "treasury_shares_after_purchase": 4888900,
+    "mandate": {
+      "mandate_total": 40528910,
+      "cumulative_purchased": 2485000,
+      "mandate_remaining": 38043910,
+      "mandate_start": "2026-04-30",
+      "mandate_end": "2027-04-30"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3AYV2Q6DICM8P3PW/8bdbee4fda92ac5ef6c0aa94cbee9eff9cbb284ee39038d532ba03bed8aff59f",
+    "reference": "SG261217OTHR22D6",
+    "symbol": "5UX",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "highest": 0.072,
+      "lowest": 0.071
+    },
+    "total_value": 9993.92,
+    "total_shares_purchased": 140000,
+    "treasury_shares_after_purchase": 132098000,
+    "mandate": {
+      "mandate_total": 209823205,
+      "cumulative_purchased": 6308100,
+      "mandate_remaining": 203515105,
+      "mandate_start": "2026-10-28",
+      "mandate_end": "2027-10-28"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/R1ZT969J2BWL63NQ/97398ab4f794cd91c68b1fc52bb608667d3590e6b26273cd2660a4f938af3523",
+    "reference": "SG261217OTHRXB6L",
+    "symbol": "B73",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 0.127
+    },
+    "total_value": 1995.8,
+    "total_shares_purchased": 15700,
+    "treasury_shares_after_purchase": 18152485,
+    "mandate": {
+      "mandate_total": 166861520,
+      "cumulative_purchased": 34670300,
+      "mandate_remaining": 132191220,
+      "mandate_start": "2026-04-29",
+      "mandate_end": "2027-04-29"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/B4F28E9WO2QUO1VM/05896883a6a4d664b456862ba7425d0370372db2677a4681538c09b14af96fc3",
+    "reference": "SG261217OTHRZZ5D",
+    "symbol": "OU8",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "highest": 1.19,
+      "lowest": 1.19
+    },
+    "total_value": 357856.47,
+    "total_shares_purchased": 300000,
+    "treasury_shares_after_purchase": 2993500,
+    "mandate": {
+      "mandate_total": 84077862,
+      "cumulative_purchased": 2993500,
+      "mandate_remaining": 81084362,
+      "mandate_start": "2026-04-28",
+      "mandate_end": "2027-04-28"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9019M0LG0R61ZN74/4b74fd73d6418d15e00e1c43d74bb3354f2ac339c9f8af60b954a39613af5b66",
+    "reference": "SG261217OTHRGHXP",
+    "symbol": "5UF",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy Back",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "highest": 0.295,
+      "lowest": 0.295
+    },
+    "total_value": 206860.51,
+    "total_shares_purchased": 700000,
+    "treasury_shares_after_purchase": 24337422,
+    "mandate": {
+      "mandate_total": 112651405,
+      "cumulative_purchased": 20122900,
+      "mandate_remaining": 92528505,
+      "mandate_start": "2026-04-28",
+      "mandate_end": "2027-04-28"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/PND89ZCXWJEA227V/42df3e9343668f65b1ff82c3c737cc823424cc2869207a5fafa038e24f3f4042",
+    "reference": "SG261217OTHRS95I",
+    "symbol": "BSL",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Share Buy Back - Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 0.82
+    },
+    "total_value": 41053.64,
+    "total_shares_purchased": 50000,
+    "treasury_shares_after_purchase": 67147000,
+    "mandate": {
+      "mandate_total": 184016087,
+      "cumulative_purchased": 23484200,
+      "mandate_remaining": 160531887,
+      "mandate_start": "2026-04-24",
+      "mandate_end": "2027-04-24"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IP7PFL6VTEEITID4/a7ada38e6c58b01ec72e538ddfa83d719467140caaa0af828e233181750bdbf5",
+    "reference": "SG261217OTHRS14Q",
+    "symbol": "D05",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "highest": 59.8,
+      "lowest": 58.91
+    },
+    "total_value": 8922655.1,
+    "total_shares_purchased": 150000,
+    "treasury_shares_after_purchase": 32039,
+    "mandate": {
+      "mandate_total": 85313394,
+      "cumulative_purchased": 650000,
+      "mandate_remaining": 84663394,
+      "mandate_start": "2026-03-31",
+      "mandate_end": "2027-03-31"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/RUKE9RN596JUOI4U/ebb49c8844d882a771978c69c24106cc4ac0d471e6294b3c4218979d9048d229",
+    "reference": "SG261217OTHRUANP",
+    "symbol": "C33",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Share Buy Back - Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 0.26979
+    },
+    "total_value": 64700.75,
+    "total_shares_purchased": 239400,
+    "treasury_shares_after_purchase": 27674500,
+    "mandate": {
+      "mandate_total": 84405805,
+      "cumulative_purchased": 8836400,
+      "mandate_remaining": 75569405,
+      "mandate_start": "2026-10-26",
+      "mandate_end": "2027-10-26"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/Y0COCJ8OLY4N3PB0/ac262450cf74106627159f5b494ff5a0b86b688d27d4a2e80f8500202d864860",
+    "reference": "SG261217OTHRZFP2",
+    "symbol": "F03",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Share Buy Back - Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-17",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 1.74545
+    },
+    "total_value": 349623.1,
+    "total_shares_purchased": 200000,
+    "treasury_shares_after_purchase": 9458188,
+    "mandate": {
+      "mandate_total": 54985242,
+      "cumulative_purchased": 10921500,
+      "mandate_remaining": 44063742,
+      "mandate_start": "2026-04-17",
+      "mandate_end": "2027-04-17"
+    }
+  },
+  {
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/QIOJ8GT5PLC348SR/3637e2c0923d8cca8f34b7c64792a2928366a5113db6f8a9923c8d3a5947474c",
     "reference": "SG261216OTHRKNXF",
     "symbol": "S59",
@@ -151,6 +388,27 @@
     }
   },
   {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/QU1QM05KEK6HLE19/0a22f5a9ea25168b129759cc8dab06d11d8b6f71d089a360bef5925282a1a907",
+    "reference": "SG261216OTHRIQNN",
+    "symbol": "B73",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-16",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 0.127
+    },
+    "total_value": 407.08,
+    "total_shares_purchased": 3200,
+    "treasury_shares_after_purchase": 18136785,
+    "mandate": {
+      "mandate_total": 166861520,
+      "cumulative_purchased": 34654600,
+      "mandate_remaining": 132206920,
+      "mandate_start": "2026-04-29",
+      "mandate_end": "2027-04-29"
+    }
+  },
+  {
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/NHU8PL6PFDPPI67T/b01c498b40c6f8d5e66fff5630b6f623822c2c1397f4a9e6d99f55f00004db3a",
     "reference": "SG261216OTHRPG7F",
     "symbol": "D05",
@@ -298,6 +556,27 @@
       "mandate_remaining": 81654362,
       "mandate_start": "2026-04-28",
       "mandate_end": "2027-04-28"
+    }
+  },
+  {
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/W5OHKIW8TB11ZLHF/47610466bf44cea4327fbcfc6be38818a1abfab2a0e7e7820ef80db863eaf8da",
+    "reference": "SG261215OTHREN3T",
+    "symbol": "B73",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
+    "purchase_date": "2026-12-15",
+    "type": "On Market",
+    "price_per_share": {
+      "price_paid_per_share": 0.127
+    },
+    "total_value": 254.58,
+    "total_shares_purchased": 2000,
+    "treasury_shares_after_purchase": 18133585,
+    "mandate": {
+      "mandate_total": 166861520,
+      "cumulative_purchased": 34651400,
+      "mandate_remaining": 132210120,
+      "mandate_start": "2026-04-29",
+      "mandate_end": "2027-04-29"
     }
   },
   {
@@ -469,200 +748,6 @@
       "mandate_remaining": 160848987,
       "mandate_start": "2026-04-24",
       "mandate_end": "2027-04-24"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3FPO3GDSVSHA5TPJ/99335b13eadd17edf51b65161a8c46c58579a86b8193053aedf7d9e2e6962482",
-    "reference": "SG261214OTHRBIOF",
-    "symbol": "AWI",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "highest": 1.7,
-      "lowest": 1.68
-    },
-    "total_value": 1253665.59,
-    "total_shares_purchased": 736700,
-    "treasury_shares_after_purchase": 1439400,
-    "mandate": {
-      "mandate_total": 12787031,
-      "cumulative_purchased": 1439400,
-      "mandate_remaining": 11347631,
-      "mandate_start": "2026-04-30",
-      "mandate_end": "2027-04-30"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IPURB2MLTL1HZ87R/b540f07b3fbc84992c43c95196feab37877ce8f974ca9048a2f073eb2394cfef",
-    "reference": "SG261214OTHRZ3PA",
-    "symbol": "5TP",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "highest": 0.83,
-      "lowest": 0.825
-    },
-    "total_value": 23275.81,
-    "total_shares_purchased": 28000,
-    "treasury_shares_after_purchase": 4824900,
-    "mandate": {
-      "mandate_total": 40528910,
-      "cumulative_purchased": 2421000,
-      "mandate_remaining": 38107910,
-      "mandate_start": "2026-04-30",
-      "mandate_end": "2027-04-30"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/I7DAJN58VZT15Z0Q/0168ef375c8d6ea0194282bce65e2ce06c22d0170393004b90933beee1425c1f",
-    "reference": "SG261214OTHRJ2XG",
-    "symbol": "5UX",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "price_paid_per_share": 0.071
-    },
-    "total_value": 7147.08,
-    "total_shares_purchased": 100000,
-    "treasury_shares_after_purchase": 131698000,
-    "mandate": {
-      "mandate_total": 209823205,
-      "cumulative_purchased": 5908100,
-      "mandate_remaining": 203915105,
-      "mandate_start": "2026-10-28",
-      "mandate_end": "2027-10-28"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/2HVMDNWDL3S3O4KB/2d14937fbf4e6e96e4a6d8d527f8f698f0493a8ad2fd27b2bd322515964584e6",
-    "reference": "SG261214OTHR3PMH",
-    "symbol": "5UF",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy Back",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "highest": 0.295,
-      "lowest": 0.295
-    },
-    "total_value": 236411.96,
-    "total_shares_purchased": 800000,
-    "treasury_shares_after_purchase": 22237422,
-    "mandate": {
-      "mandate_total": 112651405,
-      "cumulative_purchased": 18022900,
-      "mandate_remaining": 94628505,
-      "mandate_start": "2026-04-28",
-      "mandate_end": "2027-04-28"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OZ2ZFXVUIM8GS9JM/13d0993306a91a0b727d1c76c4d3bc851fcbdb1a24c48d1b3f83078f8e4632cc",
-    "reference": "SG261211OTHRLS7Q",
-    "symbol": "5UF",
-    "title": "REPL::Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy Back",
-    "purchase_date": "2026-12-11",
-    "type": "On Market",
-    "price_per_share": {
-      "highest": 0.295,
-      "lowest": 0.295
-    },
-    "total_value": 98081.62,
-    "total_shares_purchased": 331900,
-    "treasury_shares_after_purchase": 21437422,
-    "mandate": {
-      "mandate_total": 112651405,
-      "cumulative_purchased": 17222900,
-      "mandate_remaining": 95428505,
-      "mandate_start": "2026-04-28",
-      "mandate_end": "2027-04-28"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1YC6SZE5JKGI354X/b39b098e7404dbde60a33e3b7ce6c341c20143c90c9cfa6646957648e9b515e6",
-    "reference": "SG261214OTHR2BUF",
-    "symbol": "A30",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy Back",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "highest": 0.154,
-      "lowest": 0.154
-    },
-    "total_value": 15427.23,
-    "total_shares_purchased": 100000,
-    "treasury_shares_after_purchase": 35889415,
-    "mandate": {
-      "mandate_total": 93791434,
-      "cumulative_purchased": 15516200,
-      "mandate_remaining": 78275234,
-      "mandate_start": "2026-04-28",
-      "mandate_end": "2027-04-28"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LCV2J65MZI103NNJ/b3ec75565ab2f1460bd30692d21ac1e20386acbe71d4bdaa4837d8459edd2cbb",
-    "reference": "SG261214OTHRHSGQ",
-    "symbol": "BSL",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Share Buy Back - Daily Share Buy-Back Notice",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "price_paid_per_share": 0.81
-    },
-    "total_value": 202764.87,
-    "total_shares_purchased": 250000,
-    "treasury_shares_after_purchase": 66683100,
-    "mandate": {
-      "mandate_total": 184016087,
-      "cumulative_purchased": 23020300,
-      "mandate_remaining": 160995787,
-      "mandate_start": "2026-04-24",
-      "mandate_end": "2027-04-24"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8YFJCWAZHGGISXC5/0d52d9bc103b72294b8db314d6d801f1cdae00e98d380119f40454ecacbe2302",
-    "reference": "SG261214OTHR5C3Y",
-    "symbol": "O39",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy-Back Notice",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "price_paid_per_share": 24.97
-    },
-    "total_value": 15000799.44,
-    "total_shares_purchased": 600000,
-    "treasury_shares_after_purchase": 8756703,
-    "mandate": {
-      "mandate_total": 224460790,
-      "cumulative_purchased": 3447300,
-      "mandate_remaining": 221013490,
-      "mandate_start": "2026-04-16",
-      "mandate_end": "2027-04-16"
-    }
-  },
-  {
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/49YKI661GCLHPQSQ/36fc09aaee64b473bbaa2016658c56485b07dde6d36241f8f223b76f4394ed0f",
-    "reference": "SG261214OTHR2QWN",
-    "symbol": "5LY",
-    "title": "Share Buy Back - Daily Share Buy-Back Notice::Share Buy Back - Daily Share Buy Back Notice",
-    "purchase_date": "2026-12-14",
-    "type": "On Market",
-    "price_per_share": {
-      "price_paid_per_share": 0.097
-    },
-    "total_value": 291920.23,
-    "total_shares_purchased": 3000000,
-    "treasury_shares_after_purchase": 19659900,
-    "mandate": {
-      "mandate_total": 375931608,
-      "cumulative_purchased": 15458500,
-      "mandate_remaining": 360473108,
-      "mandate_start": "2026-01-23",
-      "mandate_end": "2027-01-23"
     }
   }
 ]
