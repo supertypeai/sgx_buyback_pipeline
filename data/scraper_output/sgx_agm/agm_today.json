@@ -1,35 +1,19 @@
 [
   {
-    "symbol": "BHD",
-    "recording_date": "2026-12-16",
-    "agm_date": "2026-12-30",
+    "symbol": "D03",
+    "recording_date": "2026-11-25",
+    "agm_date": "2026-12-18",
     "meeting_type": "AGM",
     "agm_time": "10:00:00",
-    "agm_place": "Function Room, LR Floor, 380 Jalan Besar, ARC 380, Singapore 209000",
+    "agm_place": "Ballroom 2, Level 3, Amara Singapore, 165 Tanjong Pagar Road, Singapore 088539",
     "agm_place_desc": "Onsite",
     "summary": null,
     "tags": null,
     "sias_questions_pdf": null,
     "sias_response_pdf": null,
     "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/LMY45ETFK7M308QT/9df58e7a53c9c9552fa5420ac3b1cd58eee5832139d72b0177d5e7b1ba1aed19",
-    "ref_id": "SG261216MEETGCE8"
-  },
-  {
-    "symbol": "RFNB",
-    "recording_date": "2026-12-16",
-    "agm_date": "2027-04-26",
-    "meeting_type": "AGM",
-    "agm_time": "09:00:00",
-    "agm_place": "To be announced.",
-    "agm_place_desc": null,
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/UVFXFP331B91M2SW/d356fcb6757b7c28b20ba6fcd9edc74b8c700d2b282fb0f05c4c01d15899286c",
-    "ref_id": "SG261216MEETUTPS"
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/7LXSLDU69HD8OLMJ/2952ac80b1a292eb1e2b1eaf09a91cc5448c7cf07259395c4d1597f8a1df402e",
+    "ref_id": "SG261125MEETFVWH"
   },
   {
     "symbol": "BFT",
@@ -94,37 +78,5 @@
     "qa": null,
     "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/ODHTTGS4IHJ1T1GU/ef8019705c27227ed513b1bb39e888b59e1ce4a3806175444aa16bd981ca4c59",
     "ref_id": "SG261217XMETJ4CP"
-  },
-  {
-    "symbol": "A7RU",
-    "recording_date": "2026-12-01",
-    "agm_date": "2026-12-16",
-    "meeting_type": "EGM",
-    "agm_time": "15:00:00",
-    "agm_place": "Suntec Singapore Convention & Exhibition CentreSummit 1, Level 31 Raffles Boulevard, Suntec CitySingapore 039593",
-    "agm_place_desc": "Onsite",
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/IE1FCZMJ16BSUE4Y/3072d649e9de3aafc3eb94e4a52d99849823230b3b62c1c2448aecda4128df2d",
-    "ref_id": "SG261201XMETOGHM"
-  },
-  {
-    "symbol": "P74",
-    "recording_date": "2026-11-26",
-    "agm_date": "2026-12-16",
-    "meeting_type": "EGM",
-    "agm_time": "10:00:00",
-    "agm_place": "Room 1910, 19/F, Hip Shing Hong Centre, 55 Des Voeux Road Central, Central, Hong Kong.Any shareholder of depositor or proxy who wishes to take part in the Special General Meeting from Singapore, may attend via video conference which to be held at Room 508, Level 5, RELC International Hotel, 30 Orange Grove Road, Singapore 258352.",
-    "agm_place_desc": "Onsite",
-    "summary": null,
-    "tags": null,
-    "sias_questions_pdf": null,
-    "sias_response_pdf": null,
-    "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/FQW4UR4FLEOM5FQ2/b324723e37a6a2e6028f7f693210e59e61be69b69b47a43c0b8afa734cf3a483",
-    "ref_id": "SG261126XMETNENS"
   }
 ]
