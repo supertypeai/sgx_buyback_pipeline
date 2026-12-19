@@ -1,156 +1,24 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/I0VVQW6U0ILGI40V/916518__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2017%20Dec%202026.pdf",
-    "timestamp": "2026-12-15",
-    "transaction_type": "buy",
-    "holder_name": "Ow Chio Kiat",
-    "transaction_value": 19110,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/LK2VPY9LXFOMIZJ9/916619__Form%203%20-%20HLCH_HLE.pdf",
+    "timestamp": "2026-11-27",
+    "transaction_type": "sell",
+    "holder_name": "Hong Leong Corporation Holdings Pte Ltd",
+    "transaction_value": 1196496,
     "share_percentage_transaction": {
-      "total": 3e-05,
-      "deemed": 0.0,
-      "direct": 3e-05
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 710413342,
-          "percentage": 0.4767
-        },
-        "deemed": {
-          "amount": 53832753,
-          "percentage": 0.03612
-        },
-        "direct": {
-          "amount": 656580589,
-          "percentage": 0.44058
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 710374342,
-          "percentage": 0.47667
-        },
-        "deemed": {
-          "amount": 53832753,
-          "percentage": 0.03612
-        },
-        "direct": {
-          "amount": 656541589,
-          "percentage": 0.44055
-        }
-      }
-    },
-    "symbol": "H07.SI",
-    "price_per_share": [
-      {
-        "price": 0.49,
-        "amount": 39000
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Ow Chio Kiat buys S$19,110 of Stamford Land Corp Ltd shares",
-    "body": "Ow Chio Kiat bought 39,000 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$19,110. Total interest rises from 710,374,342 to 710,413,342 shares, with the stake unchanged at 47.67%.",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "hotels-resorts-leisure",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
-    "relationship_text": null,
-    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "Stamford Land Corp Ltd",
-    "transaction_reference": "774647643198554"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/I0VVQW6U0ILGI40V/916518__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2017%20Dec%202026.pdf",
-    "timestamp": "2026-12-16",
-    "transaction_type": "buy",
-    "holder_name": "Ow Chio Kiat",
-    "transaction_value": 30086,
-    "share_percentage_transaction": {
-      "total": 4e-05,
-      "deemed": 0.0,
-      "direct": 4e-05
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 710474742,
-          "percentage": 0.47674
-        },
-        "deemed": {
-          "amount": 53832753,
-          "percentage": 0.03612
-        },
-        "direct": {
-          "amount": 656641989,
-          "percentage": 0.44062
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 710413342,
-          "percentage": 0.4767
-        },
-        "deemed": {
-          "amount": 53832753,
-          "percentage": 0.03612
-        },
-        "direct": {
-          "amount": 656580589,
-          "percentage": 0.44058
-        }
-      }
-    },
-    "symbol": "H07.SI",
-    "price_per_share": [
-      {
-        "price": 0.49,
-        "amount": 61400
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Ow Chio Kiat buys S$30,086 of Stamford Land Corp Ltd shares",
-    "body": "Ow Chio Kiat bought 61,400 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$30,086. Total interest rises from 710,413,342 to 710,474,742 shares, with the stake unchanged at 47.67%.",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "hotels-resorts-leisure",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
-    "relationship_text": null,
-    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": null,
-    "company_name": "Stamford Land Corp Ltd",
-    "transaction_reference": "651323467150211"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/VWGCEKVSU244WRLT/916481__Form%201%20-%20GLL%20Shares%20Acquisition%20on%2015%20Dec%202026_SGX.pdf",
-    "timestamp": "2026-12-15",
-    "transaction_type": "buy",
-    "holder_name": "Quek Leng Chan",
-    "transaction_value": 196520,
-    "share_percentage_transaction": {
-      "total": 0.0001,
-      "deemed": 0.0001,
+      "total": 0.0011,
+      "deemed": 0.0011,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 851697770,
-          "percentage": 0.7197
+          "amount": 55280500,
+          "percentage": 0.2015
         },
         "deemed": {
-          "amount": 851697770,
-          "percentage": 0.7197
+          "amount": 55280500,
+          "percentage": 0.2015
         },
         "direct": {
           "amount": 0,
@@ -159,12 +27,12 @@
       },
       "before": {
         "total": {
-          "amount": 851587970,
-          "percentage": 0.7196
+          "amount": 55571900,
+          "percentage": 0.2026
         },
         "deemed": {
-          "amount": 851587970,
-          "percentage": 0.7196
+          "amount": 55571900,
+          "percentage": 0.2026
         },
         "direct": {
           "amount": 0,
@@ -172,161 +40,161 @@
         }
       }
     },
-    "symbol": "F17.SI",
+    "symbol": "BEC.SI",
     "price_per_share": [
       {
-        "price": 1.7898,
-        "amount": 109800
+        "price": 4.106,
+        "amount": 291400
       }
     ],
-    "holder_type": "insider",
-    "title": "Quek Leng Chan's deemed interest in GuocoLand Ltd rises after S$197K share purchase",
-    "body": "Quek Leng Chan's deemed interest in GuocoLand Ltd rose after GuoLine Group Management Company Pte. Ltd bought 109,800 shares in a market transaction at S$1.7898 per share, for a total of S$196,520. No shares are held directly. Total interest rises from 851,587,970 shares (71.96%) to 851,697,770 shares (71.97%).",
-    "sector": "properties-real-estate",
-    "sub_sector": "real-estate-development",
+    "holder_type": "institution",
+    "title": "Hong Leong Corporation Holdings Pte Ltd's deemed interest in BRC Asia Ltd falls after S$1.2M share sale",
+    "body": "Hong Leong Corporation Holdings Pte Ltd's deemed interest in BRC Asia Ltd fell after Starich Investments Pte. Ltd sold 291,400 shares in a market transaction at S$4.106 per share, for a total of S$1,196,496. No shares are held directly. Total interest falls from 55,571,900 shares (20.26%) to 55,280,500 shares (20.15%).",
+    "sector": "basic-materials",
+    "sub_sector": "metals-mining",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Purchase in the open market by GuoLine Group Management Company Pte. Ltd. (\"GGMC\"). Mr Quek Leng Chan is deemed to be interested in the shares of GuocoLand Limited held by GGMC by virtue of the operation of the provisions of Section 4 of the Securities And Futures Act 2001.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of the no. of ordinary voting shares immediately before and after the transaction is based on GLL's issued ordinary share capital of 1,183,373,276 as at 15 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
-    "circumstance_key": "Securities via market transaction",
-    "change_reason": null,
-    "acting_party": "GuoLine Group Management Company Pte. Ltd",
-    "company_name": "GuocoLand Ltd",
-    "transaction_reference": "747675458171311"
-  },
-  {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/F7THP4RA2M0TW73S/916468__eFORM3V2-Pang%20Yoke%20Chun-20261217.pdf",
-    "timestamp": "2026-12-15",
-    "transaction_type": "buy",
-    "holder_name": "Pang Yoke Chun",
-    "transaction_value": null,
-    "share_percentage_transaction": {
-      "total": 7e-05,
-      "deemed": 7e-05,
-      "direct": 0.0
-    },
-    "interest_breakdown": {
-      "after": {
-        "total": {
-          "amount": 85381485,
-          "percentage": 0.1855
-        },
-        "deemed": {
-          "amount": 79268396,
-          "percentage": 0.17222
-        },
-        "direct": {
-          "amount": 6113089,
-          "percentage": 0.01328
-        }
-      },
-      "before": {
-        "total": {
-          "amount": 85348085,
-          "percentage": 0.18543
-        },
-        "deemed": {
-          "amount": 79234996,
-          "percentage": 0.17215
-        },
-        "direct": {
-          "amount": 6113089,
-          "percentage": 0.01328
-        }
-      }
-    },
-    "symbol": "500.SI",
-    "price_per_share": [
-      {
-        "price": null,
-        "amount": 33400
-      }
-    ],
-    "holder_type": "insider",
-    "title": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rises after purchase of 33,400 shares",
-    "body": "Pang Yoke Chun's deemed interest in Tai Sin Electric Ltd rose after Lim Boon Hock Bernard bought 33,400 shares in a market transaction. The direct holding is unchanged at 6,113,089 shares. Total interest rises from 85,348,085 shares (18.54%) to 85,381,485 shares (18.55%).",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
-    "tags": [],
-    "source_is_manual": false,
-    "deemed_interest_text": "Mdm. Pang Yoke Chun is deemed to have an interest in 79,268,396 shares held by her husband, Mr. Lim Boon Hock Bernard.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 17 December 2026. Substantial Shareholder finds reporting every change in interest convenient and less prone to omissions.  This voluntary disclosure has been made even though the change in interest in shares did not cross a percentage level.",
-    "filing_type": "form_3_part_ii",
+    "deemed_interest_text": "Between 25 and 27 November 2026, Starich Investments Pte. Ltd., a subsidiary of HLCH, disposed of its entire interest in BRC comprising 291,400 ordinary shares of BRC (“BRC Shares”). Following these disposals, HLCH is deemed under Section 4 of the Securities and Futures Act 2001 (“SFA”) to have an interest in an aggregate of 55,280,500 BRC Shares held by its other subsidiaries, Hong Leong Asia Investments Pte. Ltd. and Rex Plastics Pte. Ltd.",
+    "relationship_text": "Hong Leong Enterprises Pte. Ltd. (“HLE”) is deemed under Section 4 of the SFA to have an interest in the 55,280,500 BRC Shares held indirectly by HLCH, in which it is entitled to exercise or control the exercise of not less than 20% of the voting shares in HLCH. This notification is submitted as an update of the deemed interest of HLCH in BRC notwithstanding that there is no change in the percentage level of HLCH’s total interest in BRC arising from the transactions disclosed herein.",
+    "remarks_text": "The percentages of shareholding held immediately before and after the transactions are computed based on 274,350,089 BRC shares (excluding 1,626,600 treasury shares) as at 27 November 2026.",
+    "filing_type": "form_3_part_iii_iv",
     "notification_type": "change_in_level",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
-    "acting_party": "Lim Boon Hock Bernard",
-    "company_name": "Tai Sin Electric Ltd",
-    "transaction_reference": "266557643213955"
+    "acting_party": "Starich Investments Pte. Ltd",
+    "company_name": "BRC Asia Ltd",
+    "transaction_reference": "220537643019183"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/4E1CDBDF6AL1YSA9/916460__eFORM1V2-Bernard%20Lim-20261217.pdf",
-    "timestamp": "2026-12-15",
-    "transaction_type": "buy",
-    "holder_name": "Lim Boon Hock Bernard",
-    "transaction_value": 16032,
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/LK2VPY9LXFOMIZJ9/916619__Form%203%20-%20HLCH_HLE.pdf",
+    "timestamp": "2026-11-27",
+    "transaction_type": "sell",
+    "holder_name": "Hong Leong Enterprises Pte. Ltd",
+    "transaction_value": 1196496,
     "share_percentage_transaction": {
-      "total": 7e-05,
-      "deemed": 0.0,
-      "direct": 7e-05
+      "total": 0.0011,
+      "deemed": 0.0011,
+      "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 85381485,
-          "percentage": 0.1855
+          "amount": 55280500,
+          "percentage": 0.2015
         },
         "deemed": {
-          "amount": 6113089,
-          "percentage": 0.01328
+          "amount": 55280500,
+          "percentage": 0.2015
         },
         "direct": {
-          "amount": 79268396,
-          "percentage": 0.17222
+          "amount": 0,
+          "percentage": 0.0
         }
       },
       "before": {
         "total": {
-          "amount": 85348085,
-          "percentage": 0.18543
+          "amount": 55571900,
+          "percentage": 0.2026
         },
         "deemed": {
-          "amount": 6113089,
-          "percentage": 0.01328
+          "amount": 55571900,
+          "percentage": 0.2026
         },
         "direct": {
-          "amount": 79234996,
-          "percentage": 0.17215
+          "amount": 0,
+          "percentage": 0.0
         }
       }
     },
-    "symbol": "500.SI",
+    "symbol": "BEC.SI",
     "price_per_share": [
       {
-        "price": 0.48,
-        "amount": 33400
+        "price": 4.106,
+        "amount": 291400
       }
     ],
-    "holder_type": "insider",
-    "title": "Lim Boon Hock Bernard buys S$16,032 of Tai Sin Electric Ltd shares",
-    "body": "Lim Boon Hock Bernard bought 33,400 shares of Tai Sin Electric Ltd in a market transaction at S$0.48 per share, for a total of S$16,032. Total interest rises from 85,348,085 shares (18.54%) to 85,381,485 shares (18.55%).",
-    "sector": "industrials",
-    "sub_sector": "industrial-machinery-parts",
+    "holder_type": "institution",
+    "title": "Hong Leong Enterprises Pte. Ltd's deemed interest in BRC Asia Ltd falls after S$1.2M share sale",
+    "body": "Hong Leong Enterprises Pte. Ltd's deemed interest in BRC Asia Ltd fell after Starich Investments Pte. Ltd sold 291,400 shares in a market transaction at S$4.106 per share, for a total of S$1,196,496. No shares are held directly. Total interest falls from 55,571,900 shares (20.26%) to 55,280,500 shares (20.15%).",
+    "sector": "basic-materials",
+    "sub_sector": "metals-mining",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Mr. Lim Boon Hock Bernard is deemed to have an interest in 6,113,089 shares held by his wife, Mdm. Pang Yoke Chun.",
-    "relationship_text": null,
-    "remarks_text": "The percentage of shareholding immediately before and after the transaction is calculated based on the Company's number of issued ordinary shares (excluding treasury shares) of 460,261,841 shares as at 17 December 2026.",
-    "filing_type": "form_1",
-    "notification_type": null,
+    "deemed_interest_text": "HLE is deemed under Section 4 of the SFA to have an interest in an aggregate of 55,280,500 BRC Shares held indirectly by HLCH, in which HLE is entitled to exercise or control the exercise of not less than 20% of the voting shares in HLCH. This notification is submitted as an update of the deemed interest of HLE in BRC notwithstanding that there is no change in the percentage level of HLE’s total interest in BRC arising from the transactions disclosed herein.",
+    "relationship_text": "Please refer to item 8 above.",
+    "remarks_text": "The percentages of shareholding held immediately before and after the transactions are computed based on 274,350,089 BRC shares (excluding 1,626,600 treasury shares) as at 27 November 2026.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
+    "acting_party": "Starich Investments Pte. Ltd",
+    "company_name": "BRC Asia Ltd",
+    "transaction_reference": "220537643019183"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/NKZUVL8DRH0WOPNF/916609__CICT%2020261216%20Form%203_final.pdf",
+    "timestamp": "2026-12-16",
+    "transaction_type": "others",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0011,
+      "deemed": 0.0011,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 643437399,
+          "percentage": 0.0807
+        },
+        "deemed": {
+          "amount": 643437399,
+          "percentage": 0.0807
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 634816699,
+          "percentage": 0.0796
+        },
+        "deemed": {
+          "amount": 634816699,
+          "percentage": 0.0796
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C38U.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 8620700
+      }
+    ],
+    "holder_type": "institution",
+    "title": "BlackRock, Inc reports change in deemed interest in CapitaLand Integrated Commercial Trust",
+    "body": "BlackRock, Inc reported a change in deemed interest in CapitaLand Integrated Commercial Trust. The filing attributes the change to an increase in shares held as collateral. The transaction involved 8,620,700 units. No units are held directly. Total interest rises from 634,816,699 units (7.96%) to 643,437,399 units (8.07%).",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.BlackRock France SAS 2.Aperio Group, LLC 3.BlackRock Advisors, LLC 4.BlackRock Financial Management, Inc. 5.BlackRock Investment Management, LLC 6.BlackRock Investment Management (Australia) Limited 7.BlackRock (Luxembourg) S.A. 8.BlackRock (Netherlands) B.V. 9.BlackRock Fund Managers Ltd 10.BlackRock Life Limited 11.BlackRock Asset Management Canada Limited 12.BlackRock Asset Management Ireland Limited 13.BlackRock Asset Management North Asia Limited 14.BlackRock Asset Management Schweiz AG 15.BlackRock (Singapore) Limited 16.BlackRock Advisors (UK) Limited 17.BlackRock Fund Advisors 18.BlackRock Investment Management (Taiwan) Limited 19.BlackRock International Limited 20.BlackRock Institutional Trust Company, N.A. 21.BlackRock Japan Co Ltd 22.BlackRock Investment Management (UK) Ltd 23.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "an increase in shares held as collateral",
     "acting_party": null,
-    "company_name": "Tai Sin Electric Ltd",
-    "transaction_reference": "825547643293684"
+    "company_name": "CapitaLand Integrated Commercial Trust",
+    "transaction_reference": "381413345152001"
   }
 ]
