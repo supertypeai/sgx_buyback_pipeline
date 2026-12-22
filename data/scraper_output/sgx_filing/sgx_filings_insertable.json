@@ -1,1 +1,1268 @@
-[]
+[
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/2NWBXEEOSGKQSWC4/916790__eFORM1V2%20-%20Mdm%20Michelle%20Liem%2021%20December%202026.pdf",
+    "timestamp": "2026-12-17",
+    "transaction_type": "buy",
+    "holder_name": "Michelle Liem Mei Fung",
+    "transaction_value": 594621,
+    "share_percentage_transaction": {
+      "total": 0.0017,
+      "deemed": 0.0017,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "deemed": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 769906129,
+          "percentage": 0.60642
+        },
+        "deemed": {
+          "amount": 769906129,
+          "percentage": 0.60642
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "T24.SI",
+    "price_per_share": [
+      {
+        "price": 0.2743,
+        "amount": 2167700
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Michelle Liem Mei Fung's deemed interest in Tuan Sing Holdings Ltd rises after S$595K share purchase",
+    "body": "Michelle Liem Mei Fung's deemed interest in Tuan Sing Holdings Ltd rose after a party linked to the holder bought 2,167,700 shares in a market transaction at S$0.2743 per share, for a total of S$594,621. No shares are held directly. Total interest rises from 769,906,129 shares (60.64%) to 772,073,829 shares (60.81%).",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mdm Michelle Liem Mei Fung is deemed interested in the abovementioned shares held by Nuri Holdings (S) Pte Ltd and Greenpark Investments Pte Ltd by virtue of Section 4 of the Securities and Futures Act 2001.",
+    "relationship_text": null,
+    "remarks_text": "The percentage before and after the change is calculated based on 1,269,601,474 issued shares (excluding treasury shares) in Tuan Sing Holdings Limited as at 21 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Tuan Sing Holdings Ltd",
+    "transaction_reference": "685196346741680"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/2NWBXEEOSGKQSWC4/916790__eFORM1V2%20-%20Mdm%20Michelle%20Liem%2021%20December%202026.pdf",
+    "timestamp": "2026-12-21",
+    "transaction_type": "buy",
+    "holder_name": "Michelle Liem Mei Fung",
+    "transaction_value": 135436,
+    "share_percentage_transaction": {
+      "total": 0.00039,
+      "deemed": 0.00039,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 772559229,
+          "percentage": 0.60851
+        },
+        "deemed": {
+          "amount": 772559229,
+          "percentage": 0.60851
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "deemed": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "T24.SI",
+    "price_per_share": [
+      {
+        "price": 0.279,
+        "amount": 485400
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Michelle Liem Mei Fung's deemed interest in Tuan Sing Holdings Ltd rises after S$135K share purchase",
+    "body": "Michelle Liem Mei Fung's deemed interest in Tuan Sing Holdings Ltd rose after a party linked to the holder bought 485,400 shares in a market transaction at S$0.279 per share, for a total of S$135,436. No shares are held directly. Total interest rises from 772,073,829 shares (60.81%) to 772,559,229 shares (60.85%).",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mdm Michelle Liem Mei Fung is deemed interested in the abovementioned shares held by Nuri Holdings (S) Pte Ltd and Greenpark Investments Pte Ltd by virtue of Section 4 of the Securities and Futures Act 2001.",
+    "relationship_text": null,
+    "remarks_text": "The percentage before and after the change is calculated based on 1,269,601,474 issued shares (excluding treasury shares) in Tuan Sing Holdings Limited as at 21 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Tuan Sing Holdings Ltd",
+    "transaction_reference": "711317643635151"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/OKNFNZX5VL5JHNNN/916788__eFORM1V2%20-%20Mr%20William%20Liem%2021%20December%202026.pdf",
+    "timestamp": "2026-12-17",
+    "transaction_type": "buy",
+    "holder_name": "William Nursalim Alias William Liem",
+    "transaction_value": 594621,
+    "share_percentage_transaction": {
+      "total": 0.0017,
+      "deemed": 0.0017,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "deemed": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 769906129,
+          "percentage": 0.60642
+        },
+        "deemed": {
+          "amount": 769906129,
+          "percentage": 0.60642
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "T24.SI",
+    "price_per_share": [
+      {
+        "price": 0.2743,
+        "amount": 2167700
+      }
+    ],
+    "holder_type": "insider",
+    "title": "William Nursalim Alias William Liem's deemed interest in Tuan Sing Holdings Ltd rises after S$595K share purchase",
+    "body": "William Nursalim Alias William Liem's deemed interest in Tuan Sing Holdings Ltd rose after a party linked to the holder bought 2,167,700 shares in a market transaction at S$0.2743 per share, for a total of S$594,621. No shares are held directly. Total interest rises from 769,906,129 shares (60.64%) to 772,073,829 shares (60.81%).",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mr William Nursalim alias William Liem is deemed interested in the abovementioned shares held by Nuri Holdings (S) Pte Ltd and Greenpark Investments Pte Ltd by virtue of Section 4 of the Securities and Futures Act 2001.",
+    "relationship_text": null,
+    "remarks_text": "The percentage before and after the change is calculated based on 1,269,601,474 issued shares (excluding treasury shares) in Tuan Sing Holdings Limited as at 21 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Tuan Sing Holdings Ltd",
+    "transaction_reference": "685196346741680"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/OKNFNZX5VL5JHNNN/916788__eFORM1V2%20-%20Mr%20William%20Liem%2021%20December%202026.pdf",
+    "timestamp": "2026-12-21",
+    "transaction_type": "buy",
+    "holder_name": "William Nursalim Alias William Liem",
+    "transaction_value": 135436,
+    "share_percentage_transaction": {
+      "total": 0.00039,
+      "deemed": 0.00039,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 772559229,
+          "percentage": 0.60851
+        },
+        "deemed": {
+          "amount": 772559229,
+          "percentage": 0.60851
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "deemed": {
+          "amount": 772073829,
+          "percentage": 0.60812
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "T24.SI",
+    "price_per_share": [
+      {
+        "price": 0.279,
+        "amount": 485400
+      }
+    ],
+    "holder_type": "insider",
+    "title": "William Nursalim Alias William Liem's deemed interest in Tuan Sing Holdings Ltd rises after S$135K share purchase",
+    "body": "William Nursalim Alias William Liem's deemed interest in Tuan Sing Holdings Ltd rose after a party linked to the holder bought 485,400 shares in a market transaction at S$0.279 per share, for a total of S$135,436. No shares are held directly. Total interest rises from 772,073,829 shares (60.81%) to 772,559,229 shares (60.85%).",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Mr William Nursalim alias William Liem is deemed interested in the abovementioned shares held by Nuri Holdings (S) Pte Ltd and Greenpark Investments Pte Ltd by virtue of Section 4 of the Securities and Futures Act 2001.",
+    "relationship_text": null,
+    "remarks_text": "The percentage before and after the change is calculated based on 1,269,601,474 issued shares (excluding treasury shares) in Tuan Sing Holdings Limited as at 21 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Tuan Sing Holdings Ltd",
+    "transaction_reference": "455317643637611"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/RX9WXORK32DT7V6U/916763__20261218%20AI-REIT%20MAS%20Form%201%20BD_FINAL.pdf",
+    "timestamp": "2026-12-18",
+    "transaction_type": "buy",
+    "holder_name": "Bhavik Umesh Doshi",
+    "transaction_value": 7983,
+    "share_percentage_transaction": {
+      "total": 2e-05,
+      "deemed": 0.0,
+      "direct": 2e-05
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 87000,
+          "percentage": 8e-05
+        },
+        "deemed": {
+          "amount": null,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 87000,
+          "percentage": 8e-05
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 70600,
+          "percentage": 6e-05
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 70600,
+          "percentage": 6e-05
+        }
+      }
+    },
+    "symbol": "M1GU.SI",
+    "price_per_share": [
+      {
+        "price": 0.4868,
+        "amount": 16400
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Bhavik Umesh Doshi buys S$7,983 of Alpha Integrated REIT units",
+    "body": "Bhavik Umesh Doshi bought 16,400 units of Alpha Integrated REIT in a market transaction at S$0.4868 per unit, for a total of S$7,983. Total interest rises from 70,600 to 87,000 units, with the stake unchanged at 0.01%.",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": null,
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Alpha Integrated REIT",
+    "transaction_reference": "714791346641278"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/36XW3XPOO35EAR6G/916751__eFORM1V2-21122026-Dr%20Ng.pdf",
+    "timestamp": "2026-12-21",
+    "transaction_type": "buy",
+    "holder_name": "Dr Ng Chin Siau",
+    "transaction_value": 21042,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0001,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 529045289,
+          "percentage": 0.5488
+        },
+        "deemed": {
+          "amount": 529016389,
+          "percentage": 0.5488
+        },
+        "direct": {
+          "amount": 28900,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 528995189,
+          "percentage": 0.5487
+        },
+        "deemed": {
+          "amount": 528966289,
+          "percentage": 0.5487
+        },
+        "direct": {
+          "amount": 28900,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "QC7.SI",
+    "price_per_share": [
+      {
+        "price": 0.42,
+        "amount": 50100
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rises after S$21,042 share purchase",
+    "body": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rose after Quan Min Holdings Pte. Ltd bought 50,100 shares at S$0.42 per share, for a total of S$21,042. The direct holding is unchanged at 28,900 shares. Total interest rises from 528,995,189 shares (54.87%) to 529,045,289 shares (54.88%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "By virtue of Section 4 of the Securities and Futures Act 2001 of Singapore, Dr Ng Chin Siau is deemed to be interested in the 528,895,189 ordinary shares held by Quan Min Holdings Pte. Ltd. Dr. Ng Chin Siau is deemed to have an interest in his spouse's, Foo Siew Jiuan, 121,200 ordinary shares.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the acquisition of 50,100 ordinary shares by Quan Min Holdings Pte. Ltd",
+    "acting_party": "Quan Min Holdings Pte. Ltd",
+    "company_name": "Q & M Dental Group (Singapore) Ltd",
+    "transaction_reference": "678791745842903"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/Y89NZLPPVDOXXKEB/916749__eFORM3V2-21122026-QMH.pdf",
+    "timestamp": "2026-12-21",
+    "transaction_type": "buy",
+    "holder_name": "Quan Min Holdings Pte. Ltd",
+    "transaction_value": 21042,
+    "share_percentage_transaction": {
+      "total": 0.0,
+      "deemed": 0.0,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 528895189,
+          "percentage": 0.5486
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 528895189,
+          "percentage": 0.5486
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 528845089,
+          "percentage": 0.5486
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 528845089,
+          "percentage": 0.5486
+        }
+      }
+    },
+    "symbol": "QC7.SI",
+    "price_per_share": [
+      {
+        "price": 0.42,
+        "amount": 50100
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Quan Min Holdings Pte. Ltd buys S$21,042 of Q & M Dental Group (Singapore) Ltd shares",
+    "body": "Quan Min Holdings Pte. Ltd bought 50,100 shares of Q & M Dental Group (Singapore) Ltd in a market transaction at S$0.42 per share, for a total of S$21,042. Total interest rises from 528,845,089 to 528,895,189 shares, with the stake unchanged at 54.86%.",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "Quan Min Holdings Pte. Ltd. acquired 50,100 ordinary shares in the capital of Q & M Dental Group (Singapore) Limited on 21 December 2026 for a total consideration of S$21,042 (excluding brokerage & stamp duties). The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Q & M Dental Group (Singapore) Ltd",
+    "transaction_reference": "006611745852970"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/GAR27CHOJYIDZTW6/916739__eFORM1V2_Wong%20Kim%20Yin_211226.pdf",
+    "timestamp": "2026-12-21",
+    "transaction_type": "others",
+    "holder_name": "Wong Kim Yin",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0003,
+      "deemed": 0.0,
+      "direct": 0.0003
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 8752497,
+          "percentage": 0.0049
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 8752497,
+          "percentage": 0.0049
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 8212497,
+          "percentage": 0.0046
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 8212497,
+          "percentage": 0.0046
+        }
+      }
+    },
+    "symbol": "U96.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 540000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Wong Kim Yin receives 540K Sembcorp Industries Ltd shares as award",
+    "body": "Wong Kim Yin received 540,000 shares of Sembcorp Industries Ltd under a share award. Total interest rises from 8,212,497 shares (0.46%) to 8,752,497 shares (0.49%).",
+    "sector": "industrials",
+    "sub_sector": "conglomerates-holdings",
+    "tags": [
+      "award"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": null,
+    "relationship_text": null,
+    "remarks_text": "The percentage figures are computed based on 1,781,643,635 issued shares (excluding treasury shares) as at 21 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Vesting of share awards",
+    "change_reason": "the vesting of share awards",
+    "acting_party": null,
+    "company_name": "Sembcorp Industries Ltd",
+    "transaction_reference": "898143642190244"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/OSXVC2LF9HHPWZ6P/916731__eFORM3V2-Allison.pdf",
+    "timestamp": "2026-12-18",
+    "transaction_type": "others",
+    "holder_name": "Allison Ruth Borch",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00072,
+      "deemed": 0.0,
+      "direct": 0.00072
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 43575000,
+          "percentage": 0.31427
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 1775000,
+          "percentage": 0.0128
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 43475000,
+          "percentage": 0.31355
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 1675000,
+          "percentage": 0.01208
+        }
+      }
+    },
+    "symbol": "5DD.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 100000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Allison Ruth Borch's stake in Micro-Mechanics (Holdings) Ltd rises to 31.43% from 31.36% after share transfer",
+    "body": "Allison Ruth Borch's stake in Micro-Mechanics (Holdings) Ltd moved from 31.36% to 31.43% following a transfer of shares. The transaction involved 100,000 shares. Total interest rises from 43,475,000 shares (31.36%) to 43,575,000 shares (31.43%).",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the receipt of shares as a gift from her father",
+    "acting_party": null,
+    "company_name": "Micro-Mechanics (Holdings) Ltd",
+    "transaction_reference": "552714346751905"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/26615SIYJGQWCAMM/916729__eFORM3V2-Cameron.pdf",
+    "timestamp": "2026-12-18",
+    "transaction_type": "others",
+    "holder_name": "Cameron Louis Borch",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00072,
+      "deemed": 0.0,
+      "direct": 0.00072
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 43575000,
+          "percentage": 0.31427
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 1775000,
+          "percentage": 0.0128
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 43475000,
+          "percentage": 0.31355
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 1675000,
+          "percentage": 0.01208
+        }
+      }
+    },
+    "symbol": "5DD.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 100000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Cameron Louis Borch's stake in Micro-Mechanics (Holdings) Ltd rises to 31.43% from 31.36% after share transfer",
+    "body": "Cameron Louis Borch's stake in Micro-Mechanics (Holdings) Ltd moved from 31.36% to 31.43% following a transfer of shares. The transaction involved 100,000 shares. Total interest rises from 43,475,000 shares (31.36%) to 43,575,000 shares (31.43%).",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the receipt of shares as a gift from his father",
+    "acting_party": null,
+    "company_name": "Micro-Mechanics (Holdings) Ltd",
+    "transaction_reference": "552714346751905"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/XABG9H128DMMVU9A/916726__eFORM3V2-Tyler.pdf",
+    "timestamp": "2026-12-18",
+    "transaction_type": "others",
+    "holder_name": "Tyler Campbell Borch",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00072,
+      "deemed": 0.0,
+      "direct": 0.00072
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 43575000,
+          "percentage": 0.31427
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 1775000,
+          "percentage": 0.0128
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 43475000,
+          "percentage": 0.31355
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 1675000,
+          "percentage": 0.01208
+        }
+      }
+    },
+    "symbol": "5DD.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 100000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Tyler Campbell Borch's stake in Micro-Mechanics (Holdings) Ltd rises to 31.43% from 31.36% after share transfer",
+    "body": "Tyler Campbell Borch's stake in Micro-Mechanics (Holdings) Ltd moved from 31.36% to 31.43% following a transfer of shares. The transaction involved 100,000 shares. Total interest rises from 43,475,000 shares (31.36%) to 43,575,000 shares (31.43%).",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "the receipt of shares as a gift from his father",
+    "acting_party": null,
+    "company_name": "Micro-Mechanics (Holdings) Ltd",
+    "transaction_reference": "552714346751905"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/IOGGILEB0N5PZVL7/916724__eFORM1V2-Kyle.pdf",
+    "timestamp": "2026-12-18",
+    "transaction_type": "others",
+    "holder_name": "Kyle Christopher Borch",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00072,
+      "deemed": 0.0,
+      "direct": 0.00072
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 45900000,
+          "percentage": 0.33104
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 4100000,
+          "percentage": 0.02957
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 45800000,
+          "percentage": 0.33032
+        },
+        "deemed": {
+          "amount": 41800000,
+          "percentage": 0.30147
+        },
+        "direct": {
+          "amount": 4000000,
+          "percentage": 0.02885
+        }
+      }
+    },
+    "symbol": "5DD.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 100000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Kyle Christopher Borch's stake in Micro-Mechanics (Holdings) Ltd rises to 33.10% from 33.03% after share transfer",
+    "body": "Kyle Christopher Borch's stake in Micro-Mechanics (Holdings) Ltd moved from 33.03% to 33.10% following a transfer of shares. The transaction involved 100,000 shares. Total interest rises from 45,800,000 shares (33.03%) to 45,900,000 shares (33.10%).",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": null,
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the receipt of shares as a gift from his father",
+    "acting_party": null,
+    "company_name": "Micro-Mechanics (Holdings) Ltd",
+    "transaction_reference": "610741643594604"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/3MEV1FTDLB24TS1E/916720__eFORM1V2-Chris.pdf",
+    "timestamp": "2026-12-18",
+    "transaction_type": "others",
+    "holder_name": "Christopher Reid Borch",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.00289,
+      "deemed": 0.0,
+      "direct": 0.00289
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 59735169,
+          "percentage": 0.43082
+        },
+        "deemed": {
+          "amount": 41900000,
+          "percentage": 0.30219
+        },
+        "direct": {
+          "amount": 17835169,
+          "percentage": 0.12863
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 60135169,
+          "percentage": 0.43371
+        },
+        "deemed": {
+          "amount": 41900000,
+          "percentage": 0.30219
+        },
+        "direct": {
+          "amount": 18235169,
+          "percentage": 0.13152
+        }
+      }
+    },
+    "symbol": "5DD.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 400000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Christopher Reid Borch's stake in Micro-Mechanics (Holdings) Ltd falls to 43.08% from 43.37% after share transfer",
+    "body": "Christopher Reid Borch's stake in Micro-Mechanics (Holdings) Ltd moved from 43.37% to 43.08% following a transfer of shares. The transaction involved 400,000 shares. Total interest falls from 60,135,169 shares (43.37%) to 59,735,169 shares (43.08%).",
+    "sector": "technology",
+    "sub_sector": "semiconductors-equipment",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Not applicable",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "a gift of shares to his children",
+    "acting_party": null,
+    "company_name": "Micro-Mechanics (Holdings) Ltd",
+    "transaction_reference": "610741643594604"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/U08SSQAUKDGDDFWL/916691__Form%203_AIA%20Group.pdf",
+    "timestamp": "2026-12-16",
+    "transaction_type": "buy",
+    "holder_name": "AIA Group Limited",
+    "transaction_value": 407169,
+    "share_percentage_transaction": {
+      "total": 0.00046,
+      "deemed": 0.00046,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "deemed": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "deemed": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "FHH.SI",
+    "price_per_share": [
+      {
+        "price": 0.6639,
+        "amount": 613300
+      }
+    ],
+    "holder_type": "institution",
+    "title": "AIA Group Limited becomes substantial shareholder of Foundation Healthcare Holdings Limited with 5.04% stake",
+    "body": "AIA Group Limited's deemed interest in Foundation Healthcare Holdings Limited rose after AIA Singapore Private Limited bought 613,300 shares in a market transaction at S$0.6639 per share, for a total of S$407,169. No shares are held directly. Total interest rises from 66,332,700 shares (4.99%) to 66,946,000 shares (5.04%). With this, the holder becomes a substantial shareholder of Foundation Healthcare Holdings Limited.",
+    "sector": "healthcare",
+    "sub_sector": "medical-care-facilities",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "AIA Group Limited holds deemed interest because it has direct control of the entity that holds the deemed interest.",
+    "relationship_text": "Please see attached.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Foundation Healthcare Holdings Limited",
+    "transaction_reference": "355737643144773"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/U08SSQAUKDGDDFWL/916691__Form%203_AIA%20Group.pdf",
+    "timestamp": "2026-12-16",
+    "transaction_type": "buy",
+    "holder_name": "AIA Company Limited",
+    "transaction_value": 407169,
+    "share_percentage_transaction": {
+      "total": 0.00046,
+      "deemed": 0.00046,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "deemed": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "deemed": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "FHH.SI",
+    "price_per_share": [
+      {
+        "price": 0.6639,
+        "amount": 613300
+      }
+    ],
+    "holder_type": "institution",
+    "title": "AIA Company Limited becomes substantial shareholder of Foundation Healthcare Holdings Limited with 5.04% stake",
+    "body": "AIA Company Limited's deemed interest in Foundation Healthcare Holdings Limited rose after AIA Singapore Private Limited bought 613,300 shares in a market transaction at S$0.6639 per share, for a total of S$407,169. No shares are held directly. Total interest rises from 66,332,700 shares (4.99%) to 66,946,000 shares (5.04%). With this, the holder becomes a substantial shareholder of Foundation Healthcare Holdings Limited.",
+    "sector": "healthcare",
+    "sub_sector": "medical-care-facilities",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "AIA Company Limited holds deemed interest because it has direct control of the entity that holds the direct interest.",
+    "relationship_text": "Please refer to Q9 of Part III of Substantial Shareholder/Unitholder A.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Foundation Healthcare Holdings Limited",
+    "transaction_reference": "355737643144773"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/U08SSQAUKDGDDFWL/916691__Form%203_AIA%20Group.pdf",
+    "timestamp": "2026-12-16",
+    "transaction_type": "buy",
+    "holder_name": "AIA Singapore Private Limited",
+    "transaction_value": 407169,
+    "share_percentage_transaction": {
+      "total": 0.00046,
+      "deemed": 0.0,
+      "direct": 0.00046
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        }
+      }
+    },
+    "symbol": "FHH.SI",
+    "price_per_share": [
+      {
+        "price": 0.6639,
+        "amount": 613300
+      }
+    ],
+    "holder_type": "institution",
+    "title": "AIA Singapore Private Limited becomes substantial shareholder of Foundation Healthcare Holdings Limited with 5.04% stake",
+    "body": "AIA Singapore Private Limited bought 613,300 shares of Foundation Healthcare Holdings Limited in a market transaction at S$0.6639 per share, for a total of S$407,169. Total interest rises from 66,332,700 shares (4.99%) to 66,946,000 shares (5.04%). With this, the holder becomes a substantial shareholder of Foundation Healthcare Holdings Limited.",
+    "sector": "healthcare",
+    "sub_sector": "medical-care-facilities",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N/A",
+    "relationship_text": "Please refer to Q9 of Part III of Substantial Shareholder/Unitholder A.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Foundation Healthcare Holdings Limited",
+    "transaction_reference": "355737643144773"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/U08SSQAUKDGDDFWL/916691__Form%203_AIA%20Group.pdf",
+    "timestamp": "2026-12-16",
+    "transaction_type": "buy",
+    "holder_name": "AIA Investment Management Private Limited",
+    "transaction_value": 407169,
+    "share_percentage_transaction": {
+      "total": 0.00046,
+      "deemed": 0.00046,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "deemed": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "deemed": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "FHH.SI",
+    "price_per_share": [
+      {
+        "price": 0.6639,
+        "amount": 613300
+      }
+    ],
+    "holder_type": "institution",
+    "title": "AIA Investment Management Private Limited becomes substantial shareholder of Foundation Healthcare Holdings Limited with 5.04% stake",
+    "body": "AIA Investment Management Private Limited's deemed interest in Foundation Healthcare Holdings Limited rose after AIA Singapore Private Limited bought 613,300 shares in a market transaction at S$0.6639 per share, for a total of S$407,169. No shares are held directly. Total interest rises from 66,332,700 shares (4.99%) to 66,946,000 shares (5.04%). With this, the holder becomes a substantial shareholder of Foundation Healthcare Holdings Limited.",
+    "sector": "healthcare",
+    "sub_sector": "medical-care-facilities",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "AIA Investment Management Private Limited has deemed interest as it is the investment manager and managing the portfolio on behalf of its client, AIA Singapore Private Limited.",
+    "relationship_text": "Please refer to Q9 of Part III of Substantial Shareholder/Unitholder A.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Foundation Healthcare Holdings Limited",
+    "transaction_reference": "355737643144773"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/U08SSQAUKDGDDFWL/916691__Form%203_AIA%20Group.pdf",
+    "timestamp": "2026-12-16",
+    "transaction_type": "buy",
+    "holder_name": "AIA Investment Management Holding Company Private Limited",
+    "transaction_value": 407169,
+    "share_percentage_transaction": {
+      "total": 0.00046,
+      "deemed": 0.00046,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "deemed": {
+          "amount": 66946000,
+          "percentage": 0.05038
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "deemed": {
+          "amount": 66332700,
+          "percentage": 0.04992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "FHH.SI",
+    "price_per_share": [
+      {
+        "price": 0.6639,
+        "amount": 613300
+      }
+    ],
+    "holder_type": "institution",
+    "title": "AIA Investment Management Holding Company Private Limited becomes substantial shareholder of Foundation Healthcare Holdings Limited with 5.04% stake",
+    "body": "AIA Investment Management Holding Company Private Limited's deemed interest in Foundation Healthcare Holdings Limited rose after AIA Singapore Private Limited bought 613,300 shares in a market transaction at S$0.6639 per share, for a total of S$407,169. No shares are held directly. Total interest rises from 66,332,700 shares (4.99%) to 66,946,000 shares (5.04%). With this, the holder becomes a substantial shareholder of Foundation Healthcare Holdings Limited.",
+    "sector": "healthcare",
+    "sub_sector": "medical-care-facilities",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "AIA Investment Management Holding Company Private Limited holds deemed interest because it has direct control of the Investment Manager that holds the deemed interest.",
+    "relationship_text": "Please refer to Q9 of Part III of Substantial Shareholder/Unitholder A.",
+    "remarks_text": "Additional Substantial Shareholder/Unitholder (\"B\", \"C\" etc) where the information in Part I and Part IV is the same for the additional Substantial Shareholder/Unitholder Add New Part III Substantial Shareholder/Unitholder",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Foundation Healthcare Holdings Limited",
+    "transaction_reference": "355737643144773"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/UP7EBCXQIEWLVXSJ/916680__CICT%2020261217%20Form%203_final.pdf",
+    "timestamp": "2026-12-17",
+    "transaction_type": "others",
+    "holder_name": "BlackRock, Inc",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0011,
+      "deemed": 0.0011,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 635052411,
+          "percentage": 0.0796
+        },
+        "deemed": {
+          "amount": 635052411,
+          "percentage": 0.0796
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 643732711,
+          "percentage": 0.0807
+        },
+        "deemed": {
+          "amount": 643732711,
+          "percentage": 0.0807
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C38U.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 8680300
+      }
+    ],
+    "holder_type": "institution",
+    "title": "BlackRock, Inc reports change in deemed interest in CapitaLand Integrated Commercial Trust",
+    "body": "BlackRock, Inc reported a change in deemed interest in CapitaLand Integrated Commercial Trust. The filing attributes the change to a decrease in shares held as collateral. The transaction involved 8,680,300 units. No units are held directly. Total interest falls from 643,732,711 units (8.07%) to 635,052,411 units (7.96%).",
+    "sector": "reit",
+    "sub_sector": "reit-diversified",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "BlackRock, Inc. holds a deemed interest  through various BlackRock, Inc. subsidiaries as set out below. 1.Aperio Group, LLC 2.BlackRock Advisors, LLC 3.BlackRock Financial Management, Inc. 4.BlackRock France SAS 5.BlackRock Investment Management, LLC 6.BlackRock Investment Management (Australia) Limited 7.BlackRock (Luxembourg) S.A. 8.BlackRock (Netherlands) B.V. 9.BlackRock Fund Managers Ltd 10.BlackRock Life Limited 11.BlackRock Asset Management Canada Limited 12.BlackRock Asset Management Ireland Limited 13.BlackRock Asset Management North Asia Limited 14.BlackRock Asset Management Schweiz AG 15.BlackRock (Singapore) Limited 16.BlackRock Advisors (UK) Limited 17.BlackRock Fund Advisors 18.BlackRock Investment Management (Taiwan) Limited 19.BlackRock International Limited 20.BlackRock Institutional Trust Company, N.A. 21.BlackRock Japan Co Ltd 22.BlackRock Investment Management (UK) Ltd 23.iShares (DE) I Investmentaktiengesellschaft mit Teilgesellschaftsvermögen",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": null,
+    "change_reason": "a decrease in shares held as collateral",
+    "acting_party": null,
+    "company_name": "CapitaLand Integrated Commercial Trust",
+    "transaction_reference": "381413345152001"
+  }
+]
