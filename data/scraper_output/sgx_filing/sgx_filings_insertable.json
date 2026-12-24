@@ -1,17 +1,163 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/WT1HMTLAI5XTWZPX/916891__eFORM1V2-22122026-Dr%20Ng.pdf",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JOA8ST8LJU4JEK8B/917023__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2024%20Dec%202026.pdf",
     "timestamp": "2026-12-22",
     "transaction_type": "buy",
-    "holder_name": "Dr Ng Chin Siau",
-    "transaction_value": 22250,
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 49441,
     "share_percentage_transaction": {
-      "total": 0.0,
+      "total": 7e-05,
       "deemed": 0.0,
+      "direct": 7e-05
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 710575642,
+          "percentage": 0.47681
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 656742889,
+          "percentage": 0.44069
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 710474742,
+          "percentage": 0.47674
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 656641989,
+          "percentage": 0.44062
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [
+      {
+        "price": 0.49,
+        "amount": 100900
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat buys S$49,441 of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 100,900 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$49,441. Total interest rises from 710,474,742 shares (47.67%) to 710,575,642 shares (47.68%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "950947643890834"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/JOA8ST8LJU4JEK8B/917023__eFORM1V2%20-%20SLC%20-%20For%20release%20on%2024%20Dec%202026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Ow Chio Kiat",
+    "transaction_value": 21021,
+    "share_percentage_transaction": {
+      "total": 3e-05,
+      "deemed": 0.0,
+      "direct": 3e-05
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 710618542,
+          "percentage": 0.47684
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 656785789,
+          "percentage": 0.44072
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 710575642,
+          "percentage": 0.47681
+        },
+        "deemed": {
+          "amount": 53832753,
+          "percentage": 0.03612
+        },
+        "direct": {
+          "amount": 656742889,
+          "percentage": 0.44069
+        }
+      }
+    },
+    "symbol": "H07.SI",
+    "price_per_share": [
+      {
+        "price": 0.49,
+        "amount": 42900
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Ow Chio Kiat buys S$21,021 of Stamford Land Corp Ltd shares",
+    "body": "Ow Chio Kiat bought 42,900 shares of Stamford Land Corp Ltd in a market transaction at S$0.49 per share, for a total of S$21,021. Total interest rises from 710,575,642 to 710,618,542 shares, with the stake unchanged at 47.68%.",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "hotels-resorts-leisure",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "The filer is deemed interested in 53,832,753 Ordinary Shares.",
+    "relationship_text": null,
+    "remarks_text": "The shareholding percentages shown immediately before and after the transaction are computed based on 1,490,263,425 issued shares excluding treasury shares in the Company as at 2 December 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Stamford Land Corp Ltd",
+    "transaction_reference": "877983467131911"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0QU70VL94V77UJWP/916986__eFORM1V2-23122026-Dr%20Ng.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Dr Ng Chin Siau",
+    "transaction_value": 123662,
+    "share_percentage_transaction": {
+      "total": 0.0003,
+      "deemed": 0.0003,
       "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
+        "total": {
+          "amount": 529364989,
+          "percentage": 0.5491
+        },
+        "deemed": {
+          "amount": 529336089,
+          "percentage": 0.5491
+        },
+        "direct": {
+          "amount": 28900,
+          "percentage": 0.0
+        }
+      },
+      "before": {
         "total": {
           "amount": 529095289,
           "percentage": 0.5488
@@ -24,105 +170,91 @@
           "amount": 28900,
           "percentage": 0.0
         }
-      },
-      "before": {
-        "total": {
-          "amount": 529045289,
-          "percentage": 0.5488
-        },
-        "deemed": {
-          "amount": 529016389,
-          "percentage": 0.5488
-        },
-        "direct": {
-          "amount": 28900,
-          "percentage": 0.0
-        }
       }
     },
     "symbol": "QC7.SI",
     "price_per_share": [
       {
-        "price": 0.445,
-        "amount": 50000
+        "price": 0.4585,
+        "amount": 269700
       }
     ],
     "holder_type": "insider",
-    "title": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rises after S$22,250 share purchase",
-    "body": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rose after Quan Min Holdings Pte. Ltd bought 50,000 shares at S$0.445 per share, for a total of S$22,250. The direct holding is unchanged at 28,900 shares. Total interest rises from 529,045,289 to 529,095,289 shares, with the stake unchanged at 54.88%.",
+    "title": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rises after S$124K share purchase",
+    "body": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rose after Quan Min Holdings Pte. Ltd bought 269,700 shares at S$0.4585 per share, for a total of S$123,662. The direct holding is unchanged at 28,900 shares. Total interest rises from 529,095,289 shares (54.88%) to 529,364,989 shares (54.91%).",
     "sector": "healthcare",
     "sub_sector": "healthcare-facilities-services",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "By virtue of Section 4 of the Securities and Futures Act 2001 of Singapore, Dr Ng Chin Siau is deemed to be interested in the 528,945,189 ordinary shares held by Quan Min Holdings Pte. Ltd. Dr. Ng Chin Siau is deemed to have an interest in his spouse's, Foo Siew Jiuan, 121,200 ordinary shares.",
+    "deemed_interest_text": "By virtue of Section 4 of the Securities and Futures Act 2001 of Singapore, Dr Ng Chin Siau is deemed to be interested in the 529,214,889 ordinary shares held by Quan Min Holdings Pte. Ltd. Dr. Ng Chin Siau is deemed to have an interest in his spouse's, Foo Siew Jiuan, 121,200 ordinary shares.",
     "relationship_text": null,
     "remarks_text": "The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
     "filing_type": "form_1",
     "notification_type": null,
     "circumstance_key": null,
-    "change_reason": "the acquisition of 50,000 ordinary shares by Quan Min Holdings Pte. Ltd",
+    "change_reason": "the acquisition of ordinary shares by Quan Min Holdings Pte. Ltd",
     "acting_party": "Quan Min Holdings Pte. Ltd",
     "company_name": "Q & M Dental Group (Singapore) Ltd",
     "transaction_reference": "678791745842903"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/Z2NVRJAIATJIIHKA/916889__eFORM3V2-22122026-QMH.pdf",
-    "timestamp": "2026-12-22",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/FO1G3Y3ZPJ2NA01O/916984__eFORM3V2-23122026-QMH.pdf",
+    "timestamp": "2026-12-23",
     "transaction_type": "buy",
     "holder_name": "Quan Min Holdings Pte. Ltd",
-    "transaction_value": 22250,
+    "transaction_value": 123662,
     "share_percentage_transaction": {
-      "total": 0.0001,
+      "total": 0.0003,
       "deemed": 0.0,
-      "direct": 0.0001
+      "direct": 0.0003
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 528945189,
-          "percentage": 0.5487
+          "amount": 529214889,
+          "percentage": 0.549
         },
         "deemed": {
           "amount": 0,
           "percentage": 0.0
         },
         "direct": {
-          "amount": 528945189,
-          "percentage": 0.5487
+          "amount": 529214889,
+          "percentage": 0.549
         }
       },
       "before": {
         "total": {
-          "amount": 528895189,
-          "percentage": 0.5486
+          "amount": 528945189,
+          "percentage": 0.5487
         },
         "deemed": {
           "amount": 0,
           "percentage": 0.0
         },
         "direct": {
-          "amount": 528895189,
-          "percentage": 0.5486
+          "amount": 528945189,
+          "percentage": 0.5487
         }
       }
     },
     "symbol": "QC7.SI",
     "price_per_share": [
       {
-        "price": 0.445,
-        "amount": 50000
+        "price": 0.4585,
+        "amount": 269700
       }
     ],
     "holder_type": "insider",
-    "title": "Quan Min Holdings Pte. Ltd buys S$22,250 of Q & M Dental Group (Singapore) Ltd shares",
-    "body": "Quan Min Holdings Pte. Ltd bought 50,000 shares of Q & M Dental Group (Singapore) Ltd in a market transaction at S$0.445 per share, for a total of S$22,250. Total interest rises from 528,895,189 shares (54.86%) to 528,945,189 shares (54.87%).",
+    "title": "Quan Min Holdings Pte. Ltd buys S$124K of Q & M Dental Group (Singapore) Ltd shares",
+    "body": "Quan Min Holdings Pte. Ltd bought 269,700 shares of Q & M Dental Group (Singapore) Ltd in a market transaction at S$0.4585 per share, for a total of S$123,662. Total interest rises from 528,945,189 shares (54.87%) to 529,214,889 shares (54.90%).",
     "sector": "healthcare",
     "sub_sector": "healthcare-facilities-services",
     "tags": [],
     "source_is_manual": false,
     "deemed_interest_text": "N.A.",
     "relationship_text": null,
-    "remarks_text": "Quan Min Holdings Pte. Ltd. acquired 50,000 ordinary shares in the capital of Q & M Dental Group (Singapore) Limited on 22 December 2026 for a total consideration of S$22,250 (excluding brokerage & stamp duties). The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
+    "remarks_text": "Quan Min Holdings Pte. Ltd. acquired 269,700 ordinary shares in the capital of Q & M Dental Group (Singapore) Limited on 23 December 2026 for a total consideration of S$S$123,662.84 (excluding brokerage & stamp duties). The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
     "filing_type": "form_3_part_ii",
     "notification_type": "change_in_level",
     "circumstance_key": "Securities via market transaction",
@@ -132,71 +264,576 @@
     "transaction_reference": "006611745852970"
   },
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0A9XM30ZNV6KE4A0/916844__Form%206_2Q27%20issuance.pdf",
-    "timestamp": "2026-12-22",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
     "transaction_type": "others",
-    "holder_name": "NTT DC REIT Manager Pte. Ltd",
-    "transaction_value": 2881341,
+    "holder_name": "Kai Xin Guo Pte Ltd",
+    "transaction_value": null,
     "share_percentage_transaction": {
-      "total": 0.0022,
+      "total": 0.0095,
       "deemed": 0.0,
-      "direct": 0.0022
+      "direct": 0.0095
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 13608273,
-          "percentage": 0.013
+          "amount": 478264490,
+          "percentage": 0.5731
         },
         "deemed": {
           "amount": 0,
           "percentage": 0.0
         },
         "direct": {
-          "amount": 13608273,
-          "percentage": 0.013
+          "amount": 478264490,
+          "percentage": 0.5731
         }
       },
       "before": {
         "total": {
-          "amount": 11215728,
-          "percentage": 0.0108
+          "amount": 478264490,
+          "percentage": 0.5636
         },
         "deemed": {
           "amount": 0,
           "percentage": 0.0
         },
         "direct": {
-          "amount": 11215728,
-          "percentage": 0.0108
+          "amount": 478264490,
+          "percentage": 0.5636
         }
       }
     },
-    "symbol": "NTDU.SI",
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Kai Xin Guo Pte Ltd's stake in Chuan Hup Holdings Ltd rises to 57.31% from 56.36% after share buyback",
+    "body": "Kai Xin Guo Pte Ltd's stake in Chuan Hup Holdings Ltd moved from 56.36% to 57.31% after the company bought back shares. The number of shares held is unchanged at 478,264,490.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Nil",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": "Percentage is calculated based on 834,569,650 issued shares, excluding 28,326,500 treasury shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by the listed issuer",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "others",
+    "holder_name": "Peh Siong Woon Terence",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0103,
+      "deemed": 0.0095,
+      "direct": 0.0008
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 515973590,
+          "percentage": 0.6183
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "direct": {
+          "amount": 37709100,
+          "percentage": 0.0452
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 515973590,
+          "percentage": 0.608
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "direct": {
+          "amount": 37709100,
+          "percentage": 0.0444
+        }
+      }
+    },
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Peh Siong Woon Terence's stake in Chuan Hup Holdings Ltd rises to 61.83% from 60.80% after share buyback",
+    "body": "Peh Siong Woon Terence's stake in Chuan Hup Holdings Ltd moved from 60.80% to 61.83% after the company bought back shares. The number of shares held is unchanged at 515,973,590.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kai Xin Guo Pte Ltd (\"KXG\") holds a 57.31% direct interest in Listed Issuer. KXG is a wholly-owned subsidiary of Qing Shan Pte Ltd (“Qing Shan”) which is in turn held by Zedra Trust Company (Singapore) Limited (“Zedra”) as trustee of the trust constituted by Mr Peh Kwee Chim (“Trust”), the entire shareholding of Qing Shan is held by Sapphire Skye Holdings Limited, a nominee shareholder of Zedra, on behalf of Zedra as trustee of the Trust. Mr Peh Siong Woon Terence is a director of KXG and is also the beneficiary of the Trust, and is therefore deemed, pursuant to Section 4 of the Securities and Futures Act 2001 of Singapore (the “SFA”) and Section 7 of the Companies Act 1967 (the “CA”), to have an interest in the 478,264,490 shares of the Company held by KXG.",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": "Percentage is calculated based on 834,569,650 issued shares, excluding 28,326,500 treasury shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by Chuan Hup Holdings Limited",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "others",
+    "holder_name": "Peh Kwee Chim",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0095,
+      "deemed": 0.0095,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Peh Kwee Chim's stake in Chuan Hup Holdings Ltd rises to 57.31% from 56.36% after share buyback",
+    "body": "Peh Kwee Chim's stake in Chuan Hup Holdings Ltd moved from 56.36% to 57.31% after the company bought back shares. The number of shares held is unchanged at 478,264,490.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kai Xin Guo Pte Ltd (\"KXG\") holds a 57.31% direct interest in Listed Issuer. KXG is a wholly-owned subsidiary of Qing Shan Pte Ltd (“Qing Shan”) which is in turn held by Zedra Trust Company (Singapore) Limited (“Zedra”) as trustee of the trust constituted by Mr Peh Kwee Chim (“Trust”), the entire shareholding of Qing Shan is held by Sapphire Skye Holdings Limited, a nominee shareholder of Zedra, on behalf of Zedra as trustee of the Trust. Mr Peh Kwee Chim is a director of KXG and is also the settlor of the Trust, and is therefore deemed, pursuant to Section 4 of the SFA and Section 7 of the CA, to have an interest in the 478,264,490 shares of the Company held by KXG.",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": "Percentage is calculated based on 834,569,650 issued shares, excluding 28,326,500 treasury shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by Chuan Hup Holdings Limited",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "others",
+    "holder_name": "Qing Shan Pte Ltd",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0095,
+      "deemed": 0.0095,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Qing Shan Pte Ltd's stake in Chuan Hup Holdings Ltd rises to 57.31% from 56.36% after share buyback",
+    "body": "Qing Shan Pte Ltd's stake in Chuan Hup Holdings Ltd moved from 56.36% to 57.31% after the company bought back shares. The number of shares held is unchanged at 478,264,490.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kai Xin Guo Pte Ltd (\"KXG\") holds a 57.31% direct interest in Listed Issuer. KXG is a wholly-owned subsidiary of Qing Shan Pte Ltd (“Qing Shan”) which is in turn held by Zedra Trust Company (Singapore) Limited (“Zedra”) as trustee of the trust constituted by Mr Peh Kwee Chim (“Trust”), the entire shareholding of Qing Shan is held by Sapphire Skye Holdings Limited, a nominee shareholder of Zedra, on behalf of Zedra as trustee of the Trust.",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by Chuan Hup Holdings Limited",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "others",
+    "holder_name": "Zedra Trust Company (Singapore) Limited",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0095,
+      "deemed": 0.0095,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "insider",
+    "title": "Zedra Trust Company (Singapore) Limited's stake in Chuan Hup Holdings Ltd rises to 57.31% from 56.36% after share buyback",
+    "body": "Zedra Trust Company (Singapore) Limited's stake in Chuan Hup Holdings Ltd moved from 56.36% to 57.31% after the company bought back shares. The number of shares held is unchanged at 478,264,490.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kai Xin Guo Pte Ltd (\"KXG\") holds a 57.31% direct interest in Listed Issuer. KXG is a wholly-owned subsidiary of Qing Shan Pte Ltd (“Qing Shan”) which is in turn held by Zedra Trust Company (Singapore) Limited (“Zedra”) as trustee of the trust constituted by Mr Peh Kwee Chim (“Trust”), the entire shareholding of Qing Shan is held by Sapphire Skye Holdings Limited, a nominee shareholder of Zedra, on behalf of Zedra as trustee of the Trust.",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": "Percentage is calculated based on 834,569,650 issued shares, excluding 28,326,500 treasury shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by the Listed Issuer",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "others",
+    "holder_name": "Sapphire Skye Holdings Limited",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0095,
+      "deemed": 0.0095,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Sapphire Skye Holdings Limited's stake in Chuan Hup Holdings Ltd rises to 57.31% from 56.36% after share buyback",
+    "body": "Sapphire Skye Holdings Limited's stake in Chuan Hup Holdings Ltd moved from 56.36% to 57.31% after the company bought back shares. The number of shares held is unchanged at 478,264,490.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kai Xin Guo Pte Ltd (\"KXG\") holds a 57.31% direct interest in Listed Issuer. KXG is a wholly-owned subsidiary of Qing Shan Pte Ltd (“Qing Shan”) which is in turn held by Zedra Trust Company (Singapore) Limited (“Zedra”) as trustee of the trust constituted by Mr Peh Kwee Chim (“Trust”), the entire shareholding of Qing Shan is held by Sapphire Skye Holdings Limited, a nominee shareholder of Zedra, on behalf of Zedra as trustee of the Trust.",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": "Percentage is calculated based on 834,569,650 issued shares, excluding 28,326,500 treasury shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by Chuan Hup Holdings Limited",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "others",
+    "holder_name": "Sapphire Alpha Holdings Limited",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0095,
+      "deemed": 0.0095,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5731
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "deemed": {
+          "amount": 478264490,
+          "percentage": 0.5636
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "C33.SI",
+    "price_per_share": [],
+    "holder_type": "institution",
+    "title": "Sapphire Alpha Holdings Limited's stake in Chuan Hup Holdings Ltd rises to 57.31% from 56.36% after share buyback",
+    "body": "Sapphire Alpha Holdings Limited's stake in Chuan Hup Holdings Ltd moved from 56.36% to 57.31% after the company bought back shares. The number of shares held is unchanged at 478,264,490.",
+    "sector": "properties-real-estate",
+    "sub_sector": "real-estate-development",
+    "tags": [
+      "share-buyback"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "Kai Xin Guo Pte Ltd (\"KXG\") holds a 57.31% direct interest in Listed Issuer. KXG is a wholly-owned subsidiary of Qing Shan Pte Ltd (“Qing Shan”) which is in turn held by Zedra Trust Company (Singapore) Limited (“Zedra”) as trustee of the trust constituted by Mr Peh Kwee Chim (“Trust”), the entire shareholding of Qing Shan is held by Sapphire Skye Holdings Limited, a nominee shareholder of Zedra, on behalf of Zedra as trustee of the Trust. Sapphire Alpha Holdings Limited, the nominee corporate shareholder of Zedra Trust Company (Singapore) Limited and sole director of Qing Shan Pte Ltd, manages, controls the operations of and determines the policy with respect to Qing Shan Pte Ltd.",
+    "relationship_text": "Mr Peh Siong Woon Terence is a director of Kai Xin Guo Pte Ltd and is also the beneficiary of the Trust.",
+    "remarks_text": "Percentage is calculated based on 834,569,650 issued shares, excluding 28,326,500 treasury shares.",
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Corporate action by Listed Issuer",
+    "change_reason": "a series of share buy-back undertaken by Chuan Hup Holdings Limited",
+    "acting_party": null,
+    "company_name": "Chuan Hup Holdings Ltd",
+    "transaction_reference": "148323466343533"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/OQPYZYLSHGXDGQUB/916948__Form%203%20-%20Ong%20Ling%20Ling.pdf",
+    "timestamp": "2026-12-22",
+    "transaction_type": "buy",
+    "holder_name": "Ong Ling Ling",
+    "transaction_value": 28799,
+    "share_percentage_transaction": {
+      "total": 0.0001,
+      "deemed": 0.0,
+      "direct": 0.0001
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 241319498,
+          "percentage": 0.29144
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 4030660,
+          "percentage": 0.00487
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 241239498,
+          "percentage": 0.29134
+        },
+        "deemed": {
+          "amount": 237288838,
+          "percentage": 0.28657
+        },
+        "direct": {
+          "amount": 3950660,
+          "percentage": 0.00477
+        }
+      }
+    },
+    "symbol": "M01.SI",
     "price_per_share": [
       {
-        "price": 1.2043,
-        "amount": 2392545
+        "price": 0.36,
+        "amount": 80000
       }
     ],
     "holder_type": "insider",
-    "title": "NTT DC REIT Manager Pte. Ltd receives 2.4M NTT DC REIT units as management fees",
-    "body": "NTT DC REIT Manager Pte. Ltd received 2,392,545 units of NTT DC REIT as payment of management fees, valued at S$1.2043 per unit, or S$2,881,341 in total. Total interest rises from 11,215,728 units (1.08%) to 13,608,273 units (1.30%).",
-    "sector": "reit",
-    "sub_sector": "reit-data-centre",
-    "tags": [
-      "management-fees"
-    ],
+    "title": "Ong Ling Ling buys S$28,799 of Metro Holdings Ltd shares",
+    "body": "Ong Ling Ling bought 80,000 shares of Metro Holdings Ltd in a market transaction at S$0.36 per share, for a total of S$28,799. Total interest rises from 241,239,498 shares (29.13%) to 241,319,498 shares (29.14%).",
+    "sector": "consumer-cyclicals",
+    "sub_sector": "retail",
+    "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": "Not applicable.",
+    "deemed_interest_text": null,
     "relationship_text": null,
-    "remarks_text": "NTT DC REIT Manager Pte. Ltd., in its capacity as the manager of NTT DC REIT (the \"Manager\"), had announced on 22 December 2026 that a total of 2,392,545 Units have been issued to the Manager, comprising: • 2,392,545 Units issued at an issue price of US$0.9305 per Unit for the payment of the Base Fee for the period from 1 July 2026 to 30 September 2026 (the \"Base Fee Units\"). Following the above issuance of the Base Fee Units, the total number of Units in issue is 1,043,817,773 of which the Manager’s unitholding is 13,608,273 Units or approximately 1.30% of the total Units in issue.",
-    "filing_type": "form_6",
-    "notification_type": null,
-    "circumstance_key": "Securities as part of management",
-    "change_reason": "the issuance of Units for payment of the Base Fee",
+    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
     "acting_party": null,
-    "company_name": "NTT DC REIT",
-    "transaction_reference": "875042346751981"
+    "company_name": "Metro Holdings Ltd",
+    "transaction_reference": "489417346753679"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/I3VF41D9BMRBBK8U/916937__CNS%20Form%203%20Final%2020261223.pdf",
+    "timestamp": "2026-12-21",
+    "transaction_type": "buy",
+    "holder_name": "Cohen & Steers, Inc",
+    "transaction_value": 1679800,
+    "share_percentage_transaction": {
+      "total": 0.00097,
+      "deemed": 0.00097,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 88174610,
+          "percentage": 0.05093
+        },
+        "deemed": {
+          "amount": 88174610,
+          "percentage": 0.05093
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 86494810,
+          "percentage": 0.04996
+        },
+        "deemed": {
+          "amount": 86494810,
+          "percentage": 0.04996
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "8C8U.SI",
+    "price_per_share": [
+      {
+        "price": 1.0,
+        "amount": 1679800
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Cohen & Steers, Inc becomes substantial unitholder of Centurion Accommodation REIT with 5.09% stake",
+    "body": "Cohen & Steers, Inc's deemed interest in Centurion Accommodation REIT rose after Cohen & Steers Capital Management, Inc bought 1,679,800 units in an off-market transaction at S$1 per unit, for a total of S$1,679,800. No units are held directly. Total interest rises from 86,494,810 units (5.00%) to 88,174,610 units (5.09%). With this, the holder becomes a substantial unitholder of Centurion Accommodation REIT.",
+    "sector": "reit",
+    "sub_sector": "reit-hospitality",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Cohen & Steers, Inc. has exceeded the 5% threshold interest or change in interest: by reason of its wholly owned subsidiary, Cohen & Steers Capital Management, Inc., having received an in-kind transfer of 1,679,800 units in Centurion Accommodation REIT on December 21, 2026.  Neither Cohen & Steers, Inc. nor any of its affiliates is the registered holder of shares of Centurion Accommodation REIT.",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_3_part_ii",
+    "notification_type": "becoming",
+    "circumstance_key": "Securities via off-market transaction",
+    "change_reason": null,
+    "acting_party": "Cohen & Steers Capital Management, Inc",
+    "company_name": "Centurion Accommodation REIT",
+    "transaction_reference": "409917346757400"
   }
 ]
