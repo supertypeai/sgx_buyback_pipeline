@@ -1,68 +1,68 @@
 [
   {
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/GCBOPQL8WUQF5SI6/917047__Form%203%20-%20Ong%20Ling%20Ling.pdf",
-    "timestamp": "2026-12-23",
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/GIGHHZ21RWCLDSTY/917061__Form%201_WongKanSeng24Dec26.pdf",
+    "timestamp": "2026-09-07",
     "transaction_type": "buy",
-    "holder_name": "Ong Ling Ling",
-    "transaction_value": 40608,
+    "holder_name": "Wong Kan Seng",
+    "transaction_value": 19991,
     "share_percentage_transaction": {
-      "total": 0.00013,
+      "total": 0.0,
       "deemed": 0.0,
-      "direct": 0.00013
+      "direct": 0.0
     },
     "interest_breakdown": {
       "after": {
         "total": {
-          "amount": 241432298,
-          "percentage": 0.29157
+          "amount": 101578,
+          "percentage": 6e-05
         },
         "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
+          "amount": 478,
+          "percentage": 0.0
         },
         "direct": {
-          "amount": 4143460,
-          "percentage": 0.005
+          "amount": 101100,
+          "percentage": 6e-05
         }
       },
       "before": {
         "total": {
-          "amount": 241319498,
-          "percentage": 0.29144
+          "amount": 101100,
+          "percentage": 6e-05
         },
         "deemed": {
-          "amount": 237288838,
-          "percentage": 0.28657
+          "amount": 0,
+          "percentage": 0.0
         },
         "direct": {
-          "amount": 4030660,
-          "percentage": 0.00487
+          "amount": 101100,
+          "percentage": 6e-05
         }
       }
     },
-    "symbol": "M01.SI",
+    "symbol": "U11.SI",
     "price_per_share": [
       {
-        "price": 0.36,
-        "amount": 112800
+        "price": 41.82347,
+        "amount": 478
       }
     ],
     "holder_type": "insider",
-    "title": "Ong Ling Ling buys S$40,608 of Metro Holdings Ltd shares",
-    "body": "Ong Ling Ling bought 112,800 shares of Metro Holdings Ltd in a market transaction at S$0.36 per share, for a total of S$40,608. Total interest rises from 241,319,498 shares (29.14%) to 241,432,298 shares (29.16%).",
-    "sector": "consumer-cyclicals",
-    "sub_sector": "retail",
+    "title": "Wong Kan Seng's deemed interest in United Overseas Bank Ltd rises after S$19,991 share purchase",
+    "body": "Wong Kan Seng's deemed interest in United Overseas Bank Ltd rose after a party linked to the holder bought 478 shares in a market transaction at S$41.8235 per share, for a total of S$19,991. The direct holding is unchanged at 101,100 shares. Total interest rises from 101,100 to 101,578 shares, with the stake unchanged at 0.01%.",
+    "sector": "financial-services",
+    "sub_sector": "banks-credit-services",
     "tags": [],
     "source_is_manual": false,
-    "deemed_interest_text": null,
+    "deemed_interest_text": "Shares are held in nominees account.",
     "relationship_text": null,
-    "remarks_text": "In this notification, the shareholding percentage immediately before and after change is based on 828,035,874 issued shares (excluding treasury shares).",
-    "filing_type": "form_3_part_ii",
-    "notification_type": "change_in_level",
+    "remarks_text": "The no. of voting shares held as a percentage of total no. of voting shares immediately before the transaction is computed based on 1,649,022,591 issued shares (excluding treasury shares) as at 7 September 2026. The no. of voting shares held as a percentage of total no. of voting shares immediately after the transaction is computed based on 1,648,956,591 issued shares (excluding treasury shares) as at 7 September 2026.",
+    "filing_type": "form_1",
+    "notification_type": null,
     "circumstance_key": "Securities via market transaction",
     "change_reason": null,
     "acting_party": null,
-    "company_name": "Metro Holdings Ltd",
-    "transaction_reference": "596218346753262"
+    "company_name": "United Overseas Bank Ltd",
+    "transaction_reference": "106299346743166"
   }
 ]
