@@ -4,7 +4,7 @@
     "reference": "SG261223DVCAEVVN",
     "recording_date": "2026-12-31",
     "ex_date": "2026-12-30",
-    "dividend_amount": 0.001934211,
+    "dividend_amount": 0.0019368912000000001,
     "payment_date": "2027-01-26",
     "payment_type": "Tax Not Applicable",
     "dividend_type": "Special",
@@ -14,7 +14,7 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/8RBMJVR6BY5GKR2E/cd1ef0f9244b4b02e48f47b6f62a2e2cde52f4dda8b8d65d82ea5643810316c2",
     "timestamp": "2026-12-23 03:43:14",
-    "updated_on": "2026-12-25 22:41:01"
+    "updated_on": "2026-12-29 01:41:46"
   },
   {
     "symbol": "9DC",
@@ -31,6 +31,6 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/O23CBW1MAIKWLI0X/31569f14f92cd4b9bf7c554956998eaf55ef35d9a4612ebdd0518222e07b4958",
     "timestamp": "2026-11-13 12:24:23",
-    "updated_on": "2026-12-25 22:41:52"
+    "updated_on": "2026-12-29 01:42:38"
   }
 ]
