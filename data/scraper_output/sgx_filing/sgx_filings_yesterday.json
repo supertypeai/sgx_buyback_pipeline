@@ -1,1 +1,1786 @@
-[]
+[
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus & Co",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Warburg Pincus & Co's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus & Co's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Warburg Pincus & Co. is filing this notification to report a change in the percentage level of its deemed interest in Units from 21.992% to 22% due to the acquisition of 66,000 Units by ESR Unit Holdings Pte Ltd. Warburg Pincus & Co. and Warburg Pincus (Bermuda) Private Equity GP Ltd. (together with the other Warburg Pincus entities named in this notification) are deemed to have an interest in the Units by reason of the collective indirect holding, by AGHL, ALHL, WPNL, WPEG, WPAH, KGL and GGL (each as defined below), of more than 20% of the voting shares in ESR Group Limited. ESR-REIT Management (S) Limited (\"ERM\") holds 24,565,213 ESR-REIT units and the property manager of ESR- REIT, ESR Property Services Pte. Ltd. (\"EPS\"), holds  5,218,630 ESR-REIT units. Both ERM and EPS are indirect subsidiaries of e-Shang Infinity Cayman Limited. Therefore, e-Shang Infinity Cayman Limited is deemed to be interested in the units held by ERM and EPS. e-Shang Infinity Cayman Limited directly holds 97,165,525 ESR- REIT units and is also a subsidiary of e-Shang Jupiter Cayman Limited and is itself a subsidiary of ESR Group Limited. LOGOS Units No. 1 Ltd directly holds 44,842,922 ESR-REIT units and is an indirect subsidiary of ESR Group Limited. ESR Unit Holdings Pte Ltd directly holds 6,673,175 ESR-REIT units and is a subsidiary of ESR Group Limited. Thus, overall, ESR Group Limited has deemed interests in the 178,465,465 units of the Listed Issuer, held indirectly by companies in which it is entitled to exercise or control the exercise of not less than 20% of the votes attached to the voting units thereof. Alexandrite Gem Holdings Limited (\"AGHL\") and Athena Logistics Holding Ltd. (\"ALHL\") are each indirectly wholly-owned by certain private equity funds which are limited partnerships (\"the Funds\") managed by Warburg Pincus LLC, a New York limited liability company. Warburg Pincus XII, L.P., a Delaware limited partnership (\"WP XII GP\") and Warburg Pincus China GP, L.P., a Delaware limited partnership (\"WPC China GP\") are the general partners of the Funds. WP Global LLC, a Delaware limited liability company (\"WP Global\"), is the general partner of each of WP XII GP and WPC China GP. Warburg Pincus Partners II, L.P., a Delaware limited partnership (\"WPP II\"), is the managing member of WP Global. Warburg Pincus Partners GP LLC, a Delaware limited liability company (\"WPP GP LLC\"), is the general partner of WPP II. Warburg Pincus & Co., a New York general partnership (\"WP\"), is the managing member of WPP GP LLC. WP Nepheline Ltd (\"WPNL\"), WP Ekanite Gem Ltd (\"WPEG\"), WP Andesine Holding Ltd (“WPAH”) are each indirectly wholly-owned by certain private equity funds which are limited partnerships (\"the Other Funds\") managed by Warburg Pincus (Bermuda) Private Equity GP Ltd, a Bermuda limited liability company. Warburg Pincus Asia Real Estate GP, L.P. (“WPARE”), WP Ekanite Gem GP Ltd. (“WPEG GP”) and Warburg Pincus (Cayman) China-Southeast Asia II GP, L.P. (“WPCSA GP”) are the general partners of the Other Funds. Kernite Gem Ltd (\"KGL\") and Galaxite Gem Ltd (\"GGL\") are wholly-owned by Kernite Gem Co-Invest, L.P. (\"KG Co-Invest\") and Galaxite Gem Co-Invest, L.P. (\"GG Co-Invest\") respectively, each of which is a limited partnership. Kernite Gem GP Ltd. (\"KG GP\") and Galaxite Gem GP Ltd. (\"GG GP\") are the general partners of KG Co-Invest and GG Co-Invest respectively. Warburg Pincus Asia Real Estate GP, LLC (“WPARE GP”), a Cayman Islands limited liability company, is the general partner of WPARE. Warburg Pincus Co-Investment GP (Cayman), Ltd. (“WPC GP”), a Cayman Islands limited liability company, is the managing member of WPEG GP and GG GP. Warburg Pincus (Cayman) China-Southeast Asia II GP LLC (“WPCSA”) is the general partner of WPCSA GP. Warburg Pincus Partners II (Cayman), L.P. (“WPPC II”), a Cayman Islands limited partnership, is the managing member of each of WPARE GP, KG GP and WPCSA, as well as the sole member of WPC GP. Warburg Pincus (Bermuda) Private Equity GP Ltd (“WPBPE GP”), is the general partner of WPPC II. AGHL, ALHL, WPNL, WPEG, WPAH, KGL and GGL collectively hold more than 20% of MEGA EquityCo and more than 20% of the voting shares in ESR Group Limited.  MEGA BidCo is 100% owned by MEGA FinCo, which is in turn 100% owned by MEGA Intermediate  HoldCo, which is in turn 100% owned by MEGA EquityCo. Accordingly, each of AGHL, ALHL, WP Global, WPP II, WPP GP LLC  and WP, as well as each of WPNL, WPEG, WPAH, KGL, GGL, WPARE GP, WPC GP, WPCSA, WPPC II and WPBPE GP, is deemed to have an interest in the 178,465,465 units of the Listed Issuer that ESR Group Limited has a deemed interest in.",
+    "relationship_text": "Please see paragraph 8 above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus (Bermuda) Private Equity GP Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Warburg Pincus (Bermuda) Private Equity GP Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus (Bermuda) Private Equity GP Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Alexandrite Gem Holdings Limited",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Alexandrite Gem Holdings Limited's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Alexandrite Gem Holdings Limited's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Athena Logistics Holding Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Athena Logistics Holding Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Athena Logistics Holding Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "WP Global LLC",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "WP Global LLC's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "WP Global LLC's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus Partners II, L.P.",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Warburg Pincus Partners II, L.P.'s deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus Partners II, L.P.'s deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus Partners GP LLC",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Warburg Pincus Partners GP LLC's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus Partners GP LLC's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "WP Nepheline Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "WP Nepheline Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "WP Nepheline Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "WP Ekanite Gem Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "WP Ekanite Gem Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "WP Ekanite Gem Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "WP Andesine Holding Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "WP Andesine Holding Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "WP Andesine Holding Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus Asia Real Estate GP, LLC",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Warburg Pincus Asia Real Estate GP, LLC's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus Asia Real Estate GP, LLC's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus Co-Investment GP (Cayman), Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Warburg Pincus Co-Investment GP (Cayman), Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus Co-Investment GP (Cayman), Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus (Cayman) China-Southeast Asia II GP LLC",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Warburg Pincus (Cayman) China-Southeast Asia II GP LLC's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus (Cayman) China-Southeast Asia II GP LLC's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Warburg Pincus Partners II (Cayman), L.P.",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Warburg Pincus Partners II (Cayman), L.P.'s deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Warburg Pincus Partners II (Cayman), L.P.'s deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Kernite Gem Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Kernite Gem Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Kernite Gem Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Kernite Gem GP Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Kernite Gem GP Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Kernite Gem GP Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Galaxite Gem Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Galaxite Gem Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Galaxite Gem Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "Galaxite Gem GP Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "Galaxite Gem GP Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "Galaxite Gem GP Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/0UV86DF5XN8ZIV1J/917129__ESR-REIT%20-%20Form%203%20-%20WP_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "WP Ekanite Gem GP Ltd",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "WP Ekanite Gem GP Ltd's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "WP Ekanite Gem GP Ltd's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 of Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "891137643113363"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/42TT24KE8JTRF2ZD/917127__ESR-REIT%20-%20Form%203%20-%20ESR%20Group%20Limited_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "ESR Group Limited",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "ESR Group Limited's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "ESR Group Limited's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte. Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "ESR Group Limited is filing this notification to report a change in the percentage level of its deemed interest in Units from 21.992% to 22%, due to the acquisition of 66,000 Units by ESR Unit Holdings Pte. Ltd. ESR-REIT Management (S) Limited (\"ERM\") holds 24,565,213 ESR-REIT units. ESR Property Services Pte. Ltd. (\"EPS\"), the property manager of ESR-REIT, holds 5,218,630 ESR-REIT units. Both ERM and EPS are indirect subsidiaries of e-Shang Infinity Cayman Limited, so e-Shang Infinity Cayman Limited is deemed to be interested in the units they hold. e-Shang Infinity Cayman Limited also directly holds 97,165,525 ESR-REIT units. It is a subsidiary of e-Shang Jupiter Cayman Limited, which is in turn a subsidiary of ESR Group Limited. LOGOS Units No. 1 Ltd directly holds 44,842,922 ESR-REIT units and is an indirect subsidiary of ESR Group Limited. ESR Unit Holdings Pte. Ltd. directly holds 6,673,175 ESR-REIT units and is a subsidiary of ESR Group Limited. Accordingly, ESR Group Limited is deemed to be interested in the 178,465,465 units of the Listed Issuer held by these companies. In each of these companies, ESR Group Limited is entitled to exercise, or control the exercise of, not less than 20% of the votes attached to the voting shares. ESR Group Limited is a subsidiary of MEGA BidCo. MEGA BidCo is 100% owned by MEGA FinCo, which is 100% owned by MEGA Intermediate HoldCo, which is 100% owned by MEGA EquityCo. Accordingly, each of MEGA BidCo, MEGA FinCo, MEGA Intermediate HoldCo and MEGA EquityCo is deemed to be interested in the 178,465,465 units of the Listed Issuer in which ESR Group Limited has a deemed interest.",
+    "relationship_text": "Please see paragraph 8 above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte. Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "783837643825483"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/42TT24KE8JTRF2ZD/917127__ESR-REIT%20-%20Form%203%20-%20ESR%20Group%20Limited_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "MEGA BidCo",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "MEGA BidCo's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "MEGA BidCo's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte. Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte. Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "783837643825483"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/42TT24KE8JTRF2ZD/917127__ESR-REIT%20-%20Form%203%20-%20ESR%20Group%20Limited_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "MEGA FinCo",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "MEGA FinCo's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "MEGA FinCo's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte. Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte. Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "783837643825483"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/42TT24KE8JTRF2ZD/917127__ESR-REIT%20-%20Form%203%20-%20ESR%20Group%20Limited_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "MEGA Intermediate HoldCo",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "MEGA Intermediate HoldCo's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "MEGA Intermediate HoldCo's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte. Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte. Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "783837643825483"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/42TT24KE8JTRF2ZD/917127__ESR-REIT%20-%20Form%203%20-%20ESR%20Group%20Limited_Dec%202026_final.pdf",
+    "timestamp": "2026-12-23",
+    "transaction_type": "buy",
+    "holder_name": "MEGA EquityCo",
+    "transaction_value": 134791,
+    "share_percentage_transaction": {
+      "total": 8e-05,
+      "deemed": 8e-05,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "deemed": {
+          "amount": 178465465,
+          "percentage": 0.22
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "deemed": {
+          "amount": 178399465,
+          "percentage": 0.21992
+        },
+        "direct": {
+          "amount": 0,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "9A4U.SI",
+    "price_per_share": [
+      {
+        "price": 2.0423,
+        "amount": 66000
+      }
+    ],
+    "holder_type": "institution",
+    "title": "MEGA EquityCo's deemed interest in ESR-REIT rises after S$135K unit purchase",
+    "body": "MEGA EquityCo's deemed interest in ESR-REIT rose after ESR Unit Holdings Pte. Ltd bought 66,000 units in a market transaction at S$2.0423 per unit, for a total of S$134,791. No units are held directly. Total interest rises from 178,399,465 units (21.99%) to 178,465,465 units (22.00%).",
+    "sector": "reit",
+    "sub_sector": "reit-industrial",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "relationship_text": "Please see the response in paragraph 8 for Substantial Unitholder A above.",
+    "remarks_text": null,
+    "filing_type": "form_3_part_iii_iv",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": "ESR Unit Holdings Pte. Ltd",
+    "company_name": "ESR-REIT",
+    "transaction_reference": "783837643825483"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/6V52NJRBC8W7Y8RW/917123__eFORM1V2-28122026-Dr%20Ng.pdf",
+    "timestamp": "2026-12-28",
+    "transaction_type": "buy",
+    "holder_name": "Dr Ng Chin Siau",
+    "transaction_value": 97840,
+    "share_percentage_transaction": {
+      "total": 0.0002,
+      "deemed": 0.0002,
+      "direct": 0.0
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 529575689,
+          "percentage": 0.5493
+        },
+        "deemed": {
+          "amount": 529546789,
+          "percentage": 0.5493
+        },
+        "direct": {
+          "amount": 28900,
+          "percentage": 0.0
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 529364989,
+          "percentage": 0.5491
+        },
+        "deemed": {
+          "amount": 529336089,
+          "percentage": 0.5491
+        },
+        "direct": {
+          "amount": 28900,
+          "percentage": 0.0
+        }
+      }
+    },
+    "symbol": "QC7.SI",
+    "price_per_share": [
+      {
+        "price": 0.4644,
+        "amount": 210700
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rises after S$97,840 share purchase",
+    "body": "Dr Ng Chin Siau's deemed interest in Q & M Dental Group (Singapore) Ltd rose after Quan Min Holdings Pte. Ltd bought 210,700 shares at S$0.4644 per share, for a total of S$97,840. The direct holding is unchanged at 28,900 shares. Total interest rises from 529,364,989 shares (54.91%) to 529,575,689 shares (54.93%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "By virtue of Section 4 of the Securities and Futures Act 2001 of Singapore, Dr Ng Chin Siau is deemed to be interested in the 529,425,589 ordinary shares held by Quan Min Holdings Pte. Ltd. Dr. Ng Chin Siau is deemed to have an interest in his spouse's, Foo Siew Jiuan, 121,200 ordinary shares.",
+    "relationship_text": null,
+    "remarks_text": "The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the acquisition of ordinary shares by a company in which the holder is deemed to have an interest",
+    "acting_party": "Quan Min Holdings Pte. Ltd",
+    "company_name": "Q & M Dental Group (Singapore) Ltd",
+    "transaction_reference": "678791745842903"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/FAD267I8YHSL2ML3/917121__eFORM3V2-28122026-QMH.pdf",
+    "timestamp": "2026-12-28",
+    "transaction_type": "buy",
+    "holder_name": "Quan Min Holdings Pte. Ltd",
+    "transaction_value": 97840,
+    "share_percentage_transaction": {
+      "total": 0.0002,
+      "deemed": 0.0,
+      "direct": 0.0002
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 529425589,
+          "percentage": 0.5492
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 529425589,
+          "percentage": 0.5492
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 529214889,
+          "percentage": 0.549
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 529214889,
+          "percentage": 0.549
+        }
+      }
+    },
+    "symbol": "QC7.SI",
+    "price_per_share": [
+      {
+        "price": 0.4644,
+        "amount": 210700
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Quan Min Holdings Pte. Ltd buys S$97,840 of Q & M Dental Group (Singapore) Ltd shares",
+    "body": "Quan Min Holdings Pte. Ltd bought 210,700 shares of Q & M Dental Group (Singapore) Ltd in a market transaction at S$0.4644 per share, for a total of S$97,840. Total interest rises from 529,214,889 shares (54.90%) to 529,425,589 shares (54.92%).",
+    "sector": "healthcare",
+    "sub_sector": "healthcare-facilities-services",
+    "tags": [],
+    "source_is_manual": false,
+    "deemed_interest_text": "N.A.",
+    "relationship_text": null,
+    "remarks_text": "Quan Min Holdings Pte. Ltd. acquired 210,700 ordinary shares in the capital of Q & M Dental Group (Singapore) Limited on 28 December 2026 for a total consideration of S$S$97,840.65 (excluding brokerage & stamp duties). The percentage of shareholdings before and after the change in interests is calculated based on the Company's issued share capital of 963,996,375 ordinary shares (excluding treasury shares).",
+    "filing_type": "form_3_part_ii",
+    "notification_type": "change_in_level",
+    "circumstance_key": "Securities via market transaction",
+    "change_reason": null,
+    "acting_party": null,
+    "company_name": "Q & M Dental Group (Singapore) Ltd",
+    "transaction_reference": "006611745852970"
+  },
+  {
+    "source": "https://links.sgx.com/1.0.0/corporate-announcements/XLP4C6IAB70FIDI0/917108__eFORM1V2_TKP_281226.pdf",
+    "timestamp": "2026-12-28",
+    "transaction_type": "others",
+    "holder_name": "Tan Khai Pang",
+    "transaction_value": null,
+    "share_percentage_transaction": {
+      "total": 0.0054,
+      "deemed": 0.0,
+      "direct": 0.0054
+    },
+    "interest_breakdown": {
+      "after": {
+        "total": {
+          "amount": 34601000,
+          "percentage": 0.0094
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 34601000,
+          "percentage": 0.0094
+        }
+      },
+      "before": {
+        "total": {
+          "amount": 54601000,
+          "percentage": 0.0148
+        },
+        "deemed": {
+          "amount": 0,
+          "percentage": 0.0
+        },
+        "direct": {
+          "amount": 54601000,
+          "percentage": 0.0148
+        }
+      }
+    },
+    "symbol": "A31.SI",
+    "price_per_share": [
+      {
+        "price": null,
+        "amount": 20000000
+      }
+    ],
+    "holder_type": "insider",
+    "title": "Tan Khai Pang's stake in Addvalue Technologies Ltd falls to 0.94% from 1.48% after share transfer",
+    "body": "Tan Khai Pang's stake in Addvalue Technologies Ltd moved from 1.48% to 0.94% following a transfer of shares. The transaction involved 20,000,000 shares. Total interest falls from 54,601,000 shares (1.48%) to 34,601,000 shares (0.94%).",
+    "sector": "technology",
+    "sub_sector": "communication-instruments",
+    "tags": [
+      "transfer"
+    ],
+    "source_is_manual": false,
+    "deemed_interest_text": "The percentage of shareholding of the Company is based on 3,680,375,063 issued ordinary shares (excluding treasury shares).",
+    "relationship_text": null,
+    "remarks_text": null,
+    "filing_type": "form_1",
+    "notification_type": null,
+    "circumstance_key": null,
+    "change_reason": "the transfer to his daughter as a gift",
+    "acting_party": null,
+    "company_name": "Addvalue Technologies Ltd",
+    "transaction_reference": "068693346842130"
+  }
+]
