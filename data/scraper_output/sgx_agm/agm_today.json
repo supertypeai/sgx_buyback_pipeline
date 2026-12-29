@@ -1,18 +1,34 @@
 [
   {
-    "symbol": "T14",
-    "recording_date": "2026-11-13",
-    "agm_date": "2026-12-30",
-    "meeting_type": "EGM",
-    "agm_time": "14:00:00",
-    "agm_place": "An EGM of the Company will be held at the meeting room of Da Ren Tang Mansion, No. 17,Tianjin, the  PRC 300193 (concurrently, via video conferencing at 171 Chin Swee Road, CES Centre, #02-07/08, Singapore 169877 for holders of the S-Shares in Singapore) on Wednesday, 30 December 2026 at 2:00 p.m.",
+    "symbol": "BTG",
+    "recording_date": "2026-12-29",
+    "agm_date": "2027-01-21",
+    "meeting_type": "AGM",
+    "agm_time": "10:00:00",
+    "agm_place": "28 Jalan Buroh, Singapore 619484",
     "agm_place_desc": "Onsite",
     "summary": null,
     "tags": null,
     "sias_questions_pdf": null,
     "sias_response_pdf": null,
     "qa": null,
-    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/QB4ZMCWI90QTSD00/ed52fa023ccb05b8dc264d53d333abf1202a9fd5b02f92d2599db16712dc9067",
-    "ref_id": "SG261113XMETUM56"
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/5TETTMNNA7ECLGQJ/9ccdab36348d747e2765fbfaafdb00f959d2408ce87afa75d9ece0bb7316c3a4",
+    "ref_id": "SG261229MEETJEZX"
+  },
+  {
+    "symbol": "5EB",
+    "recording_date": "2026-12-29",
+    "agm_date": "2027-01-20",
+    "meeting_type": "EGM",
+    "agm_time": "08:30:00",
+    "agm_place": "293 Lorong 6 Toa Payoh, SAFRA Toa Payoh, Level 3, Reef Room, Singapore 319387",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/P9DKFJBVR65C1YUC/99a64ccc62302eb7606fc91f7ba8f0f177051f6531c549faa2d0b777c9465e3b",
+    "ref_id": "SG261229XMETRJ6L"
   }
 ]
