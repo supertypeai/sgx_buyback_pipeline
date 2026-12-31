@@ -1,22 +1,5 @@
 [
   {
-    "symbol": "HKB",
-    "reference": "SG261223DVCAEVVN",
-    "recording_date": "2026-12-31",
-    "ex_date": "2026-12-30",
-    "dividend_amount": 0.0019370401,
-    "payment_date": "2027-01-26",
-    "payment_type": "Tax Not Applicable",
-    "dividend_type": "Special",
-    "event_narrative": {
-      "narrative": null,
-      "information_conditions": null
-    },
-    "source": "https://links.sgx.com/1.0.0/corporate-announcements/8RBMJVR6BY5GKR2E/cd1ef0f9244b4b02e48f47b6f62a2e2cde52f4dda8b8d65d82ea5643810316c2",
-    "timestamp": "2026-12-23 03:43:14",
-    "updated_on": "2026-12-30 23:28:29"
-  },
-  {
     "symbol": "9DC",
     "reference": "SG261113DVCATJ7W",
     "recording_date": "2027-01-07",
@@ -31,6 +14,6 @@
     },
     "source": "https://links.sgx.com/1.0.0/corporate-announcements/O23CBW1MAIKWLI0X/31569f14f92cd4b9bf7c554956998eaf55ef35d9a4612ebdd0518222e07b4958",
     "timestamp": "2026-11-13 12:24:23",
-    "updated_on": "2026-12-30 23:29:22"
+    "updated_on": "2026-12-31 23:23:03"
   }
 ]
