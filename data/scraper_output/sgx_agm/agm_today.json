@@ -1,5 +1,37 @@
 [
   {
+    "symbol": "BQD",
+    "recording_date": "2026-12-31",
+    "agm_date": "2027-01-21",
+    "meeting_type": "AGM",
+    "agm_time": "10:00:00",
+    "agm_place": "Victoria Ballroom, Basement 1, Holiday Inn Singapore Orchard City Centre (to be known as The Hari Singapore), 11 Cavenagh Road, Singapore 229616",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/A3L1755RUNCXAFZA/58e304dc1605812476c6e07b6cd691b511149338665a845f1f617277799fac67",
+    "ref_id": "SG261231MEET4MSU"
+  },
+  {
+    "symbol": "BHD",
+    "recording_date": "2026-12-16",
+    "agm_date": "2026-12-30",
+    "meeting_type": "AGM",
+    "agm_time": "10:00:00",
+    "agm_place": "Function Room, LR Floor, 380 Jalan Besar, ARC 380, Singapore 209000",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/X5FGJIKC9S0MJMDA/3b753c1568022c9e6fea0eef523536060c8ae9c51e70f281687960bc8091c38d",
+    "ref_id": "SG261216MEETGCE8"
+  },
+  {
     "symbol": "M03",
     "recording_date": "2026-12-14",
     "agm_date": "2026-12-29",
@@ -30,6 +62,22 @@
     "qa": null,
     "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/5TETTMNNA7ECLGQJ/9ccdab36348d747e2765fbfaafdb00f959d2408ce87afa75d9ece0bb7316c3a4",
     "ref_id": "SG261229MEETJEZX"
+  },
+  {
+    "symbol": "508",
+    "recording_date": "2026-12-31",
+    "agm_date": "2027-01-22",
+    "meeting_type": "EGM",
+    "agm_time": "15:00:00",
+    "agm_place": "1 Tai Seng Avenue Blk F, #02-26/28, Tai Seng Exchange, Singapore 536464",
+    "agm_place_desc": "Onsite",
+    "summary": null,
+    "tags": null,
+    "sias_questions_pdf": null,
+    "sias_response_pdf": null,
+    "qa": null,
+    "source_link": "https://links.sgx.com/1.0.0/corporate-announcements/QW0Q0QVVCY7DEPFB/e3e7c26c4d094042acf128023d637abc46202dc01dc1e3aa7f1cefef41f9bd4b",
+    "ref_id": "SG261231XMETL2I9"
   },
   {
     "symbol": "T14",
