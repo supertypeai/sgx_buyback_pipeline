@@ -7270,6 +7270,104 @@
     ]
   },
   {
+    "symbol": "BN2",
+    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/6IPL7B7EY8OORPUX/895660_Valuetronics%20Annual%20report%20FY2026.pdf",
+    "submission_date": "20260708",
+    "as_at": "2026-06-17",
+    "page": 95,
+    "holders": [
+      {
+        "name": "Tse Chong Hing",
+        "direct_shares": 75990411.0,
+        "direct_pct": 18.57,
+        "deemed_shares": null,
+        "deemed_pct": null,
+        "total_pct": 18.57,
+        "deemed_through": [],
+        "held_through_others": []
+      },
+      {
+        "name": "Chow Kok Kit",
+        "direct_shares": 32000361.0,
+        "direct_pct": 7.82,
+        "deemed_shares": null,
+        "deemed_pct": null,
+        "total_pct": 7.82,
+        "deemed_through": [],
+        "held_through_others": []
+      },
+      {
+        "name": "Amova Asset Management Asia Limited",
+        "direct_shares": null,
+        "direct_pct": null,
+        "deemed_shares": 29314900.0,
+        "deemed_pct": 7.16,
+        "total_pct": 7.16,
+        "deemed_through": [],
+        "held_through_others": []
+      },
+      {
+        "name": "Amova Asset Management International Limited",
+        "direct_shares": null,
+        "direct_pct": null,
+        "deemed_shares": 29314900.0,
+        "deemed_pct": 7.16,
+        "total_pct": 7.16,
+        "deemed_through": [
+          "Amova Asset Management Asia Limited"
+        ],
+        "held_through_others": []
+      },
+      {
+        "name": "Amova Asset Management Co., Ltd.",
+        "direct_shares": null,
+        "direct_pct": null,
+        "deemed_shares": 29314900.0,
+        "deemed_pct": 7.16,
+        "total_pct": 7.16,
+        "deemed_through": [
+          "Amova Asset Management International Limited"
+        ],
+        "held_through_others": []
+      },
+      {
+        "name": "Sumitomo Mitsui Trust Group, Inc",
+        "direct_shares": null,
+        "direct_pct": null,
+        "deemed_shares": 29314900.0,
+        "deemed_pct": 7.16,
+        "total_pct": 7.16,
+        "deemed_through": [
+          "Amova Asset Management Co., Ltd."
+        ],
+        "held_through_others": []
+      }
+    ],
+    "notes": "The substantial shareholders table on PDF page 95 is flattened, so each row's numbers were matched in order (direct shares, direct %, deemed shares, deemed %, total shares, total %). Dashes were read as null. The footnote says SMTG has a controlling interest in Amova Co, which has one in Amova International, which has one in Amova Asia. Each step is recorded as a deemed_through link. The Amova Asia footnote describes shares held by managed portfolios and names no other table holder. All chains stay inside the table, so held_through_others is empty. Percentages are as printed in the table. The 73.61% public-hands figure belongs to a different section and is not used.",
+    "ultimate_owners": [
+      {
+        "name": "Tse Chong Hing",
+        "total_pct": 18.57,
+        "via": []
+      },
+      {
+        "name": "Chow Kok Kit",
+        "total_pct": 7.82,
+        "via": []
+      },
+      {
+        "name": "Sumitomo Mitsui Trust Group, Inc",
+        "total_pct": 7.16,
+        "via": [
+          "Amova Asset Management Asia Limited",
+          "Amova Asset Management Co., Ltd.",
+          "Amova Asset Management International Limited"
+        ],
+        "owned_by": []
+      }
+    ]
+  },
+  {
     "symbol": "BN4",
     "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
     "submission_date": "20260326",
@@ -7668,28 +7766,36 @@
   },
   {
     "symbol": "BUOU",
-    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
-    "submission_date": "20251223",
-    "as_at": "2025-11-25",
-    "page": 218,
+    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/I9TSTENTRX7B5MS8/916803_FLCT%20-%20Annual%20Report%202026.pdf",
+    "submission_date": "20261222",
+    "as_at": "2026-11-25",
+    "page": 216,
     "holders": [
       {
         "name": "Frasers Property Industrial Trust Holdings II Pte Ltd",
-        "direct_shares": 836778266.0,
-        "direct_pct": 22.07,
-        "deemed_shares": null,
-        "deemed_pct": null,
-        "total_pct": 22.07,
+        "direct_shares": null,
+        "direct_pct": null,
+        "deemed_shares": 769409920.0,
+        "deemed_pct": 20.13,
+        "total_pct": 20.13,
         "deemed_through": [],
-        "held_through_others": []
+        "held_through_others": [],
+        "parts": [
+          {
+            "kind": "nominee",
+            "held_by": "OCBC Securities Private Limited",
+            "shares": null,
+            "quote": "Frasers Property Industrial Trust Holdings II Pte Ltd (“FPITH”) holds units in Frasers Logistics & Commercial Trust (“Units”) through a nominee account with OCBC Securities Private Limited."
+          }
+        ]
       },
       {
         "name": "Frasers Property Industrial Holdings Pte Ltd",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 855978473.0,
-        "deemed_pct": 22.58,
-        "total_pct": 22.58,
+        "deemed_shares": 789656510.0,
+        "deemed_pct": 20.66,
+        "total_pct": 20.66,
         "deemed_through": [
           "Frasers Property Industrial Trust Holdings II Pte Ltd"
         ],
@@ -7699,9 +7805,10 @@
         "parts": [
           {
             "kind": "family_company",
-            "held_by": "FLCAM",
+            "held_by": "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
             "shares": null,
-            "quote": "FPIH therefore has a deemed interest in the Units in FLCT in which each of FLCAM and FPITH has an interest, by virtue of Section 4 of the Securities and Futures Act 2001 of Singapore (the “SFA”)."
+            "quote": "FPIH therefore has a deemed interest in the Units in which each of FLCAM and FPITH has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": 20246590.0
           }
         ]
       },
@@ -7709,22 +7816,30 @@
         "name": "Frasers Property Limited",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 855978473.0,
-        "deemed_pct": 22.58,
-        "total_pct": 22.58,
+        "deemed_shares": 865686510.0,
+        "deemed_pct": 22.65,
+        "total_pct": 22.65,
         "deemed_through": [
-          "Frasers Property Industrial Holdings Pte Ltd",
-          "Frasers Property Industrial Trust Holdings II Pte Ltd"
+          "Frasers Property Industrial Holdings Pte Ltd"
         ],
         "held_through_others": [
-          "Frasers Logistics & Commercial Asset Management Pte. Ltd."
+          "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+          "Frasers Property Ventures Sub 2 Pte. Ltd."
         ],
         "parts": [
           {
             "kind": "family_company",
-            "held_by": "FLCAM",
+            "held_by": "Frasers Property Ventures Sub 2 Pte. Ltd.",
             "shares": null,
-            "quote": "FPL therefore has a deemed interest in the Units in FLCT in which each of FLCAM and FPITH has an interest, by virtue of Section 4 of the SFA."
+            "quote": "FPL also holds a 100% indirect interest in Frasers Property Ventures Sub 2 Pte. Ltd. (“FPVS2”), which holds Units.",
+            "table_count": null
+          },
+          {
+            "kind": "family_company",
+            "held_by": "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+            "shares": null,
+            "quote": "FPL therefore has a deemed interest in the Units in which each of FLCAM, FPITH and FPVS2 has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": 20246590.0
           }
         ]
       },
@@ -7732,23 +7847,30 @@
         "name": "TCC Assets Limited",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 855978473.0,
-        "deemed_pct": 22.58,
-        "total_pct": 22.58,
+        "deemed_shares": 865686510.0,
+        "deemed_pct": 22.65,
+        "total_pct": 22.65,
         "deemed_through": [
-          "Frasers Property Limited",
-          "Frasers Property Industrial Holdings Pte Ltd",
-          "Frasers Property Industrial Trust Holdings II Pte Ltd"
+          "Frasers Property Limited"
         ],
         "held_through_others": [
-          "Frasers Logistics & Commercial Asset Management Pte. Ltd."
+          "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+          "Frasers Property Ventures Sub 2 Pte. Ltd."
         ],
         "parts": [
           {
             "kind": "family_company",
-            "held_by": "FLCAM",
+            "held_by": "Frasers Property Ventures Sub 2 Pte. Ltd.",
             "shares": null,
-            "quote": "each of FLCAM and FPITH directly holds Units in FLCT."
+            "quote": "TCCA therefore has a deemed interest in the Units in which FPL has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": null
+          },
+          {
+            "kind": "family_company",
+            "held_by": "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+            "shares": null,
+            "quote": "TCCA therefore has a deemed interest in the Units in which FPL has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": 20246590.0
           }
         ]
       },
@@ -7756,24 +7878,30 @@
         "name": "Charoen Sirivadhanabhakdi",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 855978473.0,
-        "deemed_pct": 22.58,
-        "total_pct": 22.58,
+        "deemed_shares": 865686510.0,
+        "deemed_pct": 22.65,
+        "total_pct": 22.65,
         "deemed_through": [
-          "TCC Assets Limited",
-          "Frasers Property Limited",
-          "Frasers Property Industrial Holdings Pte Ltd",
-          "Frasers Property Industrial Trust Holdings II Pte Ltd"
+          "TCC Assets Limited"
         ],
         "held_through_others": [
-          "Frasers Logistics & Commercial Asset Management Pte. Ltd."
+          "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+          "Frasers Property Ventures Sub 2 Pte. Ltd."
         ],
         "parts": [
           {
             "kind": "family_company",
-            "held_by": "FLCAM",
+            "held_by": "Frasers Property Ventures Sub 2 Pte. Ltd.",
             "shares": null,
-            "quote": "each of FLCAM and FPITH directly hold Units in FLCT."
+            "quote": "Charoen Sirivadhanabhakdi therefore has a deemed interest in the Units in which FPL has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": null
+          },
+          {
+            "kind": "family_company",
+            "held_by": "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+            "shares": null,
+            "quote": "Charoen Sirivadhanabhakdi therefore has a deemed interest in the Units in which FPL has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": 20246590.0
           }
         ]
       },
@@ -7781,32 +7909,39 @@
         "name": "The estate of the late Khunying Wanna Sirivadhanabhakdi",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 855978473.0,
-        "deemed_pct": 22.58,
-        "total_pct": 22.58,
+        "deemed_shares": 865686510.0,
+        "deemed_pct": 22.65,
+        "total_pct": 22.65,
         "deemed_through": [
-          "TCC Assets Limited",
-          "Frasers Property Limited",
-          "Frasers Property Industrial Holdings Pte Ltd",
-          "Frasers Property Industrial Trust Holdings II Pte Ltd"
+          "TCC Assets Limited"
         ],
         "held_through_others": [
-          "Frasers Logistics & Commercial Asset Management Pte. Ltd."
+          "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+          "Frasers Property Ventures Sub 2 Pte. Ltd."
         ],
         "parts": [
           {
             "kind": "family_company",
-            "held_by": "FLCAM",
+            "held_by": "Frasers Property Ventures Sub 2 Pte. Ltd.",
             "shares": null,
-            "quote": "each of FLCAM and FPITH directly holds Units in FLCT."
+            "quote": "The estate of the late Khunying Wanna Sirivadhanabhakdi therefore has a deemed interest in the Units in FLCT in which FPL has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": null
+          },
+          {
+            "kind": "family_company",
+            "held_by": "Frasers Logistics & Commercial Asset Management Pte. Ltd.",
+            "shares": null,
+            "quote": "The estate of the late Khunying Wanna Sirivadhanabhakdi therefore has a deemed interest in the Units in FLCT in which FPL has an interest, by virtue of Section 4 of the SFA.",
+            "table_count": 20246590.0
           }
         ]
       }
     ],
+    "notes": "The table has six rows with direct interests shown as dashes, so direct fields are null. Name wraps and footnote marks were removed. FPITH's interest is held through an OCBC Securities nominee account; the nominee is not a holder and is omitted. held_through_others lists the non-table companies on each chain: FLCAM (via FPIH) and FPVS2 (via FPL). Footnote 5 says Charoen and the estate each own 50% of TCCA. Free float is about 74%. Directors' unitholdings and interested person transactions were ignored.",
     "ultimate_owners": [
       {
         "name": "Charoen Sirivadhanabhakdi",
-        "total_pct": 22.58,
+        "total_pct": 22.65,
         "via": [
           "Frasers Property Industrial Holdings Pte Ltd",
           "Frasers Property Industrial Trust Holdings II Pte Ltd",
@@ -7816,16 +7951,26 @@
       },
       {
         "name": "The estate of the late Khunying Wanna Sirivadhanabhakdi",
-        "total_pct": 22.58,
+        "total_pct": 22.65,
         "via": [
           "Frasers Property Industrial Holdings Pte Ltd",
           "Frasers Property Industrial Trust Holdings II Pte Ltd",
           "Frasers Property Limited",
           "TCC Assets Limited"
-        ]
+        ],
+        "owned_by": []
       }
-    ],
-    "notes": "The substantial unitholders table is on PDF page 218 as at 25 November 2025 and is flattened, but the figures and footnotes (1) to (5) read cleanly. Charoen Sirivadhanabhakdi and the estate of the late Khunying Wanna Sirivadhanabhakdi each own 50% of TCC Assets Limited, so both are ultimate owners with equal interests. Deemed_through lists the intermediary holders in the table, including Frasers Property Industrial Trust Holdings II Pte Ltd, which holds the units directly. The table's 855,978,473 deemed units for Frasers Property Industrial Holdings Pte Ltd exceed the 836,778,266 held by Frasers Property Industrial Trust Holdings II Pte Ltd, because the footnote also covers units held by Frasers Logistics & Commercial Asset Management Pte. Ltd., which is not a row in the table. Percentages are taken as printed and were not recalculated. The directors' unitholdings and free float sections were excluded."
+    ]
+  },
+  {
+    "symbol": "BVA",
+    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/QIUJ8WROQM85QZSK/914684_TopGlove_Integrated_Annual_Report_2026_Part_1.pdf",
+    "submission_date": "20261208",
+    "as_at": null,
+    "page": null,
+    "holders": [],
+    "notes": "The supplied pages (PDF pages 61 and 62) contain no Substantial Shareholders table. They cover other compliance information, the ESOS summary, the issued share capital as at 31 August 2026, and the Statement on Risk Management and Internal Control. The shareholding statistics section with the substantial shareholders table is not among these pages, so holders is empty and page and as_at are null.",
+    "ultimate_owners": []
   },
   {
     "symbol": "BWM",
@@ -13354,28 +13499,28 @@
   },
   {
     "symbol": "J69U",
-    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
-    "submission_date": "20251223",
-    "as_at": "2025-11-25",
-    "page": 217,
+    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/KB6T9R9DEQEH1IYF/916813_FCT%20AR%202026.pdf",
+    "submission_date": "20261222",
+    "as_at": "2026-11-25",
+    "page": 223,
     "holders": [
       {
         "name": "Frasers Centrepoint Asset Management Ltd.",
-        "direct_shares": 117093850.0,
-        "direct_pct": 5.75,
+        "direct_shares": 127841539.0,
+        "direct_pct": 6.25,
         "deemed_shares": null,
         "deemed_pct": null,
-        "total_pct": 5.75,
+        "total_pct": 6.25,
         "deemed_through": [],
         "held_through_others": []
       },
       {
         "name": "Frasers Property Retail Trust Holdings Pte. Ltd.",
-        "direct_shares": 658417517.0,
-        "direct_pct": 32.36,
+        "direct_shares": 651504717.0,
+        "direct_pct": 31.84,
         "deemed_shares": null,
         "deemed_pct": null,
-        "total_pct": 32.36,
+        "total_pct": 31.84,
         "deemed_through": [],
         "held_through_others": []
       },
@@ -13383,9 +13528,9 @@
         "name": "Frasers Property Limited",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 775511367.0,
-        "deemed_pct": 38.11,
-        "total_pct": 38.11,
+        "deemed_shares": 779346256.0,
+        "deemed_pct": 38.09,
+        "total_pct": 38.09,
         "deemed_through": [
           "Frasers Centrepoint Asset Management Ltd.",
           "Frasers Property Retail Trust Holdings Pte. Ltd."
@@ -13396,9 +13541,9 @@
         "name": "TCC Assets Limited",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 775511367.0,
-        "deemed_pct": 38.11,
-        "total_pct": 38.11,
+        "deemed_shares": 779346256.0,
+        "deemed_pct": 38.09,
+        "total_pct": 38.09,
         "deemed_through": [
           "Frasers Property Limited"
         ],
@@ -13408,9 +13553,9 @@
         "name": "Charoen Sirivadhanabhakdi",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 775511367.0,
-        "deemed_pct": 38.11,
-        "total_pct": 38.11,
+        "deemed_shares": 779346256.0,
+        "deemed_pct": 38.09,
+        "total_pct": 38.09,
         "deemed_through": [
           "TCC Assets Limited"
         ],
@@ -13420,19 +13565,20 @@
         "name": "The estate of the late Khunying Wanna Sirivadhanabhakdi",
         "direct_shares": null,
         "direct_pct": null,
-        "deemed_shares": 775511367.0,
-        "deemed_pct": 38.11,
-        "total_pct": 38.11,
+        "deemed_shares": 779346256.0,
+        "deemed_pct": 38.09,
+        "total_pct": 38.09,
         "deemed_through": [
           "TCC Assets Limited"
         ],
         "held_through_others": []
       }
     ],
+    "notes": "The substantial unitholders table is on PDF page 223, as at 25 November 2026. The row for Frasers Property Retail Trust Holdings Pte. Ltd. is internally inconsistent: its direct holding is 651,504,717 units (31.84%), but its total is shown as 654,404,717 units, which also reports 31.84%. The direct figure is used as written for direct_shares and the total is not separately recorded, so the 2,900,000-unit gap is unresolved. Deemed interest links come from footnotes (1) to (4): FPL holds FCAM and FPRTH; TCCA holds a majority of FPL; Charoen Sirivadhanabhakdi and the estate each own 50% of TCCA. The footnotes state the deemed interest in the units held by FCAM and FPRTH. The 'Free float' paragraph states about 61.9% of units are public. Ho Chee Hwee Simon appears only in the directors' unitholdings table and is excluded. No percentages were computed from share counts.",
     "ultimate_owners": [
       {
         "name": "Charoen Sirivadhanabhakdi",
-        "total_pct": 38.11,
+        "total_pct": 38.09,
         "via": [
           "Frasers Centrepoint Asset Management Ltd.",
           "Frasers Property Limited",
@@ -13442,16 +13588,16 @@
       },
       {
         "name": "The estate of the late Khunying Wanna Sirivadhanabhakdi",
-        "total_pct": 38.11,
+        "total_pct": 38.09,
         "via": [
           "Frasers Centrepoint Asset Management Ltd.",
           "Frasers Property Limited",
           "Frasers Property Retail Trust Holdings Pte. Ltd.",
           "TCC Assets Limited"
-        ]
+        ],
+        "owned_by": []
       }
-    ],
-    "notes": "The table is titled Substantial Unitholders, as at 25 November 2025, on PDF page 217 (printed page 215). The percentages are as printed and no figures were calculated. Frasers Property Limited's deemed interest of 775,511,367 units equals the sum of the direct holdings of FCAM and FPRTH. Footnotes 2 to 4 say TCCA, Charoen and the estate are deemed interested in the units in which FPL has an interest, so they are recorded as deemed through FPL's chain. TCCA is listed as deemed through FPL only, and Charoen and the estate as deemed through TCCA, since the footnotes name FPL and TCCA as the links. The Unitholdings of directors table and the use-of-proceeds page were ignored."
+    ]
   },
   {
     "symbol": "J85",
@@ -20031,6 +20177,34 @@
     "notes": "The substantial shareholders table has one holder, Temasek Holdings (Private) Limited, with 1,554,764,574 direct shares and 34,928,920 deemed shares, totalling 1,589,693,494 (51.03%). The table gives only total percentages, so direct_pct and deemed_pct are null. Footnote (2) says the deemed interest is held through subsidiaries and associated companies, but the footnotes do not name them, so deemed_through is empty and Temasek is the sole ultimate owner with no via. The 51.03% is the total as stated, rounded down per footnote (3); it reconciles with 1,589,693,494 / 3,114,951,550 issued shares. The percentages are computed against issued shares excluding treasury shares, as footnote * states. The Top 20 shareholders list on the following page was excluded as a different table. Its nominee and custodian accounts are not substantial shareholders."
   },
   {
+    "symbol": "S68",
+    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+    "submission_date": "20260929",
+    "as_at": "2026-09-01",
+    "page": 112,
+    "holders": [
+      {
+        "name": "BlackRock, Inc.",
+        "direct_shares": null,
+        "direct_pct": null,
+        "deemed_shares": 55657604.0,
+        "deemed_pct": 5.2,
+        "total_pct": 5.2,
+        "deemed_through": [],
+        "held_through_others": []
+      }
+    ],
+    "notes": "The substantial shareholders table on PDF page 112 has one row, BlackRock, Inc., with no direct interest (shown as a dash) and a deemed interest of 55,657,604 shares (5.20%). The total column shows the same 55,657,604 shares, so total_pct equals the deemed percentage. The table's percentages are based on issued ordinary shares excluding treasury shares (footnote 2). The footnotes do not name any route through which BlackRock holds its interest, so deemed_through and held_through_others are empty. Footnote 3 states that SEL Holdings Pte Ltd is not regarded as a substantial shareholder, so it is excluded. The twenty largest shareholders list and nominee accounts were not used.",
+    "ultimate_owners": [
+      {
+        "name": "BlackRock, Inc.",
+        "total_pct": 5.2,
+        "via": [],
+        "owned_by": []
+      }
+    ]
+  },
+  {
     "symbol": "SEB",
     "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/SLVT8GJHM6BCIYOS/882190_SERT%20AR%202025.pdf",
     "submission_date": "20260407",
@@ -21250,10 +21424,10 @@
   },
   {
     "symbol": "TQ5",
-    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/B0R70OU2XRKPM85H/870384_FPL%20Annual%20Report%202025.pdf",
-    "submission_date": "20251223",
-    "as_at": "2025-11-27",
-    "page": 332,
+    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/SXR875JWRI7D2QJO/916820_FPL%20Annual%20Report%202026.pdf",
+    "submission_date": "20261222",
+    "as_at": "2026-11-25",
+    "page": 321,
     "holders": [
       {
         "name": "TCC Assets Limited",
@@ -21290,6 +21464,7 @@
         "held_through_others": []
       }
     ],
+    "notes": "Table is on PDF page 321 under Substantial shareholders (Register of Substantial Shareholders). Percentages are as printed, based on 3,926,041,573 shares as at 25 November 2026, with no treasury shares. Footnote # states that Charoen Sirivadhanabhakdi and the estate of the late Khunying Wanna Sirivadhanabhakdi each own 50% of TCC Assets Limited and are deemed interested in all of the shares in which TCCA has an interest, so both are linked to TCC Assets Limited in deemed_through. The # marks were removed from the holder names. The footnote gives no other owners or chains. The page also states that about 11% of shares are held by the public under Rule 723. No held-through companies outside the table are named.",
     "ultimate_owners": [
       {
         "name": "Charoen Sirivadhanabhakdi",
@@ -21303,10 +21478,10 @@
         "total_pct": 86.89,
         "via": [
           "TCC Assets Limited"
-        ]
+        ],
+        "owned_by": []
       }
-    ],
-    "notes": "The table is flattened, so each holder's row was read from its line. The name 'Estate of the late Khunying Wanna Sirivadhanabhakdi' runs over two lines and was joined; the '#' footnote mark was dropped from the names. Footnote # says Charoen Sirivadhanabhakdi and the estate each own 50% of TCC Assets Limited and are deemed interested in all shares that TCCA holds, so both are deemed interested through TCCA. The percentages are based on 3,926,041,573 issued shares as at 2025-11-27, with no treasury shares. The 86.89% figures match 3,411,180,640 divided by 3,926,041,573. The page also says about 11% of shares are held by the public, which complies with Rule 723 of the SGX-ST Listing Manual. Ultimate owner: TCC Assets Limited holds in its own name, so its via list is empty."
+    ]
   },
   {
     "symbol": "TS0U",
@@ -24261,131 +24436,5 @@
       }
     ],
     "notes": "The substantial shareholders table lists one holder, Lim Chap Huat, with 518,398,940 direct shares (78.32%) and 1,912,188 deemed shares (0.29%). Footnote (1) says he is deemed interested in the 1,912,188 shares held by his spouse, Madam Leo Jee Lin. Madam Leo Jee Lin is not a row in the substantial shareholders table (she appears only in the twenty largest shareholders list), so she is not included in holders and deemed_through is empty. Total pct 78.61 is the sum of the stated direct and deemed percentages and matches 520,311,128 shares divided by 661,864,184 issued shares. The table is flattened in the extraction, but the values read cleanly."
-  },
-  {
-    "symbol": "S68",
-    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
-    "submission_date": "20260929",
-    "as_at": "2026-09-01",
-    "page": 112,
-    "holders": [
-      {
-        "name": "BlackRock, Inc.",
-        "direct_shares": null,
-        "direct_pct": null,
-        "deemed_shares": 55657604.0,
-        "deemed_pct": 5.2,
-        "total_pct": 5.2,
-        "deemed_through": [],
-        "held_through_others": []
-      }
-    ],
-    "notes": "The substantial shareholders table on PDF page 112 has one row, BlackRock, Inc., with no direct interest (shown as a dash) and a deemed interest of 55,657,604 shares (5.20%). The total column shows the same 55,657,604 shares, so total_pct equals the deemed percentage. The table's percentages are based on issued ordinary shares excluding treasury shares (footnote 2). The footnotes do not name any route through which BlackRock holds its interest, so deemed_through and held_through_others are empty. Footnote 3 states that SEL Holdings Pte Ltd is not regarded as a substantial shareholder, so it is excluded. The twenty largest shareholders list and nominee accounts were not used.",
-    "ultimate_owners": [
-      {
-        "name": "BlackRock, Inc.",
-        "total_pct": 5.2,
-        "via": [],
-        "owned_by": []
-      }
-    ]
-  },
-  {
-    "symbol": "BN2",
-    "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/6IPL7B7EY8OORPUX/895660_Valuetronics%20Annual%20report%20FY2026.pdf",
-    "submission_date": "20260708",
-    "as_at": "2026-06-17",
-    "page": 95,
-    "holders": [
-      {
-        "name": "Tse Chong Hing",
-        "direct_shares": 75990411.0,
-        "direct_pct": 18.57,
-        "deemed_shares": null,
-        "deemed_pct": null,
-        "total_pct": 18.57,
-        "deemed_through": [],
-        "held_through_others": []
-      },
-      {
-        "name": "Chow Kok Kit",
-        "direct_shares": 32000361.0,
-        "direct_pct": 7.82,
-        "deemed_shares": null,
-        "deemed_pct": null,
-        "total_pct": 7.82,
-        "deemed_through": [],
-        "held_through_others": []
-      },
-      {
-        "name": "Amova Asset Management Asia Limited",
-        "direct_shares": null,
-        "direct_pct": null,
-        "deemed_shares": 29314900.0,
-        "deemed_pct": 7.16,
-        "total_pct": 7.16,
-        "deemed_through": [],
-        "held_through_others": []
-      },
-      {
-        "name": "Amova Asset Management International Limited",
-        "direct_shares": null,
-        "direct_pct": null,
-        "deemed_shares": 29314900.0,
-        "deemed_pct": 7.16,
-        "total_pct": 7.16,
-        "deemed_through": [
-          "Amova Asset Management Asia Limited"
-        ],
-        "held_through_others": []
-      },
-      {
-        "name": "Amova Asset Management Co., Ltd.",
-        "direct_shares": null,
-        "direct_pct": null,
-        "deemed_shares": 29314900.0,
-        "deemed_pct": 7.16,
-        "total_pct": 7.16,
-        "deemed_through": [
-          "Amova Asset Management International Limited"
-        ],
-        "held_through_others": []
-      },
-      {
-        "name": "Sumitomo Mitsui Trust Group, Inc",
-        "direct_shares": null,
-        "direct_pct": null,
-        "deemed_shares": 29314900.0,
-        "deemed_pct": 7.16,
-        "total_pct": 7.16,
-        "deemed_through": [
-          "Amova Asset Management Co., Ltd."
-        ],
-        "held_through_others": []
-      }
-    ],
-    "notes": "The substantial shareholders table on PDF page 95 is flattened, so each row's numbers were matched in order (direct shares, direct %, deemed shares, deemed %, total shares, total %). Dashes were read as null. The footnote says SMTG has a controlling interest in Amova Co, which has one in Amova International, which has one in Amova Asia. Each step is recorded as a deemed_through link. The Amova Asia footnote describes shares held by managed portfolios and names no other table holder. All chains stay inside the table, so held_through_others is empty. Percentages are as printed in the table. The 73.61% public-hands figure belongs to a different section and is not used.",
-    "ultimate_owners": [
-      {
-        "name": "Tse Chong Hing",
-        "total_pct": 18.57,
-        "via": []
-      },
-      {
-        "name": "Chow Kok Kit",
-        "total_pct": 7.82,
-        "via": []
-      },
-      {
-        "name": "Sumitomo Mitsui Trust Group, Inc",
-        "total_pct": 7.16,
-        "via": [
-          "Amova Asset Management Asia Limited",
-          "Amova Asset Management Co., Ltd.",
-          "Amova Asset Management International Limited"
-        ],
-        "owned_by": []
-      }
-    ]
   }
 ]
